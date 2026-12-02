@@ -7,19 +7,18 @@
 </head>
 <body>
 <x-dc>
-<!-- @template name="People listing" description="All 596 people on one surface: the finder first, then two views, three filters and a search field. Portraits hold the green noir plate and take their colour on hover." -->
-<helmet><link rel="preconnect" href="https://images.weserv.nl" crossorigin><script src="./ds-base.js"></script><script src="./people.js"></script><style>body{margin:0;background:var(--paper);color:var(--ink)}input::placeholder{color:var(--ink-55)}a[data-person][data-recede="1"]{opacity:0.24}input:focus-visible,select:focus-visible{outline:2px solid var(--focus-ring);outline-offset:4px}</style></helmet>
+<!-- @template name="People listing" description="All 596 people on one surface: two views, three filters open on arrival and one search field, pinned under the header while the list scrolls; the finder opens under the second view. Portraits hold the green noir plate and take their colour on hover." -->
+<helmet><link rel="preconnect" href="https://images.weserv.nl" crossorigin><script src="./ds-base.js"></script><script src="./people.js"></script><style>body{margin:0;background:var(--paper);color:var(--ink)}input::placeholder{color:var(--ink-55)}a[data-person][data-recede="1"]{opacity:0.24}input:focus-visible,select:focus-visible{outline:2px solid var(--focus-ring);outline-offset:4px}[data-filterbar]{position:sticky;top:var(--space-5);pointer-events:none}[data-filterbar]>*{pointer-events:auto}[data-filterbar]::before{content:"";position:absolute;left:calc(-1 * var(--margin));right:calc(-1 * var(--margin));bottom:100%;height:var(--space-5);background:var(--paper);pointer-events:none}[data-filterbar]::after{content:"";position:absolute;top:0;bottom:0;left:calc(-1 * var(--margin));right:calc(-1 * var(--margin));z-index:-1;background:var(--paper);pointer-events:none;transition:transform var(--dur-medium) var(--ease-expo)}[data-filterbar]>:not(:first-child){transition:transform var(--dur-medium) var(--ease-expo)}[data-filterbar][data-stuck]>:not(:first-child){transform:translateY(calc(-1 * var(--space-4)))}[data-filterbar][data-stuck]::after{transform:translateY(calc(-1 * var(--space-2)))}[data-filterbar][data-stuck]:has(>:nth-child(2))::after{transform:translateY(calc(-1 * (var(--space-4) + var(--space-2))))}[data-inline-finder]>section{padding-block:var(--space-4) var(--space-5) !important}[data-filterbar][data-stuck][data-autofold="1"] [aria-hidden="false"]{opacity:0 !important;visibility:hidden !important;pointer-events:none}[data-filterbar][data-stuck][data-autofold="1"]:has(>:nth-child(2))::after{transform:translateY(calc(-1 * (var(--space-4) + var(--space-2) + var(--fold, 0px))))}</style></helmet>
 <div style="min-height:100vh">
 <x-import component-from-global-scope="VingeDesignSystem_8582c7.SiteHeader" logo-src="../../assets/logo-paper.svg" on-menu="{{ toggleMenu }}" menu-open="{{ menuOpen }}" hint-size="100%,96px"></x-import>
 <x-import component-from-global-scope="VingeDesignSystem_8582c7.TakeoverMenu" open="{{ menuOpen }}" items="{{ navItems }}" utility="{{ navUtility }}" highlights="{{ navHighlights }}" on-close="{{ closeMenu }}" hint-size="0,0"></x-import>
 <x-import component-from-global-scope="VingeDesignSystem_8582c7.Breadcrumbs" items="{{ trail }}" hint-size="100%,24px"></x-import>
 <main>
-<sc-if value="{{ showFinder }}" hint-placeholder-val="{{ true }}">
-<x-import component-from-global-scope="VingeDesignSystem_8582c7.PromptHero" headline="Vad vill du ha hjälp med?" suggestions="{{ suggestions }}" aside="Beskriv din situation med egna ord. Du får relevanta perspektiv, erfarenheter och personer utifrån det du behöver." on-submit="{{ submitFinder }}" dot-src="../../assets/demo/boardroom.png" hint-size="100%,420px"></x-import>
-</sc-if>
 <section class="grid" style="padding-top:var(--section-gap)">
 <p class="display-2" style="grid-column:1 / -1;margin:0 0 var(--space-6);max-width:24ch;color:var(--ink);text-wrap:pretty">Människorna bakom några av de mest avgörande affärerna</p>
-<div style="grid-column:1 / -1;position:sticky;top:calc(44px + var(--space-3) * 2 + var(--space-1));z-index:20;background:var(--paper);padding-bottom:var(--space-3)">
+</section>
+<section class="grid" style="padding-bottom:var(--section-gap)">
+<div data-filterbar="" data-autofold="{{ foldAttr }}" style="grid-column:1 / -1;z-index:20;padding-bottom:var(--space-3)">
 <sc-if value="{{ showFinder }}" hint-placeholder-val="{{ true }}">
 <div style="margin-bottom:var(--space-5)">
 <x-import component-from-global-scope="VingeDesignSystem_8582c7.Tabs" tabs="{{ tabs }}" value="{{ tab }}" on-change="{{ setTab }}" label="Urval av personer" hint-size="100%,44px"></x-import>
@@ -29,12 +28,9 @@
 <x-import component-from-global-scope="VingeDesignSystem_8582c7.ListingFilters" fields="{{ filterFields }}" value="{{ filterValues }}" on-change="{{ onFilter }}" count-line="{{ countLine }}" show-clear="{{ anyFilter }}" on-clear="{{ clearFilters }}" marked="{{ anyFilter }}" open="{{ filtersOpen }}" on-toggle="{{ toggleFilters }}" search-id="query" search-label="Sök" search-placeholder="Namn, roll, område" hint-size="100%,24px"></x-import>
 </div>
 </div>
-</section>
-<section class="grid" style="padding-bottom:var(--section-gap)">
-<sc-if value="{{ showAskNote }}">
-<div style="grid-column:1 / -1;display:flex;flex-wrap:wrap;align-items:baseline;gap:var(--space-3);padding-bottom:var(--space-5)">
-<p class="small" style="margin:0;max-width:none;color:var(--text-secondary)">Du har inte berättat vad du står i än. Gör det, och ordningen här följer det.</p>
-<x-import component-from-global-scope="VingeDesignSystem_8582c7.CtaLink" href="#" variant="small" onClick="{{ askFinderLink }}" hint-size="180px,24px">Berätta vad du står i</x-import>
+<sc-if value="{{ showInlineFinder }}">
+<div data-inline-finder="" style="grid-column:1 / -1;margin-inline:calc(-1 * var(--margin))">
+<x-import component-from-global-scope="VingeDesignSystem_8582c7.PromptHero" headline="Vad vill du ha hjälp med?" suggestions="{{ suggestions }}" aside="Beskriv din situation med egna ord. Du får relevanta perspektiv, erfarenheter och personer utifrån det du behöver." on-submit="{{ submitFinder }}" dot-src="../../assets/demo/boardroom.png" hint-size="100%,420px"></x-import>
 </div>
 </sc-if>
 <sc-if value="{{ dialogueLine }}">
@@ -75,8 +71,9 @@
 </div>
 </x-dc>
 <script type="text/x-dc" data-dc-script data-props="{&quot;$preview&quot;:{&quot;width&quot;:1440,&quot;height&quot;:900},&quot;showFinder&quot;:{&quot;editor&quot;:&quot;boolean&quot;,&quot;default&quot;:true,&quot;tsType&quot;:&quot;boolean&quot;,&quot;section&quot;:&quot;Finder&quot;},&quot;sortBy&quot;:{&quot;editor&quot;:&quot;enum&quot;,&quot;options&quot;:[&quot;First name&quot;,&quot;Surname&quot;],&quot;default&quot;:&quot;First name&quot;,&quot;tsType&quot;:&quot;'First name' | 'Surname'&quot;,&quot;section&quot;:&quot;Listing&quot;},&quot;colourOnHover&quot;:{&quot;editor&quot;:&quot;boolean&quot;,&quot;default&quot;:true,&quot;tsType&quot;:&quot;boolean&quot;,&quot;section&quot;:&quot;Portraits&quot;}}">
-/* The listing of all 596. Two things carry the page: the finder at the top,
-   and a field of portraits that never paginates.
+/* The listing of all 596. Two things carry the page: one row of filters and
+   a search field, pinned under the header while the list scrolls, and a field
+   of portraits that never paginates. The finder opens under the second tab.
 
    Portraits. Every card is an `ImageReveal` shown `direct` (a portrait is
    content, so it is never printed by the scroll) with `resolved` handed over
@@ -117,7 +114,7 @@ function slug(s) {
 function surname(name) { const parts = String(name).trim().split(/\s+/); return parts[parts.length - 1]; }
 
 class Component extends DCLogic {
-  state = { tab: 'all', query: '', area: '', sector: '', office: '', dialogue: null, hover: -1, live: {}, menuOpen: false, filtersOpen: false };
+  state = { tab: 'all', query: '', area: '', sector: '', office: '', dialogue: null, hover: -1, live: {}, menuOpen: false, filtersOpen: false, filtersAuto: false };
   /* The first render happens before the data script has been read, so every
      collection the template loops over has to exist empty. */
   _people = [];
@@ -149,6 +146,22 @@ class Component extends DCLogic {
     this._onResize = () => { this._geom = null; this._onScroll(); };
     window.addEventListener('scroll', this._onScroll, { passive: true });
     window.addEventListener('resize', this._onResize);
+    /* Pinned, the row closes up: the tools rise under the tabs and the ground
+       shortens with them, so the list keeps as much of the screen as it can.
+       Only transforms move, so the list under the row never shifts. */
+    this._onPin = () => {
+      const bar = this._bar && this._bar.isConnected ? this._bar : (this._bar = document.querySelector('[data-filterbar]'));
+      if (!bar) return;
+      const top = parseFloat(getComputedStyle(bar).top) || 0;
+      const stuck = getComputedStyle(bar).position === 'sticky' && bar.getBoundingClientRect().top <= top + 0.5;
+      const drawer = bar.querySelector('[aria-hidden="false"]');
+      const fold = drawer ? drawer.offsetHeight + (parseFloat(getComputedStyle(drawer).marginTop) || 0) : 0;
+      if (bar.style.getPropertyValue('--fold') !== fold + 'px') bar.style.setProperty('--fold', fold + 'px');
+      if (stuck !== bar.hasAttribute('data-stuck')) { if (stuck) bar.setAttribute('data-stuck', ''); else bar.removeAttribute('data-stuck'); }
+    };
+    window.addEventListener('scroll', this._onPin, { passive: true });
+    window.addEventListener('resize', this._onPin);
+    this._pinPoll = window.setInterval(this._onPin, 400);
     /* Filtering, a font landing and the hero settling all move the field
        without a scroll event. */
     this._poll = window.setInterval(this._onScroll, 400);
@@ -159,7 +172,12 @@ class Component extends DCLogic {
     /* An address that arrives already filtered opens the drawer, so the reader
        can see what is narrowing the register. */
     const url = this.fromUrl();
-    this.setState({ live: seed, ...url, filtersOpen: !!(url.area || url.sector || url.office || url.query) });
+    /* One search field on arrival (DevOps 96236): the finder is not at the top
+       of the page but under "Intressanta för dig", and the filter fields are
+       open from the start. They fold away while the row is pinned, until the
+       visitor takes the toggle themselves. */
+    const filtered = !!(url.area || url.sector || url.office || url.query);
+    this.setState({ live: seed, ...url, filtersOpen: true, filtersAuto: !filtered });
   }
 
   /* Two cards handed their painters every 50ms, nearest the top of the queue
@@ -231,6 +249,9 @@ class Component extends DCLogic {
   componentWillUnmount() {
     window.removeEventListener('scroll', this._onScroll);
     window.removeEventListener('resize', this._onResize);
+    window.removeEventListener('scroll', this._onPin);
+    window.removeEventListener('resize', this._onPin);
+    if (this._pinPoll) clearInterval(this._pinPoll);
     if (this._poll) clearInterval(this._poll);
     if (this._tick) clearTimeout(this._tick);
     if (this._pumping) clearTimeout(this._pumping);
@@ -326,7 +347,13 @@ class Component extends DCLogic {
 
   submitFinder = (prompt) => { this.setState({ dialogue: this.derive(prompt), tab: 'relevant' }); };
   resetDialogue = () => { this.setState({ dialogue: null, tab: 'all' }); };
-  askFinder = () => { this.setState({ menuOpen: false }); try { window.scrollTo({ top: 0, behavior: 'smooth' }); } catch (e) { window.scrollTo(0, 0); } };
+  /* The question lives under the second tab: open it there, and bring the
+     top of the list into view. */
+  askFinder = () => {
+    this.setState({ menuOpen: false, tab: 'relevant', dialogue: null });
+    const bar = document.querySelector('[data-filterbar]');
+    if (bar) { const y = bar.parentElement.getBoundingClientRect().top + window.scrollY - 64; if (window.scrollY > y) window.scrollTo({ top: y, behavior: 'smooth' }); }
+  };
   /* CtaLink renders an anchor, so the prompts have to stop the navigation
      the way the carousel's own controls do. */
   askFinderLink = (ev) => { ev.preventDefault(); this.askFinder(); };
@@ -337,7 +364,14 @@ class Component extends DCLogic {
   /* One handler for every field: ListingFilters reports which one moved, and
      the field ids are the state keys. */
   onFilter = (id, next) => this.setState({ [id]: next });
-  toggleFilters = () => this.setState({ filtersOpen: !this.state.filtersOpen });
+  /* Open by default, the fields step aside while the row is pinned so the
+     list keeps the screen; the toggle brings them back, and from then on
+     they stay where the visitor put them. */
+  toggleFilters = () => {
+    const bar = document.querySelector('[data-filterbar]');
+    if (this.state.filtersAuto && this.state.filtersOpen && bar && bar.hasAttribute('data-stuck')) { this.setState({ filtersAuto: false }); return; }
+    this.setState({ filtersOpen: !this.state.filtersOpen, filtersAuto: false });
+  };
   toggleMenu = () => this.setState({ menuOpen: !this.state.menuOpen });
   closeMenu = () => this.setState({ menuOpen: false });
 
@@ -447,6 +481,8 @@ class Component extends DCLogic {
 
     return {
       showFinder: showFinder,
+      showInlineFinder: showFinder && tab === 'relevant' && !dialogue,
+      foldAttr: this.state.filtersAuto && this.state.filtersOpen ? '1' : null,
       tabs: showFinder ? [{ id: 'all', label: 'Allt' }, { id: 'relevant', label: 'Intressanta för dig' }] : [{ id: 'all', label: 'Allt' }],
       tab: showFinder ? tab : 'all',
       setTab: this.setTab,
@@ -465,7 +501,6 @@ class Component extends DCLogic {
       anyFilter: anyFilter,
       clearFilters: this.clearFilters,
       countLine: countLine,
-      showAskNote: showFinder && tab === 'relevant' && !dialogue,
       dialogueLine: showFinder && tab === 'relevant' && dialogue
         ? 'Filtrerar på ' + dialogue.areas.concat(dialogue.sectors).join(', ') + '. De andra står kvar, nedtonade.'
         : '',
