@@ -15,7 +15,7 @@
 <article>
 <section id="banner" style="position:relative;margin-top:calc(-1 * (44px + var(--space-3) * 2));display:flex;flex-direction:column;height:100svh">
 <div style="position:relative;flex:1;min-height:0;overflow:hidden">
-<x-import component-from-global-scope="VingeDesignSystem_8582c7.RasterField" src="../../assets/images/anonymous-05.png" alt="Möte vid ett bord, sett genom en glasvägg" hint-size="100%,100%"></x-import>
+<sc-if value="{{ topImage }}" hint-placeholder-val="{{ true }}"><x-import component-from-global-scope="VingeDesignSystem_8582c7.RasterField" src="../../assets/images/anonymous-05.png" alt="Möte vid ett bord, sett genom en glasvägg" hint-size="100%,100%"></x-import></sc-if>
 <div style="position:absolute;top:calc(44px + var(--space-3) * 2);left:0;right:0;z-index:5">
 <x-import component-from-global-scope="VingeDesignSystem_8582c7.Breadcrumbs" items="{{ trail }}" hint-size="100%,24px"></x-import>
 </div>
@@ -237,7 +237,7 @@
 </div>
 
 </x-dc>
-<script type="text/x-dc" data-dc-script data-props="{&quot;$preview&quot;:{&quot;width&quot;:1440,&quot;height&quot;:900},&quot;goalsAsBand&quot;:{&quot;editor&quot;:&quot;boolean&quot;,&quot;default&quot;:true,&quot;tsType&quot;:&quot;boolean&quot;,&quot;section&quot;:&quot;Editorial blocks&quot;},&quot;pairOffBaseline&quot;:{&quot;editor&quot;:&quot;boolean&quot;,&quot;default&quot;:true,&quot;tsType&quot;:&quot;boolean&quot;,&quot;section&quot;:&quot;Editorial blocks&quot;}}">
+<script type="text/x-dc" data-dc-script data-props="{&quot;$preview&quot;:{&quot;width&quot;:1440,&quot;height&quot;:900},&quot;goalsAsBand&quot;:{&quot;editor&quot;:&quot;boolean&quot;,&quot;default&quot;:true,&quot;tsType&quot;:&quot;boolean&quot;,&quot;section&quot;:&quot;Editorial blocks&quot;},&quot;topImage&quot;:{&quot;editor&quot;:&quot;boolean&quot;,&quot;default&quot;:true,&quot;tsType&quot;:&quot;boolean&quot;,&quot;section&quot;:&quot;Banner&quot;},&quot;pairOffBaseline&quot;:{&quot;editor&quot;:&quot;boolean&quot;,&quot;default&quot;:true,&quot;tsType&quot;:&quot;boolean&quot;,&quot;section&quot;:&quot;Editorial blocks&quot;}}">
 /* The article page holds one lesson: the body is not written in the template,
    it is written in an editor. Everything between the photograph and the footer
    is `RichText` — the tags style themselves, and the page adds no class, no
@@ -360,8 +360,7 @@ class Component extends DCLogic {
     this.sync = () => {
       this.panelShift();
       const img = document.querySelector('#banner [role="img"]');
-      if (!img) return;
-      const over = img.getBoundingClientRect().bottom > HEADER;
+      const over = !!img && img.getBoundingClientRect().bottom > HEADER;
       if (over !== this.state.overBanner) this.setState({ overBanner: over });
     };
     window.addEventListener('scroll', this.sync, { passive: true });
@@ -421,12 +420,22 @@ class Component extends DCLogic {
     return { items: [], utility: [], highlights: [] };
   }
 
+  /* The top image is optional. Without one the banner keeps its full height
+     and its layout: the image's field stays as an empty area in the page
+     ground, the trail where it sat over the image, the title band under it.
+     `?toppbild=nej` shows that state for review. */
+  hasTopImage() {
+    if (typeof location !== 'undefined' && /[?&]toppbild=nej\b/.test(location.search)) return false;
+    return this.props.topImage ?? true;
+  }
+
   renderVals() {
     const band = this.props.goalsAsBand ?? true;
     const nav = this.nav();
     return {
       menuOpen: this.state.menuOpen,
-      overBanner: this.state.overBanner && !this.state.menuOpen,
+      topImage: this.hasTopImage(),
+      overBanner: this.hasTopImage() && this.state.overBanner && !this.state.menuOpen,
       /* The screen fills the slot the title band leaves, so its own 21:9
          aspect must not decide its height. Passed to the component's root,
          not to the mount. */

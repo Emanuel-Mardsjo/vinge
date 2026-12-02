@@ -1,4 +1,4 @@
-/* @ds-bundle: {"format":4,"namespace":"VingeDesignSystem_8582c7","components":[{"name":"Accordion","sourcePath":"components/blocks/Accordion.jsx"},{"name":"ArtworkPin","sourcePath":"components/blocks/ArtworkPin.jsx"},{"name":"Awards","sourcePath":"components/blocks/Awards.jsx"},{"name":"Chapter","sourcePath":"components/blocks/Chapter.jsx"},{"name":"ContentCarousel","sourcePath":"components/blocks/ContentCarousel.jsx"},{"name":"DemoConsole","sourcePath":"components/blocks/DemoConsole.jsx"},{"name":"DEMO_PAGES","sourcePath":"components/blocks/DemoConsole.jsx"},{"name":"FORM_EXAMPLES","sourcePath":"components/blocks/formExamples.jsx"},{"name":"FormBlock","sourcePath":"components/blocks/FormBlock.jsx"},{"name":"EMBED_REFUSAL","sourcePath":"components/blocks/FormBlock.jsx"},{"name":"FORM_SIGNATURES","sourcePath":"components/blocks/FormBlock.jsx"},{"name":"GalleryRow","sourcePath":"components/blocks/GalleryRow.jsx"},{"name":"ImageReveal","sourcePath":"components/blocks/ImageReveal.jsx"},{"name":"ImageScreen","sourcePath":"components/blocks/ImageScreen.jsx"},{"name":"JobList","sourcePath":"components/blocks/JobList.jsx"},{"name":"LabelledBlock","sourcePath":"components/blocks/LabelledBlock.jsx"},{"name":"LinkList","sourcePath":"components/blocks/LinkList.jsx"},{"name":"ListingFilters","sourcePath":"components/blocks/ListingFilters.jsx"},{"name":"Matters","sourcePath":"components/blocks/Matters.jsx"},{"name":"NewsList","sourcePath":"components/blocks/NewsList.jsx"},{"name":"NumberedList","sourcePath":"components/blocks/NumberedList.jsx"},{"name":"VINGE_OFFICES","sourcePath":"components/blocks/OfficeMap.jsx"},{"name":"OfficeMap","sourcePath":"components/blocks/OfficeMap.jsx"},{"name":"OffsetGallery","sourcePath":"components/blocks/OffsetGallery.jsx"},{"name":"PeopleCarousel","sourcePath":"components/blocks/PeopleCarousel.jsx"},{"name":"PodcastEpisodes","sourcePath":"components/blocks/PodcastEpisodes.jsx"},{"name":"Recognition","sourcePath":"components/blocks/Recognition.jsx"},{"name":"Record","sourcePath":"components/blocks/Record.jsx"},{"name":"RichText","sourcePath":"components/blocks/RichText.jsx"},{"name":"SectionLabel","sourcePath":"components/blocks/SectionLabel.jsx"},{"name":"SpecTable","sourcePath":"components/blocks/SpecTable.jsx"},{"name":"StatementBlock","sourcePath":"components/blocks/StatementBlock.jsx"},{"name":"SubscribeBlock","sourcePath":"components/blocks/SubscribeBlock.jsx"},{"name":"Testimonials","sourcePath":"components/blocks/Testimonials.jsx"},{"name":"WordmarkBand","sourcePath":"components/blocks/WordmarkBand.jsx"},{"name":"OrbMark","sourcePath":"components/brand/OrbMark.jsx"},{"name":"ORB_PRESETS","sourcePath":"components/brand/orbBraid.jsx"},{"name":"ChoiceComposer","sourcePath":"components/conversation/ChoiceComposer.jsx"},{"name":"Composer","sourcePath":"components/conversation/Composer.jsx"},{"name":"ContactCard","sourcePath":"components/conversation/ContactCard.jsx"},{"name":"ConversationHeader","sourcePath":"components/conversation/ConversationHeader.jsx"},{"name":"OFFICE_CONTACTS","sourcePath":"components/conversation/ConversationRail.jsx"},{"name":"RailContact","sourcePath":"components/conversation/ConversationRail.jsx"},{"name":"FoundList","sourcePath":"components/conversation/ConversationRail.jsx"},{"name":"ConversationRail","sourcePath":"components/conversation/ConversationRail.jsx"},{"name":"ConversationRegister","sourcePath":"components/conversation/ConversationRegister.jsx"},{"name":"CONVERSATION_STARTERS","sourcePath":"components/conversation/ConversationStarters.jsx"},{"name":"CONVERSATION_STARTERS_V2","sourcePath":"components/conversation/ConversationStarters.jsx"},{"name":"ConversationStarters","sourcePath":"components/conversation/ConversationStarters.jsx"},{"name":"ConversationSurface","sourcePath":"components/conversation/ConversationSurface.jsx"},{"name":"ConversationTurn","sourcePath":"components/conversation/ConversationTurn.jsx"},{"name":"GuidedConversation","sourcePath":"components/conversation/GuidedConversation.jsx"},{"name":"OfferedAnswers","sourcePath":"components/conversation/OfferedAnswers.jsx"},{"name":"CONVERSATION_EVENT","sourcePath":"components/conversation/SiteConversation.jsx"},{"name":"OpenConversation","sourcePath":"components/conversation/SiteConversation.jsx"},{"name":"SiteConversation","sourcePath":"components/conversation/SiteConversation.jsx"},{"name":"GhostLoader","sourcePath":"components/conversation/WorkingIndicator.jsx"},{"name":"WorkingIndicator","sourcePath":"components/conversation/WorkingIndicator.jsx"},{"name":"SCRIPT_FORVARV","sourcePath":"components/conversation/scripts.jsx"},{"name":"SCRIPT_TVIST","sourcePath":"components/conversation/scripts.jsx"},{"name":"SCRIPT_JOBB","sourcePath":"components/conversation/scripts.jsx"},{"name":"SCRIPT_PRIVAT","sourcePath":"components/conversation/scripts.jsx"},{"name":"SCRIPT_NAMN","sourcePath":"components/conversation/scripts.jsx"},{"name":"SCRIPT_HITTA","sourcePath":"components/conversation/scripts.jsx"},{"name":"SCRIPT_KARRIAR","sourcePath":"components/conversation/scripts.jsx"},{"name":"PEOPLE","sourcePath":"components/conversation/scripts.jsx"},{"name":"SCRIPTS","sourcePath":"components/conversation/scripts.jsx"},{"name":"ActionRow","sourcePath":"components/core/ActionRow.jsx"},{"name":"ArrowLink","sourcePath":"components/core/ArrowLink.jsx"},{"name":"CarouselNav","sourcePath":"components/core/CarouselNav.jsx"},{"name":"CtaLink","sourcePath":"components/core/CtaLink.jsx"},{"name":"DotField","sourcePath":"components/core/DotField.jsx"},{"name":"ImageLoad","sourcePath":"components/core/Figure.jsx"},{"name":"Figure","sourcePath":"components/core/Figure.jsx"},{"name":"Mark","sourcePath":"components/core/Mark.jsx"},{"name":"MetaRule","sourcePath":"components/core/MetaLine.jsx"},{"name":"MetaLine","sourcePath":"components/core/MetaLine.jsx"},{"name":"PageGround","sourcePath":"components/core/PageGround.jsx"},{"name":"RasterField","sourcePath":"components/core/RasterField.jsx"},{"name":"RevealEffects","sourcePath":"components/core/RevealEffect.jsx"},{"name":"RevealEffect","sourcePath":"components/core/RevealEffect.jsx"},{"name":"ScrollHold","sourcePath":"components/core/ScrollHold.jsx"},{"name":"Tabs","sourcePath":"components/core/Tabs.jsx"},{"name":"WASH","sourcePath":"components/core/darkGround.jsx"},{"name":"MEDIA","sourcePath":"components/core/darkGround.jsx"},{"name":"MARKS","sourcePath":"components/core/markLibrary.jsx"},{"name":"MARK_NAMES","sourcePath":"components/core/markLibrary.jsx"},{"name":"NOIR_INK","sourcePath":"components/core/noirPlate.jsx"},{"name":"NOIR_PAPER","sourcePath":"components/core/noirPlate.jsx"},{"name":"NOIR_MINT","sourcePath":"components/core/noirPlate.jsx"},{"name":"NOIR_CONTRAST","sourcePath":"components/core/noirPlate.jsx"},{"name":"NoirPlate","sourcePath":"components/core/noirPlate.jsx"},{"name":"SCREEN_R","sourcePath":"components/core/screenShape.jsx"},{"name":"V_ANGLE","sourcePath":"components/core/screenShape.jsx"},{"name":"Checkbox","sourcePath":"components/forms/Checkbox.jsx"},{"name":"CheckboxGroup","sourcePath":"components/forms/CheckboxGroup.jsx"},{"name":"FileField","sourcePath":"components/forms/FileField.jsx"},{"name":"FilterSearch","sourcePath":"components/forms/FilterSearch.jsx"},{"name":"RadioGroup","sourcePath":"components/forms/RadioGroup.jsx"},{"name":"Select","sourcePath":"components/forms/Select.jsx"},{"name":"TextArea","sourcePath":"components/forms/TextArea.jsx"},{"name":"TextField","sourcePath":"components/forms/TextField.jsx"},{"name":"TopicList","sourcePath":"components/forms/TopicList.jsx"},{"name":"FieldLabel","sourcePath":"components/forms/fieldParts.jsx"},{"name":"FieldMessage","sourcePath":"components/forms/fieldParts.jsx"},{"name":"FieldLine","sourcePath":"components/forms/fieldParts.jsx"},{"name":"Icon","sourcePath":"components/icons/Icon.jsx"},{"name":"IconNames","sourcePath":"components/icons/Icon.jsx"},{"name":"IconLibrary","sourcePath":"components/icons/Icon.jsx"},{"name":"CarouselHero","sourcePath":"components/layout/CarouselHero.jsx"},{"name":"CtaBlock","sourcePath":"components/layout/CtaBlock.jsx"},{"name":"Feature","sourcePath":"components/layout/Feature.jsx"},{"name":"Hero","sourcePath":"components/layout/Hero.jsx"},{"name":"ImageTextPair","sourcePath":"components/layout/ImageTextPair.jsx"},{"name":"IndexList","sourcePath":"components/layout/IndexList.jsx"},{"name":"LogoHero","sourcePath":"components/layout/LogoHero.jsx"},{"name":"PageBanner","sourcePath":"components/layout/PageBanner.jsx"},{"name":"Person","sourcePath":"components/layout/Person.jsx"},{"name":"PromptHero","sourcePath":"components/layout/PromptHero.jsx"},{"name":"ProseBlock","sourcePath":"components/layout/ProseBlock.jsx"},{"name":"Statement","sourcePath":"components/layout/Statement.jsx"},{"name":"RISE_DISTANCE","sourcePath":"components/motion/RiseIn.jsx"},{"name":"RISE_DURATION","sourcePath":"components/motion/RiseIn.jsx"},{"name":"RISE_STEP","sourcePath":"components/motion/RiseIn.jsx"},{"name":"RISE_EASING","sourcePath":"components/motion/RiseIn.jsx"},{"name":"RiseIn","sourcePath":"components/motion/RiseIn.jsx"},{"name":"WordFill","sourcePath":"components/motion/WordFill.jsx"},{"name":"BannerContacts","sourcePath":"components/navigation/BannerContacts.jsx"},{"name":"Breadcrumbs","sourcePath":"components/navigation/Breadcrumbs.jsx"},{"name":"ClosingFooter","sourcePath":"components/navigation/ClosingFooter.jsx"},{"name":"MenuHighlights","sourcePath":"components/navigation/MenuHighlights.jsx"},{"name":"OnThisPage","sourcePath":"components/navigation/OnThisPage.jsx"},{"name":"SectionNav","sourcePath":"components/navigation/SectionNav.jsx"},{"name":"SiteHeader","sourcePath":"components/navigation/SiteHeader.jsx"},{"name":"SiteNav","sourcePath":"components/navigation/SiteNav.jsx"},{"name":"TakeoverMenu","sourcePath":"components/navigation/TakeoverMenu.jsx"},{"name":"WordmarkMasthead","sourcePath":"components/navigation/WordmarkMasthead.jsx"},{"name":"SEARCH_CATEGORIES","sourcePath":"components/navigation/siteSearch.jsx"}],"sourceHashes":{"components/blocks/Accordion.jsx":"0b94c7425a63","components/blocks/ArtworkPin.jsx":"4c0c48d39768","components/blocks/Awards.jsx":"57e9e7ee13e6","components/blocks/Chapter.jsx":"f41941619697","components/blocks/ContentCarousel.jsx":"79aa5b5e5ac3","components/blocks/DemoConsole.jsx":"13b5492e046c","components/blocks/FormBlock.jsx":"2d25a0ee1e17","components/blocks/GalleryRow.jsx":"ae2f433c0d88","components/blocks/ImageReveal.jsx":"0c411800f48d","components/blocks/ImageScreen.jsx":"3591f9e4dbcd","components/blocks/JobList.jsx":"ac65e370dbfb","components/blocks/LabelledBlock.jsx":"b3a0b7095954","components/blocks/LinkList.jsx":"74838e586863","components/blocks/ListingFilters.jsx":"20a5b4afd1bb","components/blocks/Matters.jsx":"4a94ba93b0c7","components/blocks/NewsList.jsx":"2325f332d23d","components/blocks/NumberedList.jsx":"7d2d06907940","components/blocks/OfficeMap.jsx":"387b99c2370d","components/blocks/OffsetGallery.jsx":"2ad2d30a61ac","components/blocks/PeopleCarousel.jsx":"412fb2ebe7e5","components/blocks/PodcastEpisodes.jsx":"f84b5e4ce276","components/blocks/Recognition.jsx":"7982d0d697ea","components/blocks/Record.jsx":"729bf08f2ce3","components/blocks/RichText.jsx":"1c09524d87a7","components/blocks/SectionLabel.jsx":"9a937e704962","components/blocks/SpecTable.jsx":"928afa1de281","components/blocks/StatementBlock.jsx":"9735db1b3700","components/blocks/SubscribeBlock.jsx":"867baa1c38bd","components/blocks/Testimonials.jsx":"51e1d74fc60d","components/blocks/WordmarkBand.jsx":"9a1db0d42518","components/blocks/formExamples.jsx":"a0941b4e5c26","components/brand/OrbMark.jsx":"ae6a4c4f23cc","components/brand/orbBraid.jsx":"1e4778c5f1dc","components/conversation/ChoiceComposer.jsx":"d16d6ded38c8","components/conversation/Composer.jsx":"6ecb3903db74","components/conversation/ContactCard.jsx":"a445893e3588","components/conversation/ConversationHeader.jsx":"c28cbe9bc41f","components/conversation/ConversationRail.jsx":"a7f8c5535a5b","components/conversation/ConversationRegister.jsx":"f4247165487c","components/conversation/ConversationStarters.jsx":"a538ed4fe2c3","components/conversation/ConversationSurface.jsx":"7ab91d907fee","components/conversation/ConversationTurn.jsx":"e3a9a5a4475d","components/conversation/GuidedConversation.jsx":"e2205c401281","components/conversation/OfferedAnswers.jsx":"abb92673f146","components/conversation/SiteConversation.jsx":"6156e4e3e17c","components/conversation/WorkingIndicator.jsx":"d779a8498638","components/conversation/scripts.jsx":"67e02aa874df","components/core/ActionRow.jsx":"049f01314d2f","components/core/ArrowLink.jsx":"97d4619d7547","components/core/CarouselNav.jsx":"7d87951f716b","components/core/CtaLink.jsx":"d7a228845574","components/core/DotField.jsx":"31e933fa57bd","components/core/Figure.jsx":"f0d003e16925","components/core/Mark.jsx":"8726517a2c2a","components/core/MetaLine.jsx":"739c896adab3","components/core/PageGround.jsx":"237a95dafda1","components/core/RasterField.jsx":"2f557da81a76","components/core/RevealEffect.jsx":"3f5729b2301b","components/core/ScrollHold.jsx":"d063a780b5a5","components/core/Tabs.jsx":"50ee62b1e22f","components/core/darkGround.jsx":"4fbd6db6e7b9","components/core/focusSource.jsx":"ae174bded419","components/core/headerActions.jsx":"c109886a887a","components/core/markLibrary.jsx":"f0ab4adbf876","components/core/noirPlate.jsx":"05a78b7071a6","components/core/screenShape.jsx":"a40076067a68","components/forms/Checkbox.jsx":"3838a5da09ee","components/forms/CheckboxGroup.jsx":"21ccbf4668ae","components/forms/FileField.jsx":"f114278a6ca2","components/forms/FilterSearch.jsx":"287eadb530b0","components/forms/RadioGroup.jsx":"d977d665c939","components/forms/Select.jsx":"ea83f67f50bd","components/forms/TextArea.jsx":"c1088416cb5a","components/forms/TextField.jsx":"415124cacfa1","components/forms/TopicList.jsx":"a93a4f0ed555","components/forms/fieldParts.jsx":"7c290a8cbe53","components/icons/Icon.jsx":"15893ba460ec","components/icons/iconSet.jsx":"6a4829c0e2d1","components/layout/CarouselHero.jsx":"02007caffe66","components/layout/CtaBlock.jsx":"cd28ff5eb326","components/layout/Feature.jsx":"b2e5098e6f56","components/layout/Hero.jsx":"500ba86b11f2","components/layout/ImageTextPair.jsx":"2fea226eec5b","components/layout/IndexList.jsx":"0cf16ae7e952","components/layout/LogoHero.jsx":"26f5ba63645c","components/layout/PageBanner.jsx":"aac47b042df2","components/layout/Person.jsx":"57e5419f2589","components/layout/PromptHero.jsx":"298d184626ce","components/layout/ProseBlock.jsx":"b455a0e01cfc","components/layout/Statement.jsx":"24c3e84ab4ca","components/motion/RiseIn.jsx":"8516a6d1242e","components/motion/WordFill.jsx":"d1566b42cd20","components/navigation/BannerContacts.jsx":"2beea86e4660","components/navigation/Breadcrumbs.jsx":"6313c5a4f8c6","components/navigation/ClosingFooter.jsx":"af2de1edde13","components/navigation/MenuHighlights.jsx":"9ce8f1e9464c","components/navigation/OnThisPage.jsx":"38bf2ec75a83","components/navigation/SectionNav.jsx":"885c6816297b","components/navigation/SiteHeader.jsx":"a4c2492c9ab3","components/navigation/SiteNav.jsx":"d7ad87d6e3b8","components/navigation/TakeoverMenu.jsx":"a8d73594e758","components/navigation/WordmarkMasthead.jsx":"45d7e0100eed","components/navigation/siteSearch.jsx":"f7b2a9e290b3","deck-stage.js":"f3d3d0a662c0","repo/templates/article-page/ds-base.js":"e47205fdc02f","repo/templates/case-listing/ds-base.js":"e47205fdc02f","repo/templates/case-listing/record-cases.js":"a2c43f9c25ae","repo/templates/case-listing/record.js":"ad151ca7fcc1","repo/templates/content-page/content.js":"fc05ef15590f","repo/templates/content-page/ds-base.js":"e47205fdc02f","repo/templates/content-page/expertis-pages.js":"4ab001580bdb","repo/templates/content-page/karriar-pages.js":"f34d81657707","repo/templates/content-page/om-vinge-kontakt-pages.js":"11920a6e83be","repo/templates/find-a-lawyer/ds-base.js":"e47205fdc02f","repo/templates/landing-page/chapters.js":"0bb3befeb8fc","repo/templates/landing-page/ds-base.js":"e47205fdc02f","repo/templates/landing-page/ds-base.standalone.js":"34cfebdee168","repo/templates/landing-page/people.js":"5c1b48a4c8f3","repo/templates/landing-page/record-cases.js":"a2c43f9c25ae","repo/templates/landing-page/record.js":"55971cbff9ab","repo/templates/news-listing/contactMarks.js":"bd97ba8a0853","repo/templates/news-listing/ds-base.js":"e47205fdc02f","repo/templates/news-listing/news.js":"5edfd3ef5af6","repo/templates/people-listing/ds-base.js":"e47205fdc02f","repo/templates/people-listing/people.js":"e8090543f16c","repo/templates/person-page/ds-base.js":"e47205fdc02f","repo/templates/person-page/mandates.js":"acbd5d03a9de","repo/templates/person-page/people.js":"5c1b48a4c8f3","repo/templates/register/ds-base.js":"e47205fdc02f","repo/templates/register/register-data.js":"36a0fc83ff9a","repo/templates/search-results/ds-base.js":"e47205fdc02f","reports/doc-page.js":"f52ae9c02fca"},"inlinedExternals":[],"unexposedExports":[{"name":"braidFrame","sourcePath":"components/brand/orbBraid.jsx"},{"name":"directory","sourcePath":"components/conversation/scripts.jsx"},{"name":"fieldText","sourcePath":"components/forms/fieldParts.jsx"},{"name":"findIn","sourcePath":"components/navigation/siteSearch.jsx"},{"name":"getHouseImage","sourcePath":"components/core/screenShape.jsx"},{"name":"getRevealEffect","sourcePath":"components/core/RevealEffect.jsx"},{"name":"getRevealImage","sourcePath":"components/core/RevealEffect.jsx"},{"name":"getScreenOptions","sourcePath":"components/core/screenShape.jsx"},{"name":"getScreenShape","sourcePath":"components/core/screenShape.jsx"},{"name":"iconSet","sourcePath":"components/icons/iconSet.jsx"},{"name":"isKeyFocus","sourcePath":"components/forms/fieldParts.jsx"},{"name":"jobId","sourcePath":"components/blocks/JobList.jsx"},{"name":"lineMinPitch","sourcePath":"components/core/screenShape.jsx"},{"name":"listRevealEffects","sourcePath":"components/core/RevealEffect.jsx"},{"name":"loadSearch","sourcePath":"components/navigation/siteSearch.jsx"},{"name":"lookupPerson","sourcePath":"components/conversation/scripts.jsx"},{"name":"mintLogo","sourcePath":"components/core/darkGround.jsx"},{"name":"mountOrb","sourcePath":"components/brand/orbBraid.jsx"},{"name":"noirFilter","sourcePath":"components/core/noirPlate.jsx"},{"name":"noirTone","sourcePath":"components/core/noirPlate.jsx"},{"name":"normOptions","sourcePath":"components/forms/fieldParts.jsx"},{"name":"openConversation","sourcePath":"components/conversation/SiteConversation.jsx"},{"name":"paintNoirPlate","sourcePath":"components/core/noirPlate.jsx"},{"name":"portraitSrc","sourcePath":"components/navigation/siteSearch.jsx"},{"name":"publishHeaderActions","sourcePath":"components/core/headerActions.jsx"},{"name":"readEmbed","sourcePath":"components/blocks/FormBlock.jsx"},{"name":"registerRevealEffect","sourcePath":"components/core/RevealEffect.jsx"},{"name":"revealScale","sourcePath":"components/core/screenShape.jsx"},{"name":"revealWave","sourcePath":"components/core/screenShape.jsx"},{"name":"screenAngleFor","sourcePath":"components/core/screenShape.jsx"},{"name":"screenFill","sourcePath":"components/core/screenShape.jsx"},{"name":"screenMark","sourcePath":"components/core/screenShape.jsx"},{"name":"screenPaths","sourcePath":"components/core/screenShape.jsx"},{"name":"screenPitch","sourcePath":"components/core/screenShape.jsx"},{"name":"screenSteps","sourcePath":"components/core/screenShape.jsx"},{"name":"setHouseImage","sourcePath":"components/core/screenShape.jsx"},{"name":"setRevealEffect","sourcePath":"components/core/RevealEffect.jsx"},{"name":"setRevealImage","sourcePath":"components/core/RevealEffect.jsx"},{"name":"setScreenShape","sourcePath":"components/core/screenShape.jsx"},{"name":"shortenCrumb","sourcePath":"components/navigation/Breadcrumbs.jsx"},{"name":"siteSearch","sourcePath":"components/navigation/siteSearch.jsx"},{"name":"srOnly","sourcePath":"components/forms/fieldParts.jsx"},{"name":"suggestFrom","sourcePath":"components/navigation/siteSearch.jsx"},{"name":"tokenRgb","sourcePath":"components/core/noirPlate.jsx"},{"name":"useFocusSource","sourcePath":"components/core/focusSource.jsx"},{"name":"useGhostHold","sourcePath":"components/conversation/WorkingIndicator.jsx"},{"name":"useHeaderActions","sourcePath":"components/core/headerActions.jsx"},{"name":"useOverDark","sourcePath":"components/core/darkGround.jsx"},{"name":"usePageGround","sourcePath":"components/core/PageGround.jsx"},{"name":"useScreenShape","sourcePath":"components/core/screenShape.jsx"},{"name":"washLogo","sourcePath":"components/core/darkGround.jsx"}]} */
+/* @ds-bundle: {"format":4,"namespace":"VingeDesignSystem_8582c7","components":[{"name":"Accordion","sourcePath":"components/blocks/Accordion.jsx"},{"name":"ArtworkPin","sourcePath":"components/blocks/ArtworkPin.jsx"},{"name":"Awards","sourcePath":"components/blocks/Awards.jsx"},{"name":"Chapter","sourcePath":"components/blocks/Chapter.jsx"},{"name":"ContentCarousel","sourcePath":"components/blocks/ContentCarousel.jsx"},{"name":"DemoConsole","sourcePath":"components/blocks/DemoConsole.jsx"},{"name":"DEMO_PAGES","sourcePath":"components/blocks/DemoConsole.jsx"},{"name":"FORM_EXAMPLES","sourcePath":"components/blocks/formExamples.jsx"},{"name":"FormBlock","sourcePath":"components/blocks/FormBlock.jsx"},{"name":"EMBED_REFUSAL","sourcePath":"components/blocks/FormBlock.jsx"},{"name":"FORM_SIGNATURES","sourcePath":"components/blocks/FormBlock.jsx"},{"name":"GalleryRow","sourcePath":"components/blocks/GalleryRow.jsx"},{"name":"ImageReveal","sourcePath":"components/blocks/ImageReveal.jsx"},{"name":"ImageScreen","sourcePath":"components/blocks/ImageScreen.jsx"},{"name":"JobList","sourcePath":"components/blocks/JobList.jsx"},{"name":"LabelledBlock","sourcePath":"components/blocks/LabelledBlock.jsx"},{"name":"LinkList","sourcePath":"components/blocks/LinkList.jsx"},{"name":"ListingFilters","sourcePath":"components/blocks/ListingFilters.jsx"},{"name":"Matters","sourcePath":"components/blocks/Matters.jsx"},{"name":"NewsList","sourcePath":"components/blocks/NewsList.jsx"},{"name":"NumberedList","sourcePath":"components/blocks/NumberedList.jsx"},{"name":"VINGE_OFFICES","sourcePath":"components/blocks/OfficeMap.jsx"},{"name":"OfficeMap","sourcePath":"components/blocks/OfficeMap.jsx"},{"name":"OffsetGallery","sourcePath":"components/blocks/OffsetGallery.jsx"},{"name":"PeopleCarousel","sourcePath":"components/blocks/PeopleCarousel.jsx"},{"name":"PodcastEpisodes","sourcePath":"components/blocks/PodcastEpisodes.jsx"},{"name":"Recognition","sourcePath":"components/blocks/Recognition.jsx"},{"name":"Record","sourcePath":"components/blocks/Record.jsx"},{"name":"RichText","sourcePath":"components/blocks/RichText.jsx"},{"name":"SectionLabel","sourcePath":"components/blocks/SectionLabel.jsx"},{"name":"SpecTable","sourcePath":"components/blocks/SpecTable.jsx"},{"name":"StatementBlock","sourcePath":"components/blocks/StatementBlock.jsx"},{"name":"SubscribeBlock","sourcePath":"components/blocks/SubscribeBlock.jsx"},{"name":"Testimonials","sourcePath":"components/blocks/Testimonials.jsx"},{"name":"WordmarkBand","sourcePath":"components/blocks/WordmarkBand.jsx"},{"name":"OrbMark","sourcePath":"components/brand/OrbMark.jsx"},{"name":"ORB_PRESETS","sourcePath":"components/brand/orbBraid.jsx"},{"name":"AI_NOTICE","sourcePath":"components/conversation/AiNotice.jsx"},{"name":"AiNotice","sourcePath":"components/conversation/AiNotice.jsx"},{"name":"ChoiceComposer","sourcePath":"components/conversation/ChoiceComposer.jsx"},{"name":"Composer","sourcePath":"components/conversation/Composer.jsx"},{"name":"ContactCard","sourcePath":"components/conversation/ContactCard.jsx"},{"name":"ConversationHeader","sourcePath":"components/conversation/ConversationHeader.jsx"},{"name":"OFFICE_CONTACTS","sourcePath":"components/conversation/ConversationRail.jsx"},{"name":"RailContact","sourcePath":"components/conversation/ConversationRail.jsx"},{"name":"FoundList","sourcePath":"components/conversation/ConversationRail.jsx"},{"name":"ConversationRail","sourcePath":"components/conversation/ConversationRail.jsx"},{"name":"ConversationRegister","sourcePath":"components/conversation/ConversationRegister.jsx"},{"name":"CONVERSATION_STARTERS","sourcePath":"components/conversation/ConversationStarters.jsx"},{"name":"CONVERSATION_STARTERS_V2","sourcePath":"components/conversation/ConversationStarters.jsx"},{"name":"ConversationStarters","sourcePath":"components/conversation/ConversationStarters.jsx"},{"name":"ConversationSurface","sourcePath":"components/conversation/ConversationSurface.jsx"},{"name":"ConversationTurn","sourcePath":"components/conversation/ConversationTurn.jsx"},{"name":"GuidedConversation","sourcePath":"components/conversation/GuidedConversation.jsx"},{"name":"OfferedAnswers","sourcePath":"components/conversation/OfferedAnswers.jsx"},{"name":"CONVERSATION_EVENT","sourcePath":"components/conversation/SiteConversation.jsx"},{"name":"OpenConversation","sourcePath":"components/conversation/SiteConversation.jsx"},{"name":"SiteConversation","sourcePath":"components/conversation/SiteConversation.jsx"},{"name":"GhostLoader","sourcePath":"components/conversation/WorkingIndicator.jsx"},{"name":"WorkingIndicator","sourcePath":"components/conversation/WorkingIndicator.jsx"},{"name":"SCRIPT_FORVARV","sourcePath":"components/conversation/scripts.jsx"},{"name":"SCRIPT_TVIST","sourcePath":"components/conversation/scripts.jsx"},{"name":"SCRIPT_JOBB","sourcePath":"components/conversation/scripts.jsx"},{"name":"SCRIPT_PRIVAT","sourcePath":"components/conversation/scripts.jsx"},{"name":"SCRIPT_NAMN","sourcePath":"components/conversation/scripts.jsx"},{"name":"SCRIPT_HITTA","sourcePath":"components/conversation/scripts.jsx"},{"name":"SCRIPT_KARRIAR","sourcePath":"components/conversation/scripts.jsx"},{"name":"PEOPLE","sourcePath":"components/conversation/scripts.jsx"},{"name":"SCRIPTS","sourcePath":"components/conversation/scripts.jsx"},{"name":"ActionRow","sourcePath":"components/core/ActionRow.jsx"},{"name":"ArrowLink","sourcePath":"components/core/ArrowLink.jsx"},{"name":"CarouselNav","sourcePath":"components/core/CarouselNav.jsx"},{"name":"CtaLink","sourcePath":"components/core/CtaLink.jsx"},{"name":"DotField","sourcePath":"components/core/DotField.jsx"},{"name":"ImageLoad","sourcePath":"components/core/Figure.jsx"},{"name":"Figure","sourcePath":"components/core/Figure.jsx"},{"name":"Mark","sourcePath":"components/core/Mark.jsx"},{"name":"MetaRule","sourcePath":"components/core/MetaLine.jsx"},{"name":"MetaLine","sourcePath":"components/core/MetaLine.jsx"},{"name":"PageGround","sourcePath":"components/core/PageGround.jsx"},{"name":"RasterField","sourcePath":"components/core/RasterField.jsx"},{"name":"RevealEffects","sourcePath":"components/core/RevealEffect.jsx"},{"name":"RevealEffect","sourcePath":"components/core/RevealEffect.jsx"},{"name":"ScrollHold","sourcePath":"components/core/ScrollHold.jsx"},{"name":"Tabs","sourcePath":"components/core/Tabs.jsx"},{"name":"WASH","sourcePath":"components/core/darkGround.jsx"},{"name":"MEDIA","sourcePath":"components/core/darkGround.jsx"},{"name":"MARKS","sourcePath":"components/core/markLibrary.jsx"},{"name":"MARK_NAMES","sourcePath":"components/core/markLibrary.jsx"},{"name":"NOIR_INK","sourcePath":"components/core/noirPlate.jsx"},{"name":"NOIR_PAPER","sourcePath":"components/core/noirPlate.jsx"},{"name":"NOIR_MINT","sourcePath":"components/core/noirPlate.jsx"},{"name":"NOIR_CONTRAST","sourcePath":"components/core/noirPlate.jsx"},{"name":"NoirPlate","sourcePath":"components/core/noirPlate.jsx"},{"name":"SCREEN_R","sourcePath":"components/core/screenShape.jsx"},{"name":"V_ANGLE","sourcePath":"components/core/screenShape.jsx"},{"name":"Checkbox","sourcePath":"components/forms/Checkbox.jsx"},{"name":"CheckboxGroup","sourcePath":"components/forms/CheckboxGroup.jsx"},{"name":"FileField","sourcePath":"components/forms/FileField.jsx"},{"name":"FilterSearch","sourcePath":"components/forms/FilterSearch.jsx"},{"name":"RadioGroup","sourcePath":"components/forms/RadioGroup.jsx"},{"name":"Select","sourcePath":"components/forms/Select.jsx"},{"name":"TextArea","sourcePath":"components/forms/TextArea.jsx"},{"name":"TextField","sourcePath":"components/forms/TextField.jsx"},{"name":"TopicList","sourcePath":"components/forms/TopicList.jsx"},{"name":"FieldLabel","sourcePath":"components/forms/fieldParts.jsx"},{"name":"FieldMessage","sourcePath":"components/forms/fieldParts.jsx"},{"name":"FieldLine","sourcePath":"components/forms/fieldParts.jsx"},{"name":"Icon","sourcePath":"components/icons/Icon.jsx"},{"name":"IconNames","sourcePath":"components/icons/Icon.jsx"},{"name":"IconLibrary","sourcePath":"components/icons/Icon.jsx"},{"name":"CarouselHero","sourcePath":"components/layout/CarouselHero.jsx"},{"name":"CtaBlock","sourcePath":"components/layout/CtaBlock.jsx"},{"name":"Feature","sourcePath":"components/layout/Feature.jsx"},{"name":"Hero","sourcePath":"components/layout/Hero.jsx"},{"name":"ImageTextPair","sourcePath":"components/layout/ImageTextPair.jsx"},{"name":"IndexList","sourcePath":"components/layout/IndexList.jsx"},{"name":"LogoHero","sourcePath":"components/layout/LogoHero.jsx"},{"name":"PageBanner","sourcePath":"components/layout/PageBanner.jsx"},{"name":"Person","sourcePath":"components/layout/Person.jsx"},{"name":"PromptHero","sourcePath":"components/layout/PromptHero.jsx"},{"name":"ProseBlock","sourcePath":"components/layout/ProseBlock.jsx"},{"name":"Statement","sourcePath":"components/layout/Statement.jsx"},{"name":"RISE_DISTANCE","sourcePath":"components/motion/RiseIn.jsx"},{"name":"RISE_DURATION","sourcePath":"components/motion/RiseIn.jsx"},{"name":"RISE_STEP","sourcePath":"components/motion/RiseIn.jsx"},{"name":"RISE_EASING","sourcePath":"components/motion/RiseIn.jsx"},{"name":"RiseIn","sourcePath":"components/motion/RiseIn.jsx"},{"name":"WordFill","sourcePath":"components/motion/WordFill.jsx"},{"name":"BannerContacts","sourcePath":"components/navigation/BannerContacts.jsx"},{"name":"Breadcrumbs","sourcePath":"components/navigation/Breadcrumbs.jsx"},{"name":"ClosingFooter","sourcePath":"components/navigation/ClosingFooter.jsx"},{"name":"MenuHighlights","sourcePath":"components/navigation/MenuHighlights.jsx"},{"name":"OnThisPage","sourcePath":"components/navigation/OnThisPage.jsx"},{"name":"SectionNav","sourcePath":"components/navigation/SectionNav.jsx"},{"name":"SiteHeader","sourcePath":"components/navigation/SiteHeader.jsx"},{"name":"SiteNav","sourcePath":"components/navigation/SiteNav.jsx"},{"name":"TakeoverMenu","sourcePath":"components/navigation/TakeoverMenu.jsx"},{"name":"WordmarkMasthead","sourcePath":"components/navigation/WordmarkMasthead.jsx"},{"name":"SEARCH_CATEGORIES","sourcePath":"components/navigation/siteSearch.jsx"}],"sourceHashes":{"components/blocks/Accordion.jsx":"0b94c7425a63","components/blocks/ArtworkPin.jsx":"4c0c48d39768","components/blocks/Awards.jsx":"57e9e7ee13e6","components/blocks/Chapter.jsx":"f41941619697","components/blocks/ContentCarousel.jsx":"79aa5b5e5ac3","components/blocks/DemoConsole.jsx":"13b5492e046c","components/blocks/FormBlock.jsx":"2d25a0ee1e17","components/blocks/GalleryRow.jsx":"ae2f433c0d88","components/blocks/ImageReveal.jsx":"0c411800f48d","components/blocks/ImageScreen.jsx":"3591f9e4dbcd","components/blocks/JobList.jsx":"ac65e370dbfb","components/blocks/LabelledBlock.jsx":"b3a0b7095954","components/blocks/LinkList.jsx":"74838e586863","components/blocks/ListingFilters.jsx":"20a5b4afd1bb","components/blocks/Matters.jsx":"4a94ba93b0c7","components/blocks/NewsList.jsx":"2325f332d23d","components/blocks/NumberedList.jsx":"7d2d06907940","components/blocks/OfficeMap.jsx":"387b99c2370d","components/blocks/OffsetGallery.jsx":"2ad2d30a61ac","components/blocks/PeopleCarousel.jsx":"412fb2ebe7e5","components/blocks/PodcastEpisodes.jsx":"f84b5e4ce276","components/blocks/Recognition.jsx":"7982d0d697ea","components/blocks/Record.jsx":"729bf08f2ce3","components/blocks/RichText.jsx":"1c09524d87a7","components/blocks/SectionLabel.jsx":"9a937e704962","components/blocks/SpecTable.jsx":"928afa1de281","components/blocks/StatementBlock.jsx":"9735db1b3700","components/blocks/SubscribeBlock.jsx":"867baa1c38bd","components/blocks/Testimonials.jsx":"b95c2ee51b4a","components/blocks/WordmarkBand.jsx":"9a1db0d42518","components/blocks/formExamples.jsx":"a0941b4e5c26","components/brand/OrbMark.jsx":"ae6a4c4f23cc","components/brand/orbBraid.jsx":"1e4778c5f1dc","components/conversation/AiNotice.jsx":"dcc5ae8fc40e","components/conversation/ChoiceComposer.jsx":"d16d6ded38c8","components/conversation/Composer.jsx":"6ecb3903db74","components/conversation/ContactCard.jsx":"a445893e3588","components/conversation/ConversationHeader.jsx":"c28cbe9bc41f","components/conversation/ConversationRail.jsx":"a7f8c5535a5b","components/conversation/ConversationRegister.jsx":"f4247165487c","components/conversation/ConversationStarters.jsx":"a538ed4fe2c3","components/conversation/ConversationSurface.jsx":"7ab91d907fee","components/conversation/ConversationTurn.jsx":"e3a9a5a4475d","components/conversation/GuidedConversation.jsx":"a896ae1b146a","components/conversation/OfferedAnswers.jsx":"abb92673f146","components/conversation/SiteConversation.jsx":"6156e4e3e17c","components/conversation/WorkingIndicator.jsx":"d779a8498638","components/conversation/scripts.jsx":"67e02aa874df","components/core/ActionRow.jsx":"049f01314d2f","components/core/ArrowLink.jsx":"97d4619d7547","components/core/CarouselNav.jsx":"7d87951f716b","components/core/CtaLink.jsx":"d7a228845574","components/core/DotField.jsx":"31e933fa57bd","components/core/Figure.jsx":"f0d003e16925","components/core/Mark.jsx":"8726517a2c2a","components/core/MetaLine.jsx":"739c896adab3","components/core/PageGround.jsx":"237a95dafda1","components/core/RasterField.jsx":"2f557da81a76","components/core/RevealEffect.jsx":"3f5729b2301b","components/core/ScrollHold.jsx":"d063a780b5a5","components/core/Tabs.jsx":"50ee62b1e22f","components/core/darkGround.jsx":"4fbd6db6e7b9","components/core/focusSource.jsx":"ae174bded419","components/core/headerActions.jsx":"c109886a887a","components/core/markLibrary.jsx":"f0ab4adbf876","components/core/noirPlate.jsx":"05a78b7071a6","components/core/screenShape.jsx":"a40076067a68","components/forms/Checkbox.jsx":"3838a5da09ee","components/forms/CheckboxGroup.jsx":"21ccbf4668ae","components/forms/FileField.jsx":"f114278a6ca2","components/forms/FilterSearch.jsx":"287eadb530b0","components/forms/RadioGroup.jsx":"d977d665c939","components/forms/Select.jsx":"ea83f67f50bd","components/forms/TextArea.jsx":"c1088416cb5a","components/forms/TextField.jsx":"415124cacfa1","components/forms/TopicList.jsx":"a93a4f0ed555","components/forms/fieldParts.jsx":"7c290a8cbe53","components/icons/Icon.jsx":"15893ba460ec","components/icons/iconSet.jsx":"6a4829c0e2d1","components/layout/CarouselHero.jsx":"02007caffe66","components/layout/CtaBlock.jsx":"cd28ff5eb326","components/layout/Feature.jsx":"3defaba75d9c","components/layout/Hero.jsx":"500ba86b11f2","components/layout/ImageTextPair.jsx":"2fea226eec5b","components/layout/IndexList.jsx":"0cf16ae7e952","components/layout/LogoHero.jsx":"26f5ba63645c","components/layout/PageBanner.jsx":"aac47b042df2","components/layout/Person.jsx":"57e5419f2589","components/layout/PromptHero.jsx":"ce6d33a4276a","components/layout/ProseBlock.jsx":"b455a0e01cfc","components/layout/Statement.jsx":"24c3e84ab4ca","components/motion/RiseIn.jsx":"8516a6d1242e","components/motion/WordFill.jsx":"d1566b42cd20","components/navigation/BannerContacts.jsx":"2beea86e4660","components/navigation/Breadcrumbs.jsx":"6313c5a4f8c6","components/navigation/ClosingFooter.jsx":"af2de1edde13","components/navigation/MenuHighlights.jsx":"9ce8f1e9464c","components/navigation/OnThisPage.jsx":"38bf2ec75a83","components/navigation/SectionNav.jsx":"885c6816297b","components/navigation/SiteHeader.jsx":"a4c2492c9ab3","components/navigation/SiteNav.jsx":"d7ad87d6e3b8","components/navigation/TakeoverMenu.jsx":"f5c09b3aaf11","components/navigation/WordmarkMasthead.jsx":"45d7e0100eed","components/navigation/siteSearch.jsx":"f7b2a9e290b3","deck-stage.js":"f3d3d0a662c0","repo/templates/article-page/ds-base.js":"e47205fdc02f","repo/templates/case-listing/ds-base.js":"e47205fdc02f","repo/templates/case-listing/record-cases.js":"a2c43f9c25ae","repo/templates/case-listing/record.js":"ad151ca7fcc1","repo/templates/content-page/content.js":"fc05ef15590f","repo/templates/content-page/ds-base.js":"e47205fdc02f","repo/templates/content-page/expertis-pages.js":"4ab001580bdb","repo/templates/content-page/karriar-pages.js":"f34d81657707","repo/templates/content-page/om-vinge-kontakt-pages.js":"11920a6e83be","repo/templates/find-a-lawyer/ds-base.js":"e47205fdc02f","repo/templates/landing-page/chapters.js":"0bb3befeb8fc","repo/templates/landing-page/ds-base.js":"e47205fdc02f","repo/templates/landing-page/ds-base.standalone.js":"34cfebdee168","repo/templates/landing-page/people.js":"5c1b48a4c8f3","repo/templates/landing-page/record-cases.js":"a2c43f9c25ae","repo/templates/landing-page/record.js":"55971cbff9ab","repo/templates/news-listing/contactMarks.js":"bd97ba8a0853","repo/templates/news-listing/ds-base.js":"e47205fdc02f","repo/templates/news-listing/news.js":"5edfd3ef5af6","repo/templates/people-listing/ds-base.js":"e47205fdc02f","repo/templates/people-listing/people.js":"e8090543f16c","repo/templates/person-page/ds-base.js":"e47205fdc02f","repo/templates/person-page/mandates.js":"acbd5d03a9de","repo/templates/person-page/people.js":"5c1b48a4c8f3","repo/templates/register/ds-base.js":"e47205fdc02f","repo/templates/register/register-data.js":"36a0fc83ff9a","repo/templates/search-results/ds-base.js":"e47205fdc02f","reports/doc-page.js":"f52ae9c02fca"},"inlinedExternals":[],"unexposedExports":[{"name":"braidFrame","sourcePath":"components/brand/orbBraid.jsx"},{"name":"directory","sourcePath":"components/conversation/scripts.jsx"},{"name":"fieldText","sourcePath":"components/forms/fieldParts.jsx"},{"name":"findIn","sourcePath":"components/navigation/siteSearch.jsx"},{"name":"getHouseImage","sourcePath":"components/core/screenShape.jsx"},{"name":"getRevealEffect","sourcePath":"components/core/RevealEffect.jsx"},{"name":"getRevealImage","sourcePath":"components/core/RevealEffect.jsx"},{"name":"getScreenOptions","sourcePath":"components/core/screenShape.jsx"},{"name":"getScreenShape","sourcePath":"components/core/screenShape.jsx"},{"name":"iconSet","sourcePath":"components/icons/iconSet.jsx"},{"name":"isKeyFocus","sourcePath":"components/forms/fieldParts.jsx"},{"name":"jobId","sourcePath":"components/blocks/JobList.jsx"},{"name":"lineMinPitch","sourcePath":"components/core/screenShape.jsx"},{"name":"listRevealEffects","sourcePath":"components/core/RevealEffect.jsx"},{"name":"loadSearch","sourcePath":"components/navigation/siteSearch.jsx"},{"name":"lookupPerson","sourcePath":"components/conversation/scripts.jsx"},{"name":"mintLogo","sourcePath":"components/core/darkGround.jsx"},{"name":"mountOrb","sourcePath":"components/brand/orbBraid.jsx"},{"name":"noirFilter","sourcePath":"components/core/noirPlate.jsx"},{"name":"noirTone","sourcePath":"components/core/noirPlate.jsx"},{"name":"normOptions","sourcePath":"components/forms/fieldParts.jsx"},{"name":"openConversation","sourcePath":"components/conversation/SiteConversation.jsx"},{"name":"paintNoirPlate","sourcePath":"components/core/noirPlate.jsx"},{"name":"portraitSrc","sourcePath":"components/navigation/siteSearch.jsx"},{"name":"publishHeaderActions","sourcePath":"components/core/headerActions.jsx"},{"name":"readEmbed","sourcePath":"components/blocks/FormBlock.jsx"},{"name":"registerRevealEffect","sourcePath":"components/core/RevealEffect.jsx"},{"name":"revealScale","sourcePath":"components/core/screenShape.jsx"},{"name":"revealWave","sourcePath":"components/core/screenShape.jsx"},{"name":"screenAngleFor","sourcePath":"components/core/screenShape.jsx"},{"name":"screenFill","sourcePath":"components/core/screenShape.jsx"},{"name":"screenMark","sourcePath":"components/core/screenShape.jsx"},{"name":"screenPaths","sourcePath":"components/core/screenShape.jsx"},{"name":"screenPitch","sourcePath":"components/core/screenShape.jsx"},{"name":"screenSteps","sourcePath":"components/core/screenShape.jsx"},{"name":"setHouseImage","sourcePath":"components/core/screenShape.jsx"},{"name":"setRevealEffect","sourcePath":"components/core/RevealEffect.jsx"},{"name":"setRevealImage","sourcePath":"components/core/RevealEffect.jsx"},{"name":"setScreenShape","sourcePath":"components/core/screenShape.jsx"},{"name":"shortenCrumb","sourcePath":"components/navigation/Breadcrumbs.jsx"},{"name":"siteSearch","sourcePath":"components/navigation/siteSearch.jsx"},{"name":"srOnly","sourcePath":"components/forms/fieldParts.jsx"},{"name":"suggestFrom","sourcePath":"components/navigation/siteSearch.jsx"},{"name":"tokenRgb","sourcePath":"components/core/noirPlate.jsx"},{"name":"useFocusSource","sourcePath":"components/core/focusSource.jsx"},{"name":"useGhostHold","sourcePath":"components/conversation/WorkingIndicator.jsx"},{"name":"useHeaderActions","sourcePath":"components/core/headerActions.jsx"},{"name":"useOverDark","sourcePath":"components/core/darkGround.jsx"},{"name":"usePageGround","sourcePath":"components/core/PageGround.jsx"},{"name":"useScreenShape","sourcePath":"components/core/screenShape.jsx"},{"name":"washLogo","sourcePath":"components/core/darkGround.jsx"}]} */
 
 (() => {
 
@@ -1067,6 +1067,42 @@ const OrbMark = React.forwardRef(function OrbMark({
 });
 Object.assign(__ds_scope, { OrbMark });
 })(); } catch (e) { __ds_ns.__errors.push({ path: "components/brand/OrbMark.jsx", error: String((e && e.message) || e) }); }
+
+// components/conversation/AiNotice.jsx
+try { (() => {
+/* The AI notice: the visitor is told that the finder is an AI, where they type
+   to it, before their first move (EU AI Act, art. 50).
+
+   One editorial text, managed in the CMS, and one rule for where it stands: right
+   next to the place the visitor acts. In every prompt block (start page, footer)
+   it closes the suggestions. On the conversation's opening
+   board it is under the last way in (above them on a phone). It is read once,
+   before the first move, and not repeated under the composer.
+
+   Set in the page's quiet small text. Its position is what sets it apart from the
+   helper copy: no mark, no badge, no banner, no product name.
+
+   Vinge writes the wording. Until it does, the placeholder holds the length of a
+   one-sentence notice so the layout can be judged. */
+const AI_NOTICE = 'Informationstext om att besökaren samtalar med AI. Slutlig formulering från Vinge.';
+function AiNotice({
+  text = AI_NOTICE,
+  style
+}) {
+  if (!text) return null;
+  return /*#__PURE__*/React.createElement("p", {
+    className: "small",
+    "data-ai-notice": "",
+    style: {
+      margin: 0,
+      color: 'var(--text-secondary)',
+      maxWidth: '62ch',
+      ...style
+    }
+  }, text);
+}
+Object.assign(__ds_scope, { AI_NOTICE, AiNotice });
+})(); } catch (e) { __ds_ns.__errors.push({ path: "components/conversation/AiNotice.jsx", error: String((e && e.message) || e) }); }
 
 // components/conversation/ConversationTurn.jsx
 try { (() => {
@@ -15541,6 +15577,8 @@ function GuidedConversation({
   dotSrc,
   onClose,
   inline = false,
+  /* The AI notice under the composer; the CMS text, '' to leave it out. */
+  aiNotice = __ds_scope.AI_NOTICE,
   style
 }) {
   /* The session is read back on mount: the exchange survives the navigation,
@@ -16171,7 +16209,12 @@ function GuidedConversation({
       onNavigate: navigate,
       style: hits && hits.length && !narrowView ? undefined : recede
     }),
-    footer: startersVersion === 'v2' && !talking ? null : /*#__PURE__*/React.createElement(Arrive, {
+    footer: /*#__PURE__*/React.createElement("div", {
+      style: {
+        display: 'grid',
+        gap: 'var(--space-2)'
+      }
+    }, startersVersion === 'v2' && !talking ? null : /*#__PURE__*/React.createElement(Arrive, {
       fresh: startersVersion === 'v2'
     }, /*#__PURE__*/React.createElement(__ds_scope.ChoiceComposer, {
       value: draft,
@@ -16185,7 +16228,7 @@ function GuidedConversation({
       autoFocus: !narrowView,
       dotSrc: dotSrc,
       style: recede
-    }))
+    })))
   }, narrowView && !talking ?
   /*#__PURE__*/
   /* The phone's opening: the switchboard at the top, the errands held
@@ -16204,6 +16247,12 @@ function GuidedConversation({
       borderBottom: 0,
       paddingBottom: 0,
       paddingTop: 'var(--space-2)',
+      ...recede
+    }
+  }), /*#__PURE__*/React.createElement("div", null, /*#__PURE__*/React.createElement(__ds_scope.AiNotice, {
+    text: aiNotice,
+    style: {
+      marginBottom: 'var(--space-3)',
       ...recede
     }
   }), /*#__PURE__*/React.createElement(__ds_scope.ConversationStarters, {
@@ -16227,7 +16276,11 @@ function GuidedConversation({
       onNavigate: navigate
     }) : null : undefined,
     people: __ds_scope.directory()
-  })) : turns.length === 0 && !working ? /*#__PURE__*/React.createElement(__ds_scope.ConversationStarters, {
+  }))) : turns.length === 0 && !working ?
+  /*#__PURE__*/
+  /* The opening board: the notice right under the last way in, read
+     before any of them is taken. */
+  React.createElement("div", null, /*#__PURE__*/React.createElement(__ds_scope.ConversationStarters, {
     key: isOpen && !docked ? "open" : "shut",
     variant: startersVersion,
     groups: starterGroups,
@@ -16248,7 +16301,13 @@ function GuidedConversation({
       onNavigate: navigate
     }) : null : undefined,
     people: __ds_scope.directory()
-  }) : null, turns.map((t, i) => /*#__PURE__*/React.createElement(Arrive, {
+  }), /*#__PURE__*/React.createElement(__ds_scope.AiNotice, {
+    text: aiNotice,
+    style: {
+      marginTop: 'var(--space-3)',
+      ...recede
+    }
+  })) : null, turns.map((t, i) => /*#__PURE__*/React.createElement(Arrive, {
     key: i,
     fresh: !!t.at && Date.now() - t.at < 1500,
     "data-visitor": t.speaker === 'visitor' ? '' : undefined,
@@ -24966,66 +25025,173 @@ try { (() => {
    underlined link, and the photograph as a light RasterField edge to edge
    with the text set on top of it.
 
-   With `film` it is the film block: the still as the same raster, the title
-   centred over it and "Spela filmen" under it as a display-3 underlined link. Play swaps the raster
-   for the player in place, 16:9 on the full grid, with a close under it.
-   The film block has no `link`: play is its one action.
+   With `film` it is the film block, and the still is shown as it is, never
+   as the raster: filmed material is not hidden behind the screen. The title
+   at display-3 above a 16:9 box on the full grid; in the box the still under
+   an even near-black tone, and "Spela filmen" centred on it as a display-3
+   underlined link with the play glyph. The whole picture is the play control.
+   Play swaps the still for the player in the same box (the player only
+   loads, and only starts, on the reader's click; nothing autoplays), with a
+   close under it. The film block has no `link`: play is its one action.
 
    `contained`: the same film module inside another block (Rader's film
-   variants). A 16:9 box in its column, the raster filling it and "Spela
-   filmen" centred on it; play swaps the raster for the player in the same
-   box, the close under it. The heading is optional here (the host block
-   names the film; pass it as `name` for the player's title). `active` false
-   stops the film, as when the host row closes. */
+   variants). The same box in its column, with no title (the host block names
+   the film; pass it as `name` for the player's title). `active` false stops
+   the film, as when the host row closes. */
 
 /* A faint paper-coloured halo round the type: lifts it off the raster without
-   blanking the picture behind it. */
+   blanking the picture behind it (the Feature, not the film block). */
 const HALO = '0 0 0.3em var(--paper), 0 0 0.7em var(--paper), 0 0 1.6em color-mix(in oklab, var(--paper) 85%, transparent)';
 const withAutoplay = u => {
   const s = String(u || '');
   return s + (s.includes('?') ? '&' : '?') + 'autoplay=1';
 };
 
+/* The tone over the still: the photographs' near-black, held light, even over
+   the whole picture (no fade), so the centred words read on any still. */
+const FILM_TONE = 'color-mix(in srgb, var(--noir-shadow) 32%, transparent)';
+
 /* Play is a link in the house voice, not a disc: the display-3 serif,
-   underlined as CtaLink page-end is. Words only, no glyph. */
-function PlayButton({
+   underlined as CtaLink page-end is, with Carbon's play glyph before it.
+   `hot` is the box's hover or focus: the whole picture is the control. */
+function PlayLabel({
   label,
-  name,
-  onClick
+  hot
 }) {
-  const [h, setH] = React.useState(false);
-  return /*#__PURE__*/React.createElement("button", {
-    type: "button",
-    onClick: onClick,
-    onMouseEnter: () => setH(true),
-    onMouseLeave: () => setH(false),
-    "aria-label": name,
+  return /*#__PURE__*/React.createElement("span", {
+    "aria-hidden": "true",
     style: {
-      all: 'unset',
-      boxSizing: 'border-box',
-      cursor: 'pointer',
       display: 'inline-flex',
-      alignItems: 'baseline',
+      alignItems: 'center',
       gap: 'var(--space-2)',
-      color: 'var(--text-primary)',
+      color: 'var(--paper)',
       fontFamily: 'var(--font-display)',
       fontWeight: 'var(--weight-book)',
       fontSize: 'var(--display-3)',
       lineHeight: 'var(--lh-display-3)',
       letterSpacing: 'var(--tracking-display-3)',
       wordSpacing: 'var(--word-spacing-display)',
-      WebkitTextStroke: 'var(--stroke-display) currentColor',
-      textShadow: HALO
+      WebkitTextStroke: 'var(--stroke-display) currentColor'
     }
-  }, /*#__PURE__*/React.createElement("span", {
+  }, /*#__PURE__*/React.createElement(__ds_scope.Icon, {
+    name: "play",
+    size: "lg"
+  }), /*#__PURE__*/React.createElement("span", {
     style: {
       textDecoration: 'underline',
-      textDecorationColor: h ? 'var(--underline-active)' : 'var(--underline-rest)',
-      textDecorationThickness: h ? 2 : 1,
-      textUnderlineOffset: h ? '.30em' : '.18em',
+      textDecorationColor: hot ? 'var(--paper)' : 'color-mix(in srgb, var(--paper) 70%, transparent)',
+      textDecorationThickness: hot ? 2 : 1,
+      textUnderlineOffset: hot ? '.30em' : '.18em',
       transition: 'text-underline-offset 450ms var(--ease-expo), text-decoration-color 450ms var(--ease-expo)'
     }
   }, label));
+}
+
+/* The 16:9 box both film forms share: the still and the centred play, or the player. */
+function FilmBox({
+  film,
+  imageSrc,
+  imageAlt,
+  title,
+  playLabel,
+  closeLabel,
+  playing,
+  setPlaying
+}) {
+  const [hot, setHot] = React.useState(false);
+  const [focus, setFocus] = React.useState(false);
+  return /*#__PURE__*/React.createElement(React.Fragment, null, /*#__PURE__*/React.createElement("div", {
+    style: {
+      position: 'relative',
+      overflow: 'hidden',
+      width: '100%',
+      aspectRatio: '16 / 9',
+      background: 'var(--noir-shadow)'
+    }
+  }, playing ? /*#__PURE__*/React.createElement("iframe", {
+    src: withAutoplay(film),
+    title: title || 'Film',
+    allow: "autoplay; fullscreen; picture-in-picture",
+    allowFullScreen: true,
+    style: {
+      position: 'absolute',
+      inset: 0,
+      width: '100%',
+      height: '100%',
+      border: 0
+    }
+  }) : /*#__PURE__*/React.createElement(React.Fragment, null, imageSrc ? /*#__PURE__*/React.createElement("img", {
+    src: imageSrc,
+    alt: imageAlt,
+    style: {
+      position: 'absolute',
+      inset: 0,
+      width: '100%',
+      height: '100%',
+      objectFit: 'cover',
+      display: 'block'
+    }
+  }) : null, /*#__PURE__*/React.createElement("span", {
+    "aria-hidden": "true",
+    style: {
+      position: 'absolute',
+      inset: 0,
+      background: FILM_TONE
+    }
+  }), /*#__PURE__*/React.createElement("span", {
+    style: {
+      position: 'absolute',
+      inset: 0,
+      display: 'grid',
+      placeItems: 'center',
+      padding: 'var(--space-4)',
+      pointerEvents: 'none'
+    }
+  }, /*#__PURE__*/React.createElement(PlayLabel, {
+    label: playLabel,
+    hot: hot
+  })), /*#__PURE__*/React.createElement("button", {
+    type: "button",
+    "data-film-play": "",
+    "aria-label": playLabel + (title ? ': ' + title : ''),
+    onClick: () => setPlaying(true),
+    onMouseEnter: () => setHot(true),
+    onMouseLeave: () => setHot(false),
+    onFocus: e => {
+      setHot(true);
+      setFocus(e.target.matches(':focus-visible'));
+    },
+    onBlur: () => {
+      setHot(false);
+      setFocus(false);
+    },
+    style: {
+      all: 'unset',
+      position: 'absolute',
+      inset: 0,
+      cursor: 'pointer',
+      outline: focus ? '2px solid var(--paper)' : 'none',
+      outlineOffset: -6
+    }
+  }))), playing ? /*#__PURE__*/React.createElement("p", {
+    style: {
+      margin: 'var(--space-3) 0 0'
+    }
+  }, /*#__PURE__*/React.createElement("button", {
+    type: "button",
+    onClick: () => setPlaying(false),
+    style: {
+      all: 'unset',
+      cursor: 'pointer'
+    }
+  }, /*#__PURE__*/React.createElement("span", {
+    className: "small",
+    style: {
+      textDecoration: 'underline',
+      textUnderlineOffset: '.18em',
+      color: 'var(--text-primary)'
+    }
+  }, closeLabel))) : null);
 }
 function Feature({
   level = 0.5,
@@ -25052,173 +25218,58 @@ function Feature({
     return /*#__PURE__*/React.createElement("div", {
       "data-feature": "film-contained",
       style: style
-    }, /*#__PURE__*/React.createElement("div", {
-      style: {
-        position: 'relative',
-        overflow: 'hidden',
-        width: '100%',
-        aspectRatio: '16 / 9',
-        display: 'grid',
-        placeItems: 'center',
-        background: playing ? 'var(--ink)' : undefined
-      }
-    }, playing ? /*#__PURE__*/React.createElement("iframe", {
-      src: withAutoplay(film),
-      title: filmName || 'Film',
-      allow: "autoplay; fullscreen; picture-in-picture",
-      allowFullScreen: true,
-      style: {
-        position: 'absolute',
-        inset: 0,
-        width: '100%',
-        height: '100%',
-        border: 0
-      }
-    }) : /*#__PURE__*/React.createElement(React.Fragment, null, /*#__PURE__*/React.createElement(__ds_scope.RasterField, {
-      src: imageSrc,
-      alt: imageAlt,
-      level: level
-    }), /*#__PURE__*/React.createElement("div", {
-      style: {
-        position: 'relative',
-        display: 'flex',
-        flexDirection: 'column',
-        alignItems: 'center',
-        gap: 'var(--space-4)',
-        textAlign: 'center',
-        padding: 'var(--space-4)',
-        textShadow: HALO
-      }
-    }, heading ? /*#__PURE__*/React.createElement("h3", {
-      className: "display-3",
-      style: {
-        margin: 0,
-        maxWidth: 'none'
-      }
-    }, heading) : null, /*#__PURE__*/React.createElement(PlayButton, {
-      label: playLabel,
-      name: playLabel + (filmName ? ': ' + filmName : ''),
-      onClick: () => setPlaying(true)
-    })))), playing ? /*#__PURE__*/React.createElement("p", {
-      style: {
-        margin: 'var(--space-3) 0 0',
-        textAlign: 'center'
-      }
-    }, /*#__PURE__*/React.createElement("button", {
-      type: "button",
-      onClick: () => setPlaying(false),
-      style: {
-        all: 'unset',
-        cursor: 'pointer'
-      }
-    }, /*#__PURE__*/React.createElement("span", {
-      className: "small",
-      style: {
-        textDecoration: 'underline',
-        textUnderlineOffset: '.18em',
-        color: 'var(--text-primary)'
-      }
-    }, closeLabel))) : null);
+    }, /*#__PURE__*/React.createElement(FilmBox, {
+      film: film,
+      imageSrc: imageSrc,
+      imageAlt: imageAlt,
+      title: filmName,
+      playLabel: playLabel,
+      closeLabel: closeLabel,
+      playing: playing,
+      setPlaying: setPlaying
+    }));
   }
   if (film) {
     return /*#__PURE__*/React.createElement("section", {
       "data-feature": "film",
       style: style
     }, /*#__PURE__*/React.createElement("div", {
-      className: "full-bleed",
-      style: {
-        position: 'relative',
-        overflow: 'hidden',
-        display: 'grid',
-        alignContent: 'center',
-        minHeight: 'min(78svh, 760px)',
-        paddingBlock: 'var(--section-gap)'
-      }
-    }, playing ? null : /*#__PURE__*/React.createElement(__ds_scope.RasterField, {
-      src: imageSrc,
-      alt: imageAlt,
-      level: level
-    }), /*#__PURE__*/React.createElement("div", {
-      className: "grid",
-      style: {
-        position: 'relative',
-        justifyItems: 'center',
-        textAlign: 'center'
-      }
-    }, playing ? /*#__PURE__*/React.createElement("div", {
-      style: {
-        gridColumn: '1 / -1',
-        width: '100%',
-        display: 'flex',
-        flexDirection: 'column',
-        alignItems: 'center',
-        gap: 'var(--space-4)'
-      }
+      className: "grid"
     }, /*#__PURE__*/React.createElement("div", {
       style: {
-        position: 'relative',
-        width: '100%',
-        aspectRatio: '16 / 9',
-        background: 'var(--ink)'
-      }
-    }, /*#__PURE__*/React.createElement("iframe", {
-      src: withAutoplay(film),
-      title: typeof heading === 'string' ? heading : 'Film',
-      allow: "autoplay; fullscreen; picture-in-picture",
-      allowFullScreen: true,
-      style: {
-        position: 'absolute',
-        inset: 0,
-        width: '100%',
-        height: '100%',
-        border: 0
-      }
-    })), /*#__PURE__*/React.createElement("button", {
-      type: "button",
-      onClick: () => setPlaying(false),
-      style: {
-        all: 'unset',
-        cursor: 'pointer'
-      }
-    }, /*#__PURE__*/React.createElement("span", {
-      className: "small",
-      style: {
-        textDecoration: 'underline',
-        textUnderlineOffset: '.18em',
-        color: 'var(--text-primary)'
-      }
-    }, closeLabel))) : /*#__PURE__*/React.createElement("div", {
-      style: {
         gridColumn: '1 / -1',
-        display: 'flex',
-        flexDirection: 'column',
-        alignItems: 'center',
-        gap: 'var(--space-5)',
-        textShadow: HALO
+        marginBottom: 'var(--space-4)'
       }
     }, kicker ? /*#__PURE__*/React.createElement("p", {
       className: "small",
       style: {
-        margin: 0,
+        margin: '0 0 var(--space-2)',
         color: 'var(--text-secondary)'
       }
     }, kicker) : null, /*#__PURE__*/React.createElement("h2", {
-      className: "display-2",
+      className: "display-3",
       style: {
-        margin: 0,
-        maxWidth: 'none'
+        margin: 0
       }
     }, heading), body ? /*#__PURE__*/React.createElement("p", {
       className: "prose",
       style: {
-        margin: 0,
-        marginInline: 'auto'
+        margin: 'var(--space-3) 0 0'
       }
-    }, body) : null, /*#__PURE__*/React.createElement(PlayButton, {
-      label: playLabel,
-      name: playLabel + (typeof heading === 'string' ? ': ' + heading : ''),
-      onClick: () => setPlaying(true)
-    })))));
+    }, body) : null), /*#__PURE__*/React.createElement("div", {
+      style: {
+        gridColumn: '1 / -1'
+      }
+    }, /*#__PURE__*/React.createElement(FilmBox, {
+      film: film,
+      imageSrc: imageSrc,
+      imageAlt: imageAlt,
+      title: filmName,
+      playLabel: playLabel,
+      closeLabel: closeLabel,
+      playing: playing,
+      setPlaying: setPlaying
+    }))));
   }
   return /*#__PURE__*/React.createElement("section", {
     "data-feature": "",
@@ -26169,6 +26220,8 @@ function PromptHero({
   onSubmit,
   dotSrc = null,
   aside = 'Beskriv din situation med egna ord. Du får relevanta perspektiv, erfarenheter och personer utifrån det du behöver.',
+  /* The AI notice under the aside; the CMS text, '' to leave it out. */
+  notice = __ds_scope.AI_NOTICE,
   effect,
   inverted = false,
   style
@@ -26469,7 +26522,13 @@ function PromptHero({
       e.currentTarget.style.borderBottomColor = 'var(--rule-hairline)';
     },
     style: rowStyle
-  }, text))))), /*#__PURE__*/React.createElement("div", {
+  }, text)))), /*#__PURE__*/React.createElement(__ds_scope.AiNotice, {
+    text: notice,
+    style: {
+      marginTop: 'var(--space-3)',
+      ...enter(2 + suggestions.length)
+    }
+  })), /*#__PURE__*/React.createElement("div", {
     style: {
       marginTop: 'var(--space-2)',
       alignSelf: 'start',
@@ -26963,9 +27022,41 @@ try { (() => {
 
    Set in the display face at the passage leading, centred, under a quote mark
    at page scale. The mark is the block's only ornament — no ground, no card and
-   no rule around a testimonial. */
+   no rule around a testimonial.
+
+   Two sizes, chosen by the set's longest quote. Quotes are verbatim, and the
+   ranking guides publish some that run to forty words; at display-2 those
+   reach seven lines and, since every slide is as tall as the tallest, open a
+   hole under every short quote in the set. When any quote is longer than
+   `longAt` characters, the whole set is set one step down, at display-3 with
+   its small-size tracking. The size is the set's, never the slide's, so it
+   does not change while the reader pages. Counted in characters rather than
+   measured in lines: the count is the same on every screen and on the server,
+   so a quote never changes size as it loads or as the window is resized. */
 
 const COPIES = 3;
+
+/* The two quote sizes. Display-3 carries the tracking, word spacing and
+   stroke every Vinge setting under 40px takes. */
+const QUOTE_SIZE = {
+  short: {
+    fontSize: 'var(--display-2)',
+    letterSpacing: 'var(--tracking-display-2)'
+  },
+  long: {
+    fontSize: 'var(--display-3)',
+    letterSpacing: 'var(--tracking-display-3)',
+    wordSpacing: 'var(--word-spacing-display)',
+    WebkitTextStroke: 'var(--stroke-display) currentColor'
+  }
+};
+const QUOTE_FACE = {
+  margin: 0,
+  fontFamily: 'var(--font-display)',
+  fontWeight: 'var(--weight-book)',
+  lineHeight: 'var(--lh-display-passage)',
+  textWrap: 'pretty'
+};
 function Testimonials({
   items = [],
   /* The quote mark over the set. Swedish typographic quotes, at page scale. */
@@ -26974,6 +27065,13 @@ function Testimonials({
      neighbours peek through — under about 0.5 the peek starts reading as a
      second column rather than as the set continuing. */
   width = 0.58,
+  /* The same share on a phone. At 0.58 of a phone's column a quote at
+     display size wraps every two or three words. */
+  narrowWidth = 0.84,
+  /* Characters past which a quote counts as long, and one long quote sets
+     the whole set at display-3. 120 is about four lines of display-2 on a
+     laptop and on a wide screen. */
+  longAt = 120,
   /* The peek's ink, as an opacity. Weak enough not to be read, strong enough
      to be seen as words. */
   peek = 0.16,
@@ -26994,7 +27092,9 @@ function Testimonials({
   const [vw, setVw] = React.useState(0);
   const [tall, setTall] = React.useState(0);
   const [active, setActive] = React.useState(n);
-  const slideW = w ? Math.round(w * width) : 0;
+  const share = vw && vw < 768 ? narrowWidth : width;
+  const slideW = w ? Math.round(w * share) : 0;
+  const quoteSize = QUOTE_SIZE[items.some(it => String(it.quote || '').length > longAt) ? 'long' : 'short'];
   const gap = w ? Math.round(w * 0.05) : 0;
   const pitch = slideW + gap;
 
@@ -27045,7 +27145,7 @@ function Testimonials({
     const t = window.setTimeout(read, 200);
     if (document.fonts && document.fonts.ready) document.fonts.ready.then(read).catch(() => {});
     return () => window.clearTimeout(t);
-  }, [slideW, n]);
+  }, [slideW, n, longAt]);
 
   /* Open on the middle copy, so there is a copy to cross in either direction
      before the first normalisation. */
@@ -27170,18 +27270,13 @@ function Testimonials({
       style: {
         marginTop: 'var(--space-5)',
         marginInline: 'auto',
-        maxWidth: Math.round(width * 100) + '%'
+        maxWidth: Math.round(share * 100) + '%'
       }
     }, /*#__PURE__*/React.createElement(__ds_scope.WordFill, {
       as: "blockquote",
       style: {
-        margin: 0,
-        fontFamily: 'var(--font-display)',
-        fontWeight: 'var(--weight-book)',
-        fontSize: 'var(--display-2)',
-        lineHeight: 'var(--lh-display-passage)',
-        letterSpacing: 'var(--tracking-display-2)',
-        textWrap: 'pretty'
+        ...QUOTE_FACE,
+        ...quoteSize
       }
     }, it.quote), it.source ? /*#__PURE__*/React.createElement("figcaption", {
       className: "small",
@@ -27264,7 +27359,7 @@ function Testimonials({
       },
       "aria-hidden": on ? undefined : 'true',
       style: {
-        flex: slideW ? '0 0 ' + slideW + 'px' : '0 0 58%',
+        flex: slideW ? '0 0 ' + slideW + 'px' : '0 0 ' + Math.round(share * 100) + '%',
         minWidth: 0,
         margin: 0,
         scrollSnapAlign: 'center',
@@ -27282,13 +27377,8 @@ function Testimonials({
       playKey: shown,
       duration: fillDuration,
       style: {
-        margin: 0,
-        fontFamily: 'var(--font-display)',
-        fontWeight: 'var(--weight-book)',
-        fontSize: 'var(--display-2)',
-        lineHeight: 'var(--lh-display-passage)',
-        letterSpacing: 'var(--tracking-display-2)',
-        textWrap: 'pretty'
+        ...QUOTE_FACE,
+        ...quoteSize
       }
     }, it.quote), it.source ? /*#__PURE__*/React.createElement("figcaption", {
       className: "small",
@@ -30816,7 +30906,11 @@ function TakeoverMenu({
     const item = itemRefs.current[expanded];
     if (!box || !item) return;
     const raf = window.requestAnimationFrame(() => {
-      const top = () => item.getBoundingClientRect().top - box.getBoundingClientRect().top + box.scrollTop - 96;
+      /* Lands just under the search band, which stays stuck over the top of
+         the scroll; under the band it would be hidden. */
+      const band = box.querySelector('[data-menu-search]');
+      const clear = band ? band.offsetHeight + 16 : 96;
+      const top = () => item.getBoundingClientRect().top - box.getBoundingClientRect().top + box.scrollTop - clear;
       const max = () => Math.max(0, Math.min(top(), box.scrollHeight - box.clientHeight));
       /* Same duration and curve as the fold-out itself, so the view opens
          with the level rather than after it. */
@@ -31306,18 +31400,24 @@ function TakeoverMenu({
       '--paper': 'var(--paper-header)',
       '--text-primary': 'var(--paper-header)',
       '--focus-ring': 'var(--paper-header)',
-      ...(sm ? {
+      ...(sm
+      /* Stuck at the top of the menu's scroll and reaching up behind the
+         masthead, so the list scrolls away under ink instead of showing
+         through beside the wordmark. A sticky offset counts from inside
+         the menu's top padding, hence the negative top: the band has to
+         rest where it starts, or it is pushed down over the first item. */ ? {
         order: -2,
         position: 'sticky',
-        top: 'calc(44px + var(--space-3) * 2)',
+        top: 'calc(-1 * (var(--space-5) + 44px))',
         zIndex: 4,
         flexShrink: 0,
         display: 'flex',
         background: 'var(--ink)',
-        marginTop: 'calc(var(--space-3) * 2 - var(--space-5))',
+        marginTop: 'calc(-1 * (var(--space-5) + 44px))',
         marginInline: 'calc(-1 * var(--margin))',
         paddingInline: 'var(--margin)',
-        paddingBlock: 'var(--space-1)',
+        paddingTop: 'calc(44px + var(--space-3) * 2 + var(--space-1))',
+        paddingBottom: 'var(--space-1)',
         minHeight: 44,
         alignItems: 'center'
       } : {
@@ -31432,7 +31532,11 @@ function TakeoverMenu({
       display: 'contents'
     } : {
       display: 'grid',
-      gridTemplateColumns: highlights.length ? 'auto minmax(0, 1fr) minmax(0, 40%)' : 'auto minmax(0, 1fr)',
+      /* The first level keeps its one-line names; the second level
+      keeps room for a name of the small size (12rem) and the picture
+      column gives way first. It used to be the other way round, and at
+      1024 the second level was 106px wide and cut its names. */
+      gridTemplateColumns: highlights.length ? 'max-content minmax(12rem, 1fr) minmax(0, 40%)' : 'max-content minmax(12rem, 1fr)',
       columnGap: 'var(--space-4)',
       alignItems: 'end',
       height: '100%',
@@ -31680,7 +31784,8 @@ function TakeoverMenu({
       listStyle: 'none',
       margin: 0,
       padding: 0,
-      display: 'grid'
+      display: 'grid',
+      gridTemplateColumns: 'minmax(0, 1fr)'
     }
   }, kids.map((kid, i) => /*#__PURE__*/React.createElement("li", {
     key: kid.href || kid.label
@@ -31708,7 +31813,14 @@ function TakeoverMenu({
       opacity: 0,
       transition: 'color .3s cubic-bezier(0.19,1,0.22,1)'
     }
-  }, /*#__PURE__*/React.createElement("span", null, kid.label), /*#__PURE__*/React.createElement("span", {
+  }, /*#__PURE__*/React.createElement("span", {
+    style: {
+      minWidth: 0,
+      overflowWrap: 'break-word'
+    }
+  }, String(kid.label).split('/').map((part, j) => j ? /*#__PURE__*/React.createElement(React.Fragment, {
+    key: j
+  }, "/", /*#__PURE__*/React.createElement("wbr", null), part) : part)), /*#__PURE__*/React.createElement("span", {
     "aria-hidden": "true",
     style: {
       fontFamily: 'var(--font-text)',
@@ -54728,6 +54840,10 @@ __ds_ns.WordmarkBand = __ds_scope.WordmarkBand;
 __ds_ns.OrbMark = __ds_scope.OrbMark;
 
 __ds_ns.ORB_PRESETS = __ds_scope.ORB_PRESETS;
+
+__ds_ns.AI_NOTICE = __ds_scope.AI_NOTICE;
+
+__ds_ns.AiNotice = __ds_scope.AiNotice;
 
 __ds_ns.ChoiceComposer = __ds_scope.ChoiceComposer;
 
