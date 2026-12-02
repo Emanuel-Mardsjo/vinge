@@ -32,7 +32,7 @@
 <sc-for list="{{ g.people }}" as="p" hint-placeholder-count="4">
 <a href="{{ p.href }}" onMouseEnter="{{ p.enter }}" onMouseLeave="{{ leave }}" onFocus="{{ p.enter }}" onBlur="{{ leave }}" data-person="" style="display:block;min-width:0;color:inherit;text-decoration:none">
 <div style="position:relative;width:100%;aspect-ratio:var(--ratio-portrait);background:var(--surface-tint);overflow:hidden">
-<x-import component-from-global-scope="VingeDesignSystem_8582c7.ImageReveal" src="{{ p.imageSrc }}" alt="{{ p.name }}" ratio="4:5" grid-size="{{ gridSize }}" dynamics="{{ dynamics }}" play-at="{{ playAt }}" duration="{{ duration }}" resolved="{{ p.resolved }}" hint-size="100%,100%"></x-import>
+<x-import component-from-global-scope="VingeDesignSystem_8582c7.ImageReveal" src="{{ p.imageSrc }}" alt="{{ p.name }}" ratio="4:5" direct="{{ true }}" resolved="{{ p.resolved }}" hint-size="100%,100%"></x-import>
 </div>
 <p class="small" style="margin:var(--space-2) 0 0;max-width:none">{{ p.name }}</p>
 <p class="small" style="margin:2px 0 0;max-width:none;color:var(--text-secondary)">{{ p.roles }}</p>
@@ -269,10 +269,6 @@ class Component extends DCLogic {
       groups: groups,
       bodyLines: this.props.descriptionLines ?? 3,
       leave: this.leave,
-      gridSize: 5,
-      dynamics: 0.45,
-      playAt: 0.6,
-      duration: 1600,
       submitFinder: this.submitFinder,
       menuOpen: this.state.menuOpen,
       toggleMenu: this.toggleMenu,

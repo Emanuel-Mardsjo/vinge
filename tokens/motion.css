@@ -22,7 +22,7 @@
 
   /* The halftone screen's mark, everywhere: dots, or short strokes cut like the V's left stroke. */
   --screen-shape: lines; /* @kind other */
-  --screen-line-aspect: 3; /* @kind other */ /* stroke height to width */
+  --screen-line-aspect: 2.25; /* @kind other */ /* stroke height to width */
   --screen-line-grid: square; /* @kind other */ /* square (canon): strokes on an upright grid | house: the 18° lattice */
   --screen-line-taper: off; /* @kind other */ /* on: light tones shrink toward a dot */
 }

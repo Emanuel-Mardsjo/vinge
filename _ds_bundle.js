@@ -1,4 +1,4 @@
-/* @ds-bundle: {"format":4,"namespace":"VingeDesignSystem_8582c7","components":[{"name":"Accordion","sourcePath":"components/blocks/Accordion.jsx"},{"name":"ArtworkPin","sourcePath":"components/blocks/ArtworkPin.jsx"},{"name":"Awards","sourcePath":"components/blocks/Awards.jsx"},{"name":"Chapter","sourcePath":"components/blocks/Chapter.jsx"},{"name":"ContentCarousel","sourcePath":"components/blocks/ContentCarousel.jsx"},{"name":"DemoConsole","sourcePath":"components/blocks/DemoConsole.jsx"},{"name":"DEMO_PAGES","sourcePath":"components/blocks/DemoConsole.jsx"},{"name":"FORM_EXAMPLES","sourcePath":"components/blocks/formExamples.jsx"},{"name":"FormBlock","sourcePath":"components/blocks/FormBlock.jsx"},{"name":"EMBED_REFUSAL","sourcePath":"components/blocks/FormBlock.jsx"},{"name":"FORM_SIGNATURES","sourcePath":"components/blocks/FormBlock.jsx"},{"name":"GalleryRow","sourcePath":"components/blocks/GalleryRow.jsx"},{"name":"ImageReveal","sourcePath":"components/blocks/ImageReveal.jsx"},{"name":"ImageScreen","sourcePath":"components/blocks/ImageScreen.jsx"},{"name":"JobList","sourcePath":"components/blocks/JobList.jsx"},{"name":"LabelledBlock","sourcePath":"components/blocks/LabelledBlock.jsx"},{"name":"LinkList","sourcePath":"components/blocks/LinkList.jsx"},{"name":"ListingFilters","sourcePath":"components/blocks/ListingFilters.jsx"},{"name":"Matters","sourcePath":"components/blocks/Matters.jsx"},{"name":"NewsList","sourcePath":"components/blocks/NewsList.jsx"},{"name":"NumberedList","sourcePath":"components/blocks/NumberedList.jsx"},{"name":"VINGE_OFFICES","sourcePath":"components/blocks/OfficeMap.jsx"},{"name":"OfficeMap","sourcePath":"components/blocks/OfficeMap.jsx"},{"name":"OffsetGallery","sourcePath":"components/blocks/OffsetGallery.jsx"},{"name":"PeopleCarousel","sourcePath":"components/blocks/PeopleCarousel.jsx"},{"name":"PodcastEpisodes","sourcePath":"components/blocks/PodcastEpisodes.jsx"},{"name":"Recognition","sourcePath":"components/blocks/Recognition.jsx"},{"name":"Record","sourcePath":"components/blocks/Record.jsx"},{"name":"RichText","sourcePath":"components/blocks/RichText.jsx"},{"name":"SectionLabel","sourcePath":"components/blocks/SectionLabel.jsx"},{"name":"SpecTable","sourcePath":"components/blocks/SpecTable.jsx"},{"name":"StatementBlock","sourcePath":"components/blocks/StatementBlock.jsx"},{"name":"SubscribeBlock","sourcePath":"components/blocks/SubscribeBlock.jsx"},{"name":"Testimonials","sourcePath":"components/blocks/Testimonials.jsx"},{"name":"WordmarkBand","sourcePath":"components/blocks/WordmarkBand.jsx"},{"name":"OrbMark","sourcePath":"components/brand/OrbMark.jsx"},{"name":"ORB_PRESETS","sourcePath":"components/brand/orbBraid.jsx"},{"name":"AI_NOTICE","sourcePath":"components/conversation/AiNotice.jsx"},{"name":"AiNotice","sourcePath":"components/conversation/AiNotice.jsx"},{"name":"ChoiceComposer","sourcePath":"components/conversation/ChoiceComposer.jsx"},{"name":"Composer","sourcePath":"components/conversation/Composer.jsx"},{"name":"ContactCard","sourcePath":"components/conversation/ContactCard.jsx"},{"name":"ConversationHeader","sourcePath":"components/conversation/ConversationHeader.jsx"},{"name":"OFFICE_CONTACTS","sourcePath":"components/conversation/ConversationRail.jsx"},{"name":"RailContact","sourcePath":"components/conversation/ConversationRail.jsx"},{"name":"FoundList","sourcePath":"components/conversation/ConversationRail.jsx"},{"name":"ConversationRail","sourcePath":"components/conversation/ConversationRail.jsx"},{"name":"ConversationRegister","sourcePath":"components/conversation/ConversationRegister.jsx"},{"name":"CONVERSATION_STARTERS","sourcePath":"components/conversation/ConversationStarters.jsx"},{"name":"CONVERSATION_STARTERS_V2","sourcePath":"components/conversation/ConversationStarters.jsx"},{"name":"ConversationStarters","sourcePath":"components/conversation/ConversationStarters.jsx"},{"name":"ConversationSurface","sourcePath":"components/conversation/ConversationSurface.jsx"},{"name":"ConversationTurn","sourcePath":"components/conversation/ConversationTurn.jsx"},{"name":"GuidedConversation","sourcePath":"components/conversation/GuidedConversation.jsx"},{"name":"OfferedAnswers","sourcePath":"components/conversation/OfferedAnswers.jsx"},{"name":"CONVERSATION_EVENT","sourcePath":"components/conversation/SiteConversation.jsx"},{"name":"OpenConversation","sourcePath":"components/conversation/SiteConversation.jsx"},{"name":"SiteConversation","sourcePath":"components/conversation/SiteConversation.jsx"},{"name":"GhostLoader","sourcePath":"components/conversation/WorkingIndicator.jsx"},{"name":"WorkingIndicator","sourcePath":"components/conversation/WorkingIndicator.jsx"},{"name":"SCRIPT_FORVARV","sourcePath":"components/conversation/scripts.jsx"},{"name":"SCRIPT_TVIST","sourcePath":"components/conversation/scripts.jsx"},{"name":"SCRIPT_JOBB","sourcePath":"components/conversation/scripts.jsx"},{"name":"SCRIPT_PRIVAT","sourcePath":"components/conversation/scripts.jsx"},{"name":"SCRIPT_NAMN","sourcePath":"components/conversation/scripts.jsx"},{"name":"SCRIPT_HITTA","sourcePath":"components/conversation/scripts.jsx"},{"name":"SCRIPT_KARRIAR","sourcePath":"components/conversation/scripts.jsx"},{"name":"PEOPLE","sourcePath":"components/conversation/scripts.jsx"},{"name":"SCRIPTS","sourcePath":"components/conversation/scripts.jsx"},{"name":"ActionRow","sourcePath":"components/core/ActionRow.jsx"},{"name":"ArrowLink","sourcePath":"components/core/ArrowLink.jsx"},{"name":"CarouselNav","sourcePath":"components/core/CarouselNav.jsx"},{"name":"CtaLink","sourcePath":"components/core/CtaLink.jsx"},{"name":"DotField","sourcePath":"components/core/DotField.jsx"},{"name":"ImageLoad","sourcePath":"components/core/Figure.jsx"},{"name":"Figure","sourcePath":"components/core/Figure.jsx"},{"name":"Mark","sourcePath":"components/core/Mark.jsx"},{"name":"MetaRule","sourcePath":"components/core/MetaLine.jsx"},{"name":"MetaLine","sourcePath":"components/core/MetaLine.jsx"},{"name":"PageGround","sourcePath":"components/core/PageGround.jsx"},{"name":"RasterField","sourcePath":"components/core/RasterField.jsx"},{"name":"RevealEffects","sourcePath":"components/core/RevealEffect.jsx"},{"name":"RevealEffect","sourcePath":"components/core/RevealEffect.jsx"},{"name":"ScrollHold","sourcePath":"components/core/ScrollHold.jsx"},{"name":"Tabs","sourcePath":"components/core/Tabs.jsx"},{"name":"WASH","sourcePath":"components/core/darkGround.jsx"},{"name":"MEDIA","sourcePath":"components/core/darkGround.jsx"},{"name":"MARKS","sourcePath":"components/core/markLibrary.jsx"},{"name":"MARK_NAMES","sourcePath":"components/core/markLibrary.jsx"},{"name":"NOIR_INK","sourcePath":"components/core/noirPlate.jsx"},{"name":"NOIR_PAPER","sourcePath":"components/core/noirPlate.jsx"},{"name":"NOIR_MINT","sourcePath":"components/core/noirPlate.jsx"},{"name":"NOIR_CONTRAST","sourcePath":"components/core/noirPlate.jsx"},{"name":"NoirPlate","sourcePath":"components/core/noirPlate.jsx"},{"name":"SCREEN_R","sourcePath":"components/core/screenShape.jsx"},{"name":"V_ANGLE","sourcePath":"components/core/screenShape.jsx"},{"name":"Checkbox","sourcePath":"components/forms/Checkbox.jsx"},{"name":"CheckboxGroup","sourcePath":"components/forms/CheckboxGroup.jsx"},{"name":"FileField","sourcePath":"components/forms/FileField.jsx"},{"name":"FilterSearch","sourcePath":"components/forms/FilterSearch.jsx"},{"name":"RadioGroup","sourcePath":"components/forms/RadioGroup.jsx"},{"name":"Select","sourcePath":"components/forms/Select.jsx"},{"name":"TextArea","sourcePath":"components/forms/TextArea.jsx"},{"name":"TextField","sourcePath":"components/forms/TextField.jsx"},{"name":"TopicList","sourcePath":"components/forms/TopicList.jsx"},{"name":"FieldLabel","sourcePath":"components/forms/fieldParts.jsx"},{"name":"FieldMessage","sourcePath":"components/forms/fieldParts.jsx"},{"name":"FieldLine","sourcePath":"components/forms/fieldParts.jsx"},{"name":"Icon","sourcePath":"components/icons/Icon.jsx"},{"name":"IconNames","sourcePath":"components/icons/Icon.jsx"},{"name":"IconLibrary","sourcePath":"components/icons/Icon.jsx"},{"name":"CarouselHero","sourcePath":"components/layout/CarouselHero.jsx"},{"name":"CtaBlock","sourcePath":"components/layout/CtaBlock.jsx"},{"name":"Feature","sourcePath":"components/layout/Feature.jsx"},{"name":"Hero","sourcePath":"components/layout/Hero.jsx"},{"name":"ImageTextPair","sourcePath":"components/layout/ImageTextPair.jsx"},{"name":"IndexList","sourcePath":"components/layout/IndexList.jsx"},{"name":"LogoHero","sourcePath":"components/layout/LogoHero.jsx"},{"name":"PageBanner","sourcePath":"components/layout/PageBanner.jsx"},{"name":"Person","sourcePath":"components/layout/Person.jsx"},{"name":"PromptHero","sourcePath":"components/layout/PromptHero.jsx"},{"name":"ProseBlock","sourcePath":"components/layout/ProseBlock.jsx"},{"name":"Statement","sourcePath":"components/layout/Statement.jsx"},{"name":"RISE_DISTANCE","sourcePath":"components/motion/RiseIn.jsx"},{"name":"RISE_DURATION","sourcePath":"components/motion/RiseIn.jsx"},{"name":"RISE_STEP","sourcePath":"components/motion/RiseIn.jsx"},{"name":"RISE_EASING","sourcePath":"components/motion/RiseIn.jsx"},{"name":"RiseIn","sourcePath":"components/motion/RiseIn.jsx"},{"name":"WordFill","sourcePath":"components/motion/WordFill.jsx"},{"name":"BannerContacts","sourcePath":"components/navigation/BannerContacts.jsx"},{"name":"Breadcrumbs","sourcePath":"components/navigation/Breadcrumbs.jsx"},{"name":"ClosingFooter","sourcePath":"components/navigation/ClosingFooter.jsx"},{"name":"MenuHighlights","sourcePath":"components/navigation/MenuHighlights.jsx"},{"name":"OnThisPage","sourcePath":"components/navigation/OnThisPage.jsx"},{"name":"SectionNav","sourcePath":"components/navigation/SectionNav.jsx"},{"name":"SiteHeader","sourcePath":"components/navigation/SiteHeader.jsx"},{"name":"SiteNav","sourcePath":"components/navigation/SiteNav.jsx"},{"name":"TakeoverMenu","sourcePath":"components/navigation/TakeoverMenu.jsx"},{"name":"WordmarkMasthead","sourcePath":"components/navigation/WordmarkMasthead.jsx"},{"name":"SEARCH_CATEGORIES","sourcePath":"components/navigation/siteSearch.jsx"}],"sourceHashes":{"components/blocks/Accordion.jsx":"0b94c7425a63","components/blocks/ArtworkPin.jsx":"4c0c48d39768","components/blocks/Awards.jsx":"57e9e7ee13e6","components/blocks/Chapter.jsx":"f41941619697","components/blocks/ContentCarousel.jsx":"79aa5b5e5ac3","components/blocks/DemoConsole.jsx":"13b5492e046c","components/blocks/FormBlock.jsx":"2d25a0ee1e17","components/blocks/GalleryRow.jsx":"ae2f433c0d88","components/blocks/ImageReveal.jsx":"0c411800f48d","components/blocks/ImageScreen.jsx":"3591f9e4dbcd","components/blocks/JobList.jsx":"ac65e370dbfb","components/blocks/LabelledBlock.jsx":"b3a0b7095954","components/blocks/LinkList.jsx":"74838e586863","components/blocks/ListingFilters.jsx":"20a5b4afd1bb","components/blocks/Matters.jsx":"4a94ba93b0c7","components/blocks/NewsList.jsx":"2325f332d23d","components/blocks/NumberedList.jsx":"7d2d06907940","components/blocks/OfficeMap.jsx":"387b99c2370d","components/blocks/OffsetGallery.jsx":"2ad2d30a61ac","components/blocks/PeopleCarousel.jsx":"412fb2ebe7e5","components/blocks/PodcastEpisodes.jsx":"f84b5e4ce276","components/blocks/Recognition.jsx":"7982d0d697ea","components/blocks/Record.jsx":"729bf08f2ce3","components/blocks/RichText.jsx":"1c09524d87a7","components/blocks/SectionLabel.jsx":"9a937e704962","components/blocks/SpecTable.jsx":"928afa1de281","components/blocks/StatementBlock.jsx":"9735db1b3700","components/blocks/SubscribeBlock.jsx":"867baa1c38bd","components/blocks/Testimonials.jsx":"b95c2ee51b4a","components/blocks/WordmarkBand.jsx":"9a1db0d42518","components/blocks/formExamples.jsx":"a0941b4e5c26","components/brand/OrbMark.jsx":"ae6a4c4f23cc","components/brand/orbBraid.jsx":"1e4778c5f1dc","components/conversation/AiNotice.jsx":"dcc5ae8fc40e","components/conversation/ChoiceComposer.jsx":"d16d6ded38c8","components/conversation/Composer.jsx":"6ecb3903db74","components/conversation/ContactCard.jsx":"a445893e3588","components/conversation/ConversationHeader.jsx":"c28cbe9bc41f","components/conversation/ConversationRail.jsx":"a7f8c5535a5b","components/conversation/ConversationRegister.jsx":"f4247165487c","components/conversation/ConversationStarters.jsx":"a538ed4fe2c3","components/conversation/ConversationSurface.jsx":"7ab91d907fee","components/conversation/ConversationTurn.jsx":"e3a9a5a4475d","components/conversation/GuidedConversation.jsx":"a896ae1b146a","components/conversation/OfferedAnswers.jsx":"abb92673f146","components/conversation/SiteConversation.jsx":"6156e4e3e17c","components/conversation/WorkingIndicator.jsx":"d779a8498638","components/conversation/scripts.jsx":"67e02aa874df","components/core/ActionRow.jsx":"049f01314d2f","components/core/ArrowLink.jsx":"97d4619d7547","components/core/CarouselNav.jsx":"7d87951f716b","components/core/CtaLink.jsx":"d7a228845574","components/core/DotField.jsx":"31e933fa57bd","components/core/Figure.jsx":"f0d003e16925","components/core/Mark.jsx":"8726517a2c2a","components/core/MetaLine.jsx":"739c896adab3","components/core/PageGround.jsx":"237a95dafda1","components/core/RasterField.jsx":"2f557da81a76","components/core/RevealEffect.jsx":"3f5729b2301b","components/core/ScrollHold.jsx":"d063a780b5a5","components/core/Tabs.jsx":"50ee62b1e22f","components/core/darkGround.jsx":"4fbd6db6e7b9","components/core/focusSource.jsx":"ae174bded419","components/core/headerActions.jsx":"c109886a887a","components/core/markLibrary.jsx":"f0ab4adbf876","components/core/noirPlate.jsx":"05a78b7071a6","components/core/screenShape.jsx":"a40076067a68","components/forms/Checkbox.jsx":"3838a5da09ee","components/forms/CheckboxGroup.jsx":"21ccbf4668ae","components/forms/FileField.jsx":"f114278a6ca2","components/forms/FilterSearch.jsx":"287eadb530b0","components/forms/RadioGroup.jsx":"d977d665c939","components/forms/Select.jsx":"ea83f67f50bd","components/forms/TextArea.jsx":"c1088416cb5a","components/forms/TextField.jsx":"415124cacfa1","components/forms/TopicList.jsx":"a93a4f0ed555","components/forms/fieldParts.jsx":"7c290a8cbe53","components/icons/Icon.jsx":"15893ba460ec","components/icons/iconSet.jsx":"6a4829c0e2d1","components/layout/CarouselHero.jsx":"02007caffe66","components/layout/CtaBlock.jsx":"cd28ff5eb326","components/layout/Feature.jsx":"3defaba75d9c","components/layout/Hero.jsx":"500ba86b11f2","components/layout/ImageTextPair.jsx":"2fea226eec5b","components/layout/IndexList.jsx":"0cf16ae7e952","components/layout/LogoHero.jsx":"26f5ba63645c","components/layout/PageBanner.jsx":"aac47b042df2","components/layout/Person.jsx":"57e5419f2589","components/layout/PromptHero.jsx":"ce6d33a4276a","components/layout/ProseBlock.jsx":"b455a0e01cfc","components/layout/Statement.jsx":"24c3e84ab4ca","components/motion/RiseIn.jsx":"8516a6d1242e","components/motion/WordFill.jsx":"d1566b42cd20","components/navigation/BannerContacts.jsx":"2beea86e4660","components/navigation/Breadcrumbs.jsx":"6313c5a4f8c6","components/navigation/ClosingFooter.jsx":"af2de1edde13","components/navigation/MenuHighlights.jsx":"9ce8f1e9464c","components/navigation/OnThisPage.jsx":"38bf2ec75a83","components/navigation/SectionNav.jsx":"885c6816297b","components/navigation/SiteHeader.jsx":"a4c2492c9ab3","components/navigation/SiteNav.jsx":"d7ad87d6e3b8","components/navigation/TakeoverMenu.jsx":"f5c09b3aaf11","components/navigation/WordmarkMasthead.jsx":"45d7e0100eed","components/navigation/siteSearch.jsx":"f7b2a9e290b3","deck-stage.js":"f3d3d0a662c0","repo/templates/article-page/ds-base.js":"e47205fdc02f","repo/templates/case-listing/ds-base.js":"e47205fdc02f","repo/templates/case-listing/record-cases.js":"a2c43f9c25ae","repo/templates/case-listing/record.js":"ad151ca7fcc1","repo/templates/content-page/content.js":"fc05ef15590f","repo/templates/content-page/ds-base.js":"e47205fdc02f","repo/templates/content-page/expertis-pages.js":"4ab001580bdb","repo/templates/content-page/karriar-pages.js":"f34d81657707","repo/templates/content-page/om-vinge-kontakt-pages.js":"11920a6e83be","repo/templates/find-a-lawyer/ds-base.js":"e47205fdc02f","repo/templates/landing-page/chapters.js":"0bb3befeb8fc","repo/templates/landing-page/ds-base.js":"e47205fdc02f","repo/templates/landing-page/ds-base.standalone.js":"34cfebdee168","repo/templates/landing-page/people.js":"5c1b48a4c8f3","repo/templates/landing-page/record-cases.js":"a2c43f9c25ae","repo/templates/landing-page/record.js":"55971cbff9ab","repo/templates/news-listing/contactMarks.js":"bd97ba8a0853","repo/templates/news-listing/ds-base.js":"e47205fdc02f","repo/templates/news-listing/news.js":"5edfd3ef5af6","repo/templates/people-listing/ds-base.js":"e47205fdc02f","repo/templates/people-listing/people.js":"e8090543f16c","repo/templates/person-page/ds-base.js":"e47205fdc02f","repo/templates/person-page/mandates.js":"acbd5d03a9de","repo/templates/person-page/people.js":"5c1b48a4c8f3","repo/templates/register/ds-base.js":"e47205fdc02f","repo/templates/register/register-data.js":"36a0fc83ff9a","repo/templates/search-results/ds-base.js":"e47205fdc02f","reports/doc-page.js":"f52ae9c02fca"},"inlinedExternals":[],"unexposedExports":[{"name":"braidFrame","sourcePath":"components/brand/orbBraid.jsx"},{"name":"directory","sourcePath":"components/conversation/scripts.jsx"},{"name":"fieldText","sourcePath":"components/forms/fieldParts.jsx"},{"name":"findIn","sourcePath":"components/navigation/siteSearch.jsx"},{"name":"getHouseImage","sourcePath":"components/core/screenShape.jsx"},{"name":"getRevealEffect","sourcePath":"components/core/RevealEffect.jsx"},{"name":"getRevealImage","sourcePath":"components/core/RevealEffect.jsx"},{"name":"getScreenOptions","sourcePath":"components/core/screenShape.jsx"},{"name":"getScreenShape","sourcePath":"components/core/screenShape.jsx"},{"name":"iconSet","sourcePath":"components/icons/iconSet.jsx"},{"name":"isKeyFocus","sourcePath":"components/forms/fieldParts.jsx"},{"name":"jobId","sourcePath":"components/blocks/JobList.jsx"},{"name":"lineMinPitch","sourcePath":"components/core/screenShape.jsx"},{"name":"listRevealEffects","sourcePath":"components/core/RevealEffect.jsx"},{"name":"loadSearch","sourcePath":"components/navigation/siteSearch.jsx"},{"name":"lookupPerson","sourcePath":"components/conversation/scripts.jsx"},{"name":"mintLogo","sourcePath":"components/core/darkGround.jsx"},{"name":"mountOrb","sourcePath":"components/brand/orbBraid.jsx"},{"name":"noirFilter","sourcePath":"components/core/noirPlate.jsx"},{"name":"noirTone","sourcePath":"components/core/noirPlate.jsx"},{"name":"normOptions","sourcePath":"components/forms/fieldParts.jsx"},{"name":"openConversation","sourcePath":"components/conversation/SiteConversation.jsx"},{"name":"paintNoirPlate","sourcePath":"components/core/noirPlate.jsx"},{"name":"portraitSrc","sourcePath":"components/navigation/siteSearch.jsx"},{"name":"publishHeaderActions","sourcePath":"components/core/headerActions.jsx"},{"name":"readEmbed","sourcePath":"components/blocks/FormBlock.jsx"},{"name":"registerRevealEffect","sourcePath":"components/core/RevealEffect.jsx"},{"name":"revealScale","sourcePath":"components/core/screenShape.jsx"},{"name":"revealWave","sourcePath":"components/core/screenShape.jsx"},{"name":"screenAngleFor","sourcePath":"components/core/screenShape.jsx"},{"name":"screenFill","sourcePath":"components/core/screenShape.jsx"},{"name":"screenMark","sourcePath":"components/core/screenShape.jsx"},{"name":"screenPaths","sourcePath":"components/core/screenShape.jsx"},{"name":"screenPitch","sourcePath":"components/core/screenShape.jsx"},{"name":"screenSteps","sourcePath":"components/core/screenShape.jsx"},{"name":"setHouseImage","sourcePath":"components/core/screenShape.jsx"},{"name":"setRevealEffect","sourcePath":"components/core/RevealEffect.jsx"},{"name":"setRevealImage","sourcePath":"components/core/RevealEffect.jsx"},{"name":"setScreenShape","sourcePath":"components/core/screenShape.jsx"},{"name":"shortenCrumb","sourcePath":"components/navigation/Breadcrumbs.jsx"},{"name":"siteSearch","sourcePath":"components/navigation/siteSearch.jsx"},{"name":"srOnly","sourcePath":"components/forms/fieldParts.jsx"},{"name":"suggestFrom","sourcePath":"components/navigation/siteSearch.jsx"},{"name":"tokenRgb","sourcePath":"components/core/noirPlate.jsx"},{"name":"useFocusSource","sourcePath":"components/core/focusSource.jsx"},{"name":"useGhostHold","sourcePath":"components/conversation/WorkingIndicator.jsx"},{"name":"useHeaderActions","sourcePath":"components/core/headerActions.jsx"},{"name":"useOverDark","sourcePath":"components/core/darkGround.jsx"},{"name":"usePageGround","sourcePath":"components/core/PageGround.jsx"},{"name":"useScreenShape","sourcePath":"components/core/screenShape.jsx"},{"name":"washLogo","sourcePath":"components/core/darkGround.jsx"}]} */
+/* @ds-bundle: {"format":4,"namespace":"VingeDesignSystem_8582c7","components":[{"name":"Accordion","sourcePath":"components/blocks/Accordion.jsx"},{"name":"ArtworkPin","sourcePath":"components/blocks/ArtworkPin.jsx"},{"name":"Awards","sourcePath":"components/blocks/Awards.jsx"},{"name":"Chapter","sourcePath":"components/blocks/Chapter.jsx"},{"name":"ContentCarousel","sourcePath":"components/blocks/ContentCarousel.jsx"},{"name":"DemoConsole","sourcePath":"components/blocks/DemoConsole.jsx"},{"name":"DEMO_PAGES","sourcePath":"components/blocks/DemoConsole.jsx"},{"name":"FORM_EXAMPLES","sourcePath":"components/blocks/formExamples.jsx"},{"name":"FormBlock","sourcePath":"components/blocks/FormBlock.jsx"},{"name":"EMBED_REFUSAL","sourcePath":"components/blocks/FormBlock.jsx"},{"name":"FORM_SIGNATURES","sourcePath":"components/blocks/FormBlock.jsx"},{"name":"GalleryRow","sourcePath":"components/blocks/GalleryRow.jsx"},{"name":"ImageReveal","sourcePath":"components/blocks/ImageReveal.jsx"},{"name":"ImageScreen","sourcePath":"components/blocks/ImageScreen.jsx"},{"name":"JobList","sourcePath":"components/blocks/JobList.jsx"},{"name":"LabelledBlock","sourcePath":"components/blocks/LabelledBlock.jsx"},{"name":"LinkList","sourcePath":"components/blocks/LinkList.jsx"},{"name":"ListingFilters","sourcePath":"components/blocks/ListingFilters.jsx"},{"name":"Matters","sourcePath":"components/blocks/Matters.jsx"},{"name":"NewsList","sourcePath":"components/blocks/NewsList.jsx"},{"name":"NumberedList","sourcePath":"components/blocks/NumberedList.jsx"},{"name":"VINGE_OFFICES","sourcePath":"components/blocks/OfficeMap.jsx"},{"name":"OfficeMap","sourcePath":"components/blocks/OfficeMap.jsx"},{"name":"OffsetGallery","sourcePath":"components/blocks/OffsetGallery.jsx"},{"name":"PeopleCarousel","sourcePath":"components/blocks/PeopleCarousel.jsx"},{"name":"PodcastEpisodes","sourcePath":"components/blocks/PodcastEpisodes.jsx"},{"name":"Recognition","sourcePath":"components/blocks/Recognition.jsx"},{"name":"Record","sourcePath":"components/blocks/Record.jsx"},{"name":"RichText","sourcePath":"components/blocks/RichText.jsx"},{"name":"SectionLabel","sourcePath":"components/blocks/SectionLabel.jsx"},{"name":"SpecTable","sourcePath":"components/blocks/SpecTable.jsx"},{"name":"StatementBlock","sourcePath":"components/blocks/StatementBlock.jsx"},{"name":"SubscribeBlock","sourcePath":"components/blocks/SubscribeBlock.jsx"},{"name":"Testimonials","sourcePath":"components/blocks/Testimonials.jsx"},{"name":"WordmarkBand","sourcePath":"components/blocks/WordmarkBand.jsx"},{"name":"OrbMark","sourcePath":"components/brand/OrbMark.jsx"},{"name":"ORB_PRESETS","sourcePath":"components/brand/orbBraid.jsx"},{"name":"AI_NOTICE","sourcePath":"components/conversation/AiNotice.jsx"},{"name":"AiNotice","sourcePath":"components/conversation/AiNotice.jsx"},{"name":"ChoiceComposer","sourcePath":"components/conversation/ChoiceComposer.jsx"},{"name":"Composer","sourcePath":"components/conversation/Composer.jsx"},{"name":"ContactCard","sourcePath":"components/conversation/ContactCard.jsx"},{"name":"ConversationHeader","sourcePath":"components/conversation/ConversationHeader.jsx"},{"name":"OFFICE_CONTACTS","sourcePath":"components/conversation/ConversationRail.jsx"},{"name":"RailContact","sourcePath":"components/conversation/ConversationRail.jsx"},{"name":"FoundList","sourcePath":"components/conversation/ConversationRail.jsx"},{"name":"ConversationRail","sourcePath":"components/conversation/ConversationRail.jsx"},{"name":"ConversationRegister","sourcePath":"components/conversation/ConversationRegister.jsx"},{"name":"CONVERSATION_STARTERS","sourcePath":"components/conversation/ConversationStarters.jsx"},{"name":"CONVERSATION_STARTERS_V2","sourcePath":"components/conversation/ConversationStarters.jsx"},{"name":"ConversationStarters","sourcePath":"components/conversation/ConversationStarters.jsx"},{"name":"ConversationSurface","sourcePath":"components/conversation/ConversationSurface.jsx"},{"name":"ConversationTurn","sourcePath":"components/conversation/ConversationTurn.jsx"},{"name":"GuidedConversation","sourcePath":"components/conversation/GuidedConversation.jsx"},{"name":"OfferedAnswers","sourcePath":"components/conversation/OfferedAnswers.jsx"},{"name":"CONVERSATION_EVENT","sourcePath":"components/conversation/SiteConversation.jsx"},{"name":"OpenConversation","sourcePath":"components/conversation/SiteConversation.jsx"},{"name":"SiteConversation","sourcePath":"components/conversation/SiteConversation.jsx"},{"name":"GhostLoader","sourcePath":"components/conversation/WorkingIndicator.jsx"},{"name":"WorkingIndicator","sourcePath":"components/conversation/WorkingIndicator.jsx"},{"name":"SCRIPT_FORVARV","sourcePath":"components/conversation/scripts.jsx"},{"name":"SCRIPT_TVIST","sourcePath":"components/conversation/scripts.jsx"},{"name":"SCRIPT_JOBB","sourcePath":"components/conversation/scripts.jsx"},{"name":"SCRIPT_PRIVAT","sourcePath":"components/conversation/scripts.jsx"},{"name":"SCRIPT_NAMN","sourcePath":"components/conversation/scripts.jsx"},{"name":"SCRIPT_HITTA","sourcePath":"components/conversation/scripts.jsx"},{"name":"SCRIPT_KARRIAR","sourcePath":"components/conversation/scripts.jsx"},{"name":"PEOPLE","sourcePath":"components/conversation/scripts.jsx"},{"name":"SCRIPTS","sourcePath":"components/conversation/scripts.jsx"},{"name":"ActionRow","sourcePath":"components/core/ActionRow.jsx"},{"name":"ArrowLink","sourcePath":"components/core/ArrowLink.jsx"},{"name":"CarouselNav","sourcePath":"components/core/CarouselNav.jsx"},{"name":"CtaLink","sourcePath":"components/core/CtaLink.jsx"},{"name":"DotField","sourcePath":"components/core/DotField.jsx"},{"name":"ImageLoad","sourcePath":"components/core/Figure.jsx"},{"name":"Figure","sourcePath":"components/core/Figure.jsx"},{"name":"Mark","sourcePath":"components/core/Mark.jsx"},{"name":"MetaRule","sourcePath":"components/core/MetaLine.jsx"},{"name":"MetaLine","sourcePath":"components/core/MetaLine.jsx"},{"name":"PageGround","sourcePath":"components/core/PageGround.jsx"},{"name":"RasterField","sourcePath":"components/core/RasterField.jsx"},{"name":"RevealEffects","sourcePath":"components/core/RevealEffect.jsx"},{"name":"RevealEffect","sourcePath":"components/core/RevealEffect.jsx"},{"name":"ScrollHold","sourcePath":"components/core/ScrollHold.jsx"},{"name":"Tabs","sourcePath":"components/core/Tabs.jsx"},{"name":"WASH","sourcePath":"components/core/darkGround.jsx"},{"name":"MEDIA","sourcePath":"components/core/darkGround.jsx"},{"name":"MARKS","sourcePath":"components/core/markLibrary.jsx"},{"name":"MARK_NAMES","sourcePath":"components/core/markLibrary.jsx"},{"name":"NOIR_INK","sourcePath":"components/core/noirPlate.jsx"},{"name":"NOIR_PAPER","sourcePath":"components/core/noirPlate.jsx"},{"name":"NOIR_MINT","sourcePath":"components/core/noirPlate.jsx"},{"name":"NOIR_CONTRAST","sourcePath":"components/core/noirPlate.jsx"},{"name":"NoirPlate","sourcePath":"components/core/noirPlate.jsx"},{"name":"SCREEN_R","sourcePath":"components/core/screenShape.jsx"},{"name":"SCREEN_CANON","sourcePath":"components/core/screenShape.jsx"},{"name":"V_ANGLE","sourcePath":"components/core/screenShape.jsx"},{"name":"SCREEN_ROOM_PITCHES","sourcePath":"components/core/screenShape.jsx"},{"name":"Checkbox","sourcePath":"components/forms/Checkbox.jsx"},{"name":"CheckboxGroup","sourcePath":"components/forms/CheckboxGroup.jsx"},{"name":"FileField","sourcePath":"components/forms/FileField.jsx"},{"name":"FilterSearch","sourcePath":"components/forms/FilterSearch.jsx"},{"name":"RadioGroup","sourcePath":"components/forms/RadioGroup.jsx"},{"name":"Select","sourcePath":"components/forms/Select.jsx"},{"name":"TextArea","sourcePath":"components/forms/TextArea.jsx"},{"name":"TextField","sourcePath":"components/forms/TextField.jsx"},{"name":"TopicList","sourcePath":"components/forms/TopicList.jsx"},{"name":"FieldLabel","sourcePath":"components/forms/fieldParts.jsx"},{"name":"FieldMessage","sourcePath":"components/forms/fieldParts.jsx"},{"name":"FieldLine","sourcePath":"components/forms/fieldParts.jsx"},{"name":"Icon","sourcePath":"components/icons/Icon.jsx"},{"name":"IconNames","sourcePath":"components/icons/Icon.jsx"},{"name":"IconLibrary","sourcePath":"components/icons/Icon.jsx"},{"name":"CarouselHero","sourcePath":"components/layout/CarouselHero.jsx"},{"name":"CtaBlock","sourcePath":"components/layout/CtaBlock.jsx"},{"name":"Feature","sourcePath":"components/layout/Feature.jsx"},{"name":"Hero","sourcePath":"components/layout/Hero.jsx"},{"name":"ImageTextPair","sourcePath":"components/layout/ImageTextPair.jsx"},{"name":"IndexList","sourcePath":"components/layout/IndexList.jsx"},{"name":"LogoHero","sourcePath":"components/layout/LogoHero.jsx"},{"name":"PageBanner","sourcePath":"components/layout/PageBanner.jsx"},{"name":"Person","sourcePath":"components/layout/Person.jsx"},{"name":"PromptHero","sourcePath":"components/layout/PromptHero.jsx"},{"name":"ProseBlock","sourcePath":"components/layout/ProseBlock.jsx"},{"name":"Statement","sourcePath":"components/layout/Statement.jsx"},{"name":"RISE_DISTANCE","sourcePath":"components/motion/RiseIn.jsx"},{"name":"RISE_DURATION","sourcePath":"components/motion/RiseIn.jsx"},{"name":"RISE_STEP","sourcePath":"components/motion/RiseIn.jsx"},{"name":"RISE_EASING","sourcePath":"components/motion/RiseIn.jsx"},{"name":"RiseIn","sourcePath":"components/motion/RiseIn.jsx"},{"name":"WordFill","sourcePath":"components/motion/WordFill.jsx"},{"name":"BannerContacts","sourcePath":"components/navigation/BannerContacts.jsx"},{"name":"Breadcrumbs","sourcePath":"components/navigation/Breadcrumbs.jsx"},{"name":"ClosingFooter","sourcePath":"components/navigation/ClosingFooter.jsx"},{"name":"MenuHighlights","sourcePath":"components/navigation/MenuHighlights.jsx"},{"name":"OnThisPage","sourcePath":"components/navigation/OnThisPage.jsx"},{"name":"SectionNav","sourcePath":"components/navigation/SectionNav.jsx"},{"name":"SiteHeader","sourcePath":"components/navigation/SiteHeader.jsx"},{"name":"SiteNav","sourcePath":"components/navigation/SiteNav.jsx"},{"name":"TakeoverMenu","sourcePath":"components/navigation/TakeoverMenu.jsx"},{"name":"WordmarkMasthead","sourcePath":"components/navigation/WordmarkMasthead.jsx"},{"name":"SEARCH_CATEGORIES","sourcePath":"components/navigation/siteSearch.jsx"}],"sourceHashes":{"components/blocks/Accordion.jsx":"0b94c7425a63","components/blocks/ArtworkPin.jsx":"252eeea87df6","components/blocks/Awards.jsx":"b275b7a9666b","components/blocks/Chapter.jsx":"f41941619697","components/blocks/ContentCarousel.jsx":"9c9d8153ea19","components/blocks/DemoConsole.jsx":"13b5492e046c","components/blocks/FormBlock.jsx":"2d25a0ee1e17","components/blocks/GalleryRow.jsx":"ae2f433c0d88","components/blocks/ImageReveal.jsx":"784ff641af50","components/blocks/ImageScreen.jsx":"496c4fa99dbf","components/blocks/JobList.jsx":"ac65e370dbfb","components/blocks/LabelledBlock.jsx":"b3a0b7095954","components/blocks/LinkList.jsx":"74838e586863","components/blocks/ListingFilters.jsx":"20a5b4afd1bb","components/blocks/Matters.jsx":"5dc38f6bf90b","components/blocks/NewsList.jsx":"f6dc5e6b77b2","components/blocks/NumberedList.jsx":"7d2d06907940","components/blocks/OfficeMap.jsx":"da31794d4a41","components/blocks/OffsetGallery.jsx":"2ad2d30a61ac","components/blocks/PeopleCarousel.jsx":"bffb9ba333af","components/blocks/PodcastEpisodes.jsx":"f84b5e4ce276","components/blocks/Recognition.jsx":"7982d0d697ea","components/blocks/Record.jsx":"729bf08f2ce3","components/blocks/RichText.jsx":"1c09524d87a7","components/blocks/SectionLabel.jsx":"9a937e704962","components/blocks/SpecTable.jsx":"928afa1de281","components/blocks/StatementBlock.jsx":"9735db1b3700","components/blocks/SubscribeBlock.jsx":"867baa1c38bd","components/blocks/Testimonials.jsx":"b95c2ee51b4a","components/blocks/WordmarkBand.jsx":"9a1db0d42518","components/blocks/formExamples.jsx":"a0941b4e5c26","components/brand/OrbMark.jsx":"ae6a4c4f23cc","components/brand/orbBraid.jsx":"1e4778c5f1dc","components/conversation/AiNotice.jsx":"dcc5ae8fc40e","components/conversation/ChoiceComposer.jsx":"18366eacd906","components/conversation/Composer.jsx":"e965350e3afa","components/conversation/ContactCard.jsx":"2a1bac97f22b","components/conversation/ConversationHeader.jsx":"c28cbe9bc41f","components/conversation/ConversationRail.jsx":"a7f8c5535a5b","components/conversation/ConversationRegister.jsx":"f4247165487c","components/conversation/ConversationStarters.jsx":"a538ed4fe2c3","components/conversation/ConversationSurface.jsx":"7ab91d907fee","components/conversation/ConversationTurn.jsx":"e3a9a5a4475d","components/conversation/GuidedConversation.jsx":"5c0b664f6124","components/conversation/OfferedAnswers.jsx":"abb92673f146","components/conversation/SiteConversation.jsx":"6156e4e3e17c","components/conversation/WorkingIndicator.jsx":"9ba22980a6df","components/conversation/scripts.jsx":"67e02aa874df","components/core/ActionRow.jsx":"049f01314d2f","components/core/ArrowLink.jsx":"97d4619d7547","components/core/CarouselNav.jsx":"7d87951f716b","components/core/CtaLink.jsx":"d7a228845574","components/core/DotField.jsx":"5395b3928e63","components/core/Figure.jsx":"2021341ac1b4","components/core/Mark.jsx":"8726517a2c2a","components/core/MetaLine.jsx":"739c896adab3","components/core/PageGround.jsx":"237a95dafda1","components/core/RasterField.jsx":"eb5128640d91","components/core/RevealEffect.jsx":"10a86451ff20","components/core/ScrollHold.jsx":"d063a780b5a5","components/core/Tabs.jsx":"50ee62b1e22f","components/core/darkGround.jsx":"4fbd6db6e7b9","components/core/focusSource.jsx":"ae174bded419","components/core/headerActions.jsx":"c109886a887a","components/core/markLibrary.jsx":"f0ab4adbf876","components/core/noirPlate.jsx":"05a78b7071a6","components/core/screenShape.jsx":"463900ed1050","components/forms/Checkbox.jsx":"3838a5da09ee","components/forms/CheckboxGroup.jsx":"21ccbf4668ae","components/forms/FileField.jsx":"f114278a6ca2","components/forms/FilterSearch.jsx":"287eadb530b0","components/forms/RadioGroup.jsx":"d977d665c939","components/forms/Select.jsx":"ea83f67f50bd","components/forms/TextArea.jsx":"c1088416cb5a","components/forms/TextField.jsx":"415124cacfa1","components/forms/TopicList.jsx":"a93a4f0ed555","components/forms/fieldParts.jsx":"7c290a8cbe53","components/icons/Icon.jsx":"15893ba460ec","components/icons/iconSet.jsx":"6a4829c0e2d1","components/layout/CarouselHero.jsx":"40ee20f2f9da","components/layout/CtaBlock.jsx":"cd28ff5eb326","components/layout/Feature.jsx":"e9876f003c94","components/layout/Hero.jsx":"500ba86b11f2","components/layout/ImageTextPair.jsx":"a4da452a22af","components/layout/IndexList.jsx":"0cf16ae7e952","components/layout/LogoHero.jsx":"cc7f2d5a599a","components/layout/PageBanner.jsx":"aac47b042df2","components/layout/Person.jsx":"57e5419f2589","components/layout/PromptHero.jsx":"857d021ffdc6","components/layout/ProseBlock.jsx":"b455a0e01cfc","components/layout/Statement.jsx":"24c3e84ab4ca","components/motion/RiseIn.jsx":"8516a6d1242e","components/motion/WordFill.jsx":"d1566b42cd20","components/navigation/BannerContacts.jsx":"2beea86e4660","components/navigation/Breadcrumbs.jsx":"6313c5a4f8c6","components/navigation/ClosingFooter.jsx":"af2de1edde13","components/navigation/MenuHighlights.jsx":"7ed623051445","components/navigation/OnThisPage.jsx":"38bf2ec75a83","components/navigation/SectionNav.jsx":"885c6816297b","components/navigation/SiteHeader.jsx":"a4c2492c9ab3","components/navigation/SiteNav.jsx":"d7ad87d6e3b8","components/navigation/TakeoverMenu.jsx":"f5c09b3aaf11","components/navigation/WordmarkMasthead.jsx":"45d7e0100eed","components/navigation/siteSearch.jsx":"f7b2a9e290b3","deck-stage.js":"f3d3d0a662c0","repo/templates/article-page/ds-base.js":"e47205fdc02f","repo/templates/case-listing/ds-base.js":"e47205fdc02f","repo/templates/case-listing/record-cases.js":"a2c43f9c25ae","repo/templates/case-listing/record.js":"ad151ca7fcc1","repo/templates/content-page/content.js":"fc05ef15590f","repo/templates/content-page/ds-base.js":"e47205fdc02f","repo/templates/content-page/expertis-pages.js":"4ab001580bdb","repo/templates/content-page/karriar-pages.js":"f34d81657707","repo/templates/content-page/om-vinge-kontakt-pages.js":"11920a6e83be","repo/templates/find-a-lawyer/ds-base.js":"e47205fdc02f","repo/templates/landing-page/chapters.js":"0bb3befeb8fc","repo/templates/landing-page/ds-base.js":"e47205fdc02f","repo/templates/landing-page/ds-base.standalone.js":"34cfebdee168","repo/templates/landing-page/people.js":"5c1b48a4c8f3","repo/templates/landing-page/record-cases.js":"a2c43f9c25ae","repo/templates/landing-page/record.js":"55971cbff9ab","repo/templates/news-listing/contactMarks.js":"bd97ba8a0853","repo/templates/news-listing/ds-base.js":"e47205fdc02f","repo/templates/news-listing/news.js":"5edfd3ef5af6","repo/templates/people-listing/ds-base.js":"e47205fdc02f","repo/templates/people-listing/people.js":"e8090543f16c","repo/templates/person-page/ds-base.js":"e47205fdc02f","repo/templates/person-page/mandates.js":"acbd5d03a9de","repo/templates/person-page/people.js":"5c1b48a4c8f3","repo/templates/register/ds-base.js":"e47205fdc02f","repo/templates/register/register-data.js":"36a0fc83ff9a","repo/templates/search-results/ds-base.js":"e47205fdc02f","reports/doc-page.js":"f52ae9c02fca"},"inlinedExternals":[],"unexposedExports":[{"name":"braidFrame","sourcePath":"components/brand/orbBraid.jsx"},{"name":"directory","sourcePath":"components/conversation/scripts.jsx"},{"name":"fieldText","sourcePath":"components/forms/fieldParts.jsx"},{"name":"findIn","sourcePath":"components/navigation/siteSearch.jsx"},{"name":"getHouseImage","sourcePath":"components/core/screenShape.jsx"},{"name":"getRevealEffect","sourcePath":"components/core/RevealEffect.jsx"},{"name":"getRevealImage","sourcePath":"components/core/RevealEffect.jsx"},{"name":"getScreenOptions","sourcePath":"components/core/screenShape.jsx"},{"name":"getScreenShape","sourcePath":"components/core/screenShape.jsx"},{"name":"iconSet","sourcePath":"components/icons/iconSet.jsx"},{"name":"isKeyFocus","sourcePath":"components/forms/fieldParts.jsx"},{"name":"jobId","sourcePath":"components/blocks/JobList.jsx"},{"name":"lineMinPitch","sourcePath":"components/core/screenShape.jsx"},{"name":"listRevealEffects","sourcePath":"components/core/RevealEffect.jsx"},{"name":"loadSearch","sourcePath":"components/navigation/siteSearch.jsx"},{"name":"lookupPerson","sourcePath":"components/conversation/scripts.jsx"},{"name":"measureScreenRoom","sourcePath":"components/core/screenShape.jsx"},{"name":"mintLogo","sourcePath":"components/core/darkGround.jsx"},{"name":"mountOrb","sourcePath":"components/brand/orbBraid.jsx"},{"name":"noirFilter","sourcePath":"components/core/noirPlate.jsx"},{"name":"noirTone","sourcePath":"components/core/noirPlate.jsx"},{"name":"normOptions","sourcePath":"components/forms/fieldParts.jsx"},{"name":"openConversation","sourcePath":"components/conversation/SiteConversation.jsx"},{"name":"paintNoirPlate","sourcePath":"components/core/noirPlate.jsx"},{"name":"portraitSrc","sourcePath":"components/navigation/siteSearch.jsx"},{"name":"publishHeaderActions","sourcePath":"components/core/headerActions.jsx"},{"name":"readEmbed","sourcePath":"components/blocks/FormBlock.jsx"},{"name":"registerRevealEffect","sourcePath":"components/core/RevealEffect.jsx"},{"name":"revealScale","sourcePath":"components/core/screenShape.jsx"},{"name":"revealWave","sourcePath":"components/core/screenShape.jsx"},{"name":"screenAngleFor","sourcePath":"components/core/screenShape.jsx"},{"name":"screenFill","sourcePath":"components/core/screenShape.jsx"},{"name":"screenMark","sourcePath":"components/core/screenShape.jsx"},{"name":"screenPaths","sourcePath":"components/core/screenShape.jsx"},{"name":"screenPitch","sourcePath":"components/core/screenShape.jsx"},{"name":"screenRoomFade","sourcePath":"components/core/screenShape.jsx"},{"name":"screenRoomSoft","sourcePath":"components/core/screenShape.jsx"},{"name":"screenSteps","sourcePath":"components/core/screenShape.jsx"},{"name":"screenTone","sourcePath":"components/core/screenShape.jsx"},{"name":"setHouseImage","sourcePath":"components/core/screenShape.jsx"},{"name":"setRevealEffect","sourcePath":"components/core/RevealEffect.jsx"},{"name":"setRevealImage","sourcePath":"components/core/RevealEffect.jsx"},{"name":"setScreenShape","sourcePath":"components/core/screenShape.jsx"},{"name":"shortenCrumb","sourcePath":"components/navigation/Breadcrumbs.jsx"},{"name":"siteSearch","sourcePath":"components/navigation/siteSearch.jsx"},{"name":"srOnly","sourcePath":"components/forms/fieldParts.jsx"},{"name":"suggestFrom","sourcePath":"components/navigation/siteSearch.jsx"},{"name":"tokenRgb","sourcePath":"components/core/noirPlate.jsx"},{"name":"useFocusSource","sourcePath":"components/core/focusSource.jsx"},{"name":"useGhostHold","sourcePath":"components/conversation/WorkingIndicator.jsx"},{"name":"useHeaderActions","sourcePath":"components/core/headerActions.jsx"},{"name":"useOverDark","sourcePath":"components/core/darkGround.jsx"},{"name":"usePageGround","sourcePath":"components/core/PageGround.jsx"},{"name":"useScreenRoom","sourcePath":"components/core/screenShape.jsx"},{"name":"useScreenShape","sourcePath":"components/core/screenShape.jsx"},{"name":"washLogo","sourcePath":"components/core/darkGround.jsx"}]} */
 
 (() => {
 
@@ -2896,6 +2896,211 @@ function useFocusSource() {
 Object.assign(__ds_scope, { useFocusSource });
 })(); } catch (e) { __ds_ns.__errors.push({ path: "components/core/focusSource.jsx", error: String((e && e.message) || e) }); }
 
+// components/conversation/Composer.jsx
+try { (() => {
+/* The visitor's line: a rule, and Skicka on the right. The field wraps and
+   grows to its text — an answer can run to a few sentences, and a field that
+   asks the visitor to shorten text they cannot see is unusable. Newlines are
+   refused, so Enter always means send and nothing else.
+
+   The type indicator belongs to the focused field only: a caret blinking in a
+   field nobody is in reads as the machine waiting for itself.
+
+   The field is set at the same size as the visitor's own turns, so what is
+   being typed and what was said look like the same voice. Skicka is the one
+   filled affordance in the system: a chat without a send button reads as
+   unfinished, and an underlined word beside a field does not. */
+
+function Composer({
+  value = '',
+  onChange,
+  onSubmit,
+  placeholder = 'Skriv ditt svar',
+  sendLabel = 'Skicka',
+  disabled = false,
+  disabledNote = 'Läser uppdragsregistret.',
+  maxLength = 280,
+  removed = false,
+  readOnly = false,
+  /* A small answer field carries no click burst: at the canon pitch the
+     raster is too coarse for a line one text-size tall. The burst belongs
+     to the large question field (PromptHero). dotSrc and effect are still
+     accepted so older callers do not break, and are ignored. */
+  dotSrc = null,
+  effect,
+  autoFocus = false,
+  style
+}) {
+  __ds_scope.useFocusSource();
+  const [composing, setComposing] = React.useState(false);
+  const [focused, setFocused] = React.useState(false);
+  const [caret, setCaret] = React.useState(0);
+  const fieldRef = React.useRef(null);
+  const inputRef = React.useRef(null);
+  const measureRef = React.useRef(null);
+  React.useEffect(() => {
+    if (measureRef.current) setCaret(measureRef.current.offsetWidth);
+  }, [placeholder]);
+
+  /* autoFocus is ignored on a disabled field, and the composer mounts disabled
+     while the first answer is being read — so the field has to claim focus
+     again the moment it becomes usable, or the visitor is left with a live
+     surface and no caret anywhere. Once only: after that, focus is theirs. */
+  const claimed = React.useRef(false);
+  React.useEffect(() => {
+    if (!autoFocus || disabled || readOnly || removed || claimed.current) return;
+    const el = inputRef.current;
+    if (!el) return;
+    claimed.current = true;
+    el.focus({
+      preventScroll: true
+    });
+  }, [autoFocus, disabled, readOnly, removed]);
+  React.useEffect(() => {
+    const el = inputRef.current;
+    if (!el) return;
+    el.style.height = 'auto';
+    el.style.height = el.scrollHeight + 'px';
+  }, [value]);
+  if (removed) return null;
+  const over = value.length > maxLength;
+  const near = value.length > maxLength - 40;
+  const canSend = !disabled && !over && !!value.trim();
+  const send = () => {
+    if (canSend && onSubmit) onSubmit(value.trim());
+  };
+  return /*#__PURE__*/React.createElement("div", {
+    style: {
+      display: 'grid',
+      gap: 'var(--space-1)',
+      ...style
+    }
+  }, /*#__PURE__*/React.createElement("div", {
+    style: {
+      display: 'grid',
+      gridTemplateColumns: 'minmax(0, 1fr) auto',
+      alignItems: 'end',
+      columnGap: 'var(--space-3)',
+      paddingBottom: '0.3em',
+      borderBottom: '1px solid ' + (disabled ? 'var(--rule-hairline)' : focused ? 'var(--underline-active)' : 'var(--underline-rest)'),
+      transition: 'border-color var(--dur-micro) var(--ease-quart)'
+    }
+  }, /*#__PURE__*/React.createElement("span", {
+    ref: fieldRef,
+    style: {
+      position: 'relative',
+      display: 'block',
+      overflow: 'clip',
+      cursor: disabled ? 'default' : 'text'
+    }
+  }, /*#__PURE__*/React.createElement("textarea", {
+    ref: inputRef,
+    value: value,
+    rows: "1",
+    autoFocus: autoFocus,
+    disabled: disabled,
+    readOnly: readOnly,
+    onFocus: () => setFocused(true),
+    onBlur: () => setFocused(false),
+    onChange: e => onChange && onChange(e.target.value.replace(/\n/g, ' ')),
+    onCompositionStart: () => setComposing(true),
+    onCompositionEnd: () => setComposing(false),
+    onKeyDown: e => {
+      if (e.key !== 'Enter' || composing || e.nativeEvent.isComposing) return;
+      e.preventDefault();
+      send();
+    },
+    "aria-label": "Ditt svar",
+    style: {
+      display: 'block',
+      width: '100%',
+      minWidth: 0,
+      height: 'auto',
+      fontFamily: 'var(--font-text)',
+      fontSize: 'var(--text-small)',
+      lineHeight: 'var(--lh-small)',
+      color: disabled ? 'var(--text-secondary)' : 'var(--text-primary)',
+      background: 'none',
+      border: 0,
+      outline: 'none',
+      padding: 0,
+      margin: 0,
+      /* The indicator stands in for the caret on an empty field, so the
+         native one has to go — two bars in one field is two cursors. */
+      caretColor: value ? 'var(--text-primary)' : 'transparent',
+      resize: 'none',
+      overflow: 'hidden',
+      textDecoration: composing ? 'underline' : 'none',
+      textDecorationColor: 'var(--underline-rest)',
+      textDecorationStyle: 'dotted',
+      textUnderlineOffset: '0.24em'
+    }
+  }), value ? null : /*#__PURE__*/React.createElement("span", {
+    "aria-hidden": "true",
+    style: {
+      position: 'absolute',
+      left: 0,
+      top: 0,
+      fontFamily: 'var(--font-text)',
+      fontSize: 'var(--text-small)',
+      lineHeight: 'var(--lh-small)',
+      color: 'var(--text-secondary)',
+      pointerEvents: 'none'
+    }
+  }, placeholder), focused && !value && !disabled ? /*#__PURE__*/React.createElement("span", {
+    "aria-hidden": "true",
+    style: {
+      position: 'absolute',
+      left: caret + 'px',
+      top: '0.2em',
+      width: 1,
+      height: '1.1em',
+      background: 'var(--text-primary)',
+      animation: 'vinge-caret 1.1s steps(1, end) infinite',
+      pointerEvents: 'none'
+    }
+  }) : null, /*#__PURE__*/React.createElement("span", {
+    ref: measureRef,
+    "aria-hidden": "true",
+    style: {
+      position: 'absolute',
+      left: 0,
+      top: 0,
+      visibility: 'hidden',
+      whiteSpace: 'pre',
+      fontFamily: 'var(--font-text)',
+      fontSize: 'var(--text-small)',
+      lineHeight: 'var(--lh-small)'
+    }
+  }, placeholder)), /*#__PURE__*/React.createElement("button", {
+    type: "button",
+    onClick: send,
+    disabled: !canSend,
+    className: "target",
+    style: {
+      /* Unavailable is stated by the paper ground and the resting
+         underline colour, not by grey type on a grey fill. */
+      background: canSend ? 'var(--surface-inverted)' : 'none',
+      color: canSend ? 'var(--text-primary-inverted)' : 'var(--text-secondary)',
+      border: 0,
+      cursor: canSend ? 'pointer' : 'default',
+      padding: 'var(--space-1) var(--space-3)',
+      fontFamily: 'var(--font-text)',
+      fontSize: 'var(--text-small)',
+      lineHeight: 'var(--lh-small)',
+      textDecoration: 'none',
+      transition: 'background var(--dur-micro) var(--ease-quart), color var(--dur-micro) var(--ease-quart)'
+    }
+  }, sendLabel)), disabled || over || near ? /*#__PURE__*/React.createElement("p", {
+    className: "small",
+    style: {
+      color: 'var(--text-secondary)'
+    }
+  }, disabled ? disabledNote : over ? 'Korta ner ' + (value.length - maxLength) + ' tecken. Vi behöver inga detaljer i ärendet.' : maxLength - value.length + ' tecken kvar.') : null);
+}
+Object.assign(__ds_scope, { Composer });
+})(); } catch (e) { __ds_ns.__errors.push({ path: "components/conversation/Composer.jsx", error: String((e && e.message) || e) }); }
+
 // components/core/headerActions.jsx
 try { (() => {
 /* Where the page's own actions go once they have nowhere left to sit.
@@ -3797,6 +4002,99 @@ try { (() => {
    given tone prints the same mark everywhere; only the motion differs. */
 const SCREEN_R = 0.46;
 
+/* The house raster's canon, fixed 2026-10-23 in the Visuell identitet raster lab.
+   One object, read by every painter at build and draw time, so a page (or the lab)
+   can tune it live and RevealEffects.refresh() reprints. A component's own prop
+   (gridSize, dynamics, exposure, still) still wins where it is passed. */
+const SCREEN_CANON = {
+  pitch: 8.2,
+  /* lattice in CSS px */
+  dynamics: 0.55,
+  /* structure leading the front */
+  exposure: 0.9,
+  /* highlight cut, 0.3 x exposure */
+  still: 0.255,
+  /* where a still is held */
+  brightness: 0.24,
+  /* luminance lifted by brightness x 0.2 before equalising */
+  sharpen: 0.7,
+  /* each tone cell pushed from its 3x3 mean */
+  gamma: 0.4,
+  /* tone curve */
+  growth: 'length',
+  /* darker strokes grow longer, width held; 'area' grows both */
+  /* the reveal's timing on its 0-1 clock */
+  screenEnd: 0.6,
+  /* the front, waves and growth run until here (0.85 until 2026-11-23: the raster held too long) */
+  pitchEnd: 7.7,
+  /* the lattice eases to this pitch while the front is still moving */
+  pitchFrom: 0.32,
+  /* Canon: densifying starts here on the clock and runs to photoFrom… */
+  screenShare: 0.3,
+  /* Canon: this share of läge is left for the photograph's fade too, so the screen keeps moving until the photo is full… */
+  screenKnee: 0.6,
+  /* …taken only from läge above this, so stills (0.41) and peeking cards (~0.59) print exactly as before */
+  pitchShare: 0.5,
+  /* …and this share of it is left for the photograph's fade, so the lattice is still tightening as the photo comes up */
+  closeFrom: 0.56,
+  closeTo: 0.67,
+  closeAmount: 0.45,
+  /* strokes swell toward the plate */
+  photoFrom: 0.6,
+  /* Canon: the photograph starts once the card is this far along its way in, scrolled or slid.
+     0.85 until 2026-11-23; the raster is a passage, not a rest, and the photo must be
+     whole before the motion ends, so the screen's windows above were scaled by the same 0.6/0.85 */
+  photoDur: 0.25,
+  /* Canon: and fades in over this many seconds, whatever the scroll speed */
+  stillEnd: 0.62 /* the screenEnd \`still\` was tuned against, so a still keeps its frame */
+};
+
+/* The one tone pipeline. Every painter that prints a photograph (ImageReveal,
+   ImageScreen, DotField, RasterField) reads it through here, so one picture prints
+   the same strokes everywhere. In: luminance on a cols x rows grid. Out: tone 0-1
+   per cell: equalised on darkness (lightness when inverted), read lighter by the
+   canon brightness, cut by exposure, curved by gamma, sharpened. */
+function screenTone(lum, cols, rows, opts = {}) {
+  const C = SCREEN_CANON,
+    n = lum.length;
+  const hist = new Float32Array(256);
+  for (let i = 0; i < n; i++) hist[lum[i] * 255 | 0]++;
+  const cdf = new Float32Array(256);
+  let acc = 0;
+  for (let b = 0; b < 256; b++) {
+    acc += hist[b];
+    cdf[b] = acc / n;
+  }
+  const cut = Math.min(0.85, Math.max(0, 0.3 * (opts.exposure ?? C.exposure)));
+  const tone = new Float32Array(n);
+  for (let i = 0; i < n; i++) {
+    const lk = Math.min(1, Math.max(0, lum[i] + C.brightness * 0.2));
+    const rank = opts.inverted ? cdf[lk * 255 | 0] : 1 - cdf[lk * 255 | 0];
+    tone[i] = Math.pow(Math.max(0, (rank - cut) / (1 - cut)), C.gamma);
+  }
+  if (C.sharpen > 0) {
+    const src = tone.slice();
+    for (let r = 0; r < rows; r++) {
+      for (let c = 0; c < cols; c++) {
+        let sum = 0,
+          k = 0;
+        for (let dy = -1; dy <= 1; dy++) {
+          for (let dx = -1; dx <= 1; dx++) {
+            const cc = c + dx,
+              rr = r + dy;
+            if (cc < 0 || rr < 0 || cc >= cols || rr >= rows) continue;
+            sum += src[rr * cols + cc];
+            k++;
+          }
+        }
+        const i = r * cols + c;
+        tone[i] = Math.min(1, Math.max(0, src[i] + C.sharpen * (src[i] - sum / k)));
+      }
+    }
+  }
+  return tone;
+}
+
 /* The house image lives here, beside the mark, so every painter — whether it
    is mounted through RevealEffect or directly — prints the same picture. The
    bundle ships one, resolved next to the compiled bundle where assets/ sits,
@@ -3868,7 +4166,7 @@ const V_ANGLE = Math.atan2(207.83, 433.114) * 180 / Math.PI;
 const V_SLANT = 207.83 / 433.114;
 const TAU = Math.PI * 2;
 let override = null;
-let aspect = 3;
+let aspect = 2.25; /* the canon, until --screen-line-aspect is read */
 /* Two counters to the "rain" an unbroken field of identical slanted dashes
    reads as. grid 'square' puts the strokes on an upright grid, so they line
    up in rows and columns and read as one hatched pattern rather than streaks
@@ -3989,9 +4287,17 @@ function screenPaths() {
   for (let i = 0; i < screenSteps; i++) a.push(new Path2D());
   return a;
 }
-function screenMark(path, shape, x, y, r, pitch, cosA, sinA, stretch) {
+
+/* `fade` (0-1, optional) is the room for text at this mark (useScreenRoom):
+   the stroke as drawn keeps f squared of its area, its width is held at the
+   resting width and its length carries the ink, so a stroke at the cap thins
+   as gradually as a short one; below the smallest stroke it prints lighter,
+   then not at all. Exactly the raster lab's rule (eachStroke). */
+function screenMark(path, shape, x, y, r, pitch, cosA, sinA, stretch, fade) {
   const many = Array.isArray(path);
+  if (fade != null && fade <= 0) return;
   if (!shape || shape === 'dots') {
+    if (fade != null && fade < 1) r *= fade;
     const t = many ? path[path.length - 1] : path;
     t.moveTo(x + r, y);
     t.arc(x, y, r, 0, TAU);
@@ -4003,11 +4309,14 @@ function screenMark(path, shape, x, y, r, pitch, cosA, sinA, stretch) {
   const cap = p * (shape.indexOf(':square') > 0 ? 0.5 : 0.55);
   const maxA = 4 * (cap / 2.2) * cap;
   const knee = 0.55 * maxA;
+  const lengthGrowth = SCREEN_CANON.growth === 'length';
   let area = Math.PI * r * r;
-  if (area > knee) area = knee + (maxA - knee) * Math.tanh((area - knee) / (maxA - knee));
+  /* Growing in length, the cap alone bounds the stroke; the knee is for area growth. */
+  if (!lengthGrowth && area > knee) area = knee + (maxA - knee) * Math.tanh((area - knee) / (maxA - knee));
   const k = shape.indexOf(':taper') > 0 ? 1 + (aspect - 1) * Math.min(1, r / (p * 0.46)) : aspect;
-  let hw = Math.sqrt(area / k) / 2;
-  let hh = hw * k;
+  /* Canon: darker strokes grow longer, width held at the stroke's resting width. */
+  let hw = lengthGrowth ? Math.max(MIN_HW, SCREEN_R * p / (2 * k) * 0.9) : Math.sqrt(area / k) / 2;
+  let hh = lengthGrowth ? area / (4 * hw) : hw * k;
   if (hh > cap) {
     hh = cap;
     hw = area / (4 * hh);
@@ -4015,6 +4324,15 @@ function screenMark(path, shape, x, y, r, pitch, cosA, sinA, stretch) {
   if (st > 1) hh = Math.min(hh * st, cap);else if (st < 1) {
     hh *= st;
     hw *= st;
+  }
+  if (fade != null && fade < 1) {
+    const A = 4 * hw * hh * fade * fade;
+    hw = Math.max(MIN_HW, SCREEN_R * p / (2 * k) * 0.9);
+    hh = A / (4 * hw);
+    if (hh > cap) {
+      hh = cap;
+      hw = A / (4 * hh);
+    }
   }
   let ink = 1;
   if (hw < MIN_HW) {
@@ -4051,7 +4369,255 @@ function screenFill(ctx, path, shape) {
   } else ctx.fill(path);
   ctx.restore();
 }
-Object.assign(__ds_scope, { SCREEN_R, getHouseImage, setHouseImage, revealWave, revealScale, V_ANGLE, getScreenShape, getScreenOptions, setScreenShape, useScreenShape, lineMinPitch, screenPitch, screenAngleFor, screenSteps, screenPaths, screenMark, screenFill });
+
+/* Room for text: the visual identity's "Där texten ligger" (Rastret som
+   grafisk form), ported from the raster lab (rasterlabb.js: textRectsOver,
+   fadeOf, eachStroke). Where text or a pin is set on a raster, the strokes
+   thin toward it and are gone where it sits, so the raster never runs through
+   a glyph.
+
+   The room is the whole text area (the lab's "Textytan"): per element, the
+   union of its set lines, glyph overhang included. At distance d from the
+   nearest room a stroke is thinned by f = smoothstep(d / soft), 0 at the
+   text and 1 at `soft`; f is the minimum over every room on the raster. The thinning is the
+   canon's own (the lab's eachStroke, vi-raster.js's data-fade): the painter
+   hands f to screenMark, and the stroke as drawn keeps f squared of its
+   AREA, its width held and its length carrying the ink; a stroke below the
+   smallest one prints lighter and then not at all. Away from text f is
+   exactly 1 and the stroke is untouched.
+
+   `soft` is in CSS px. The default is six canon pitches (49.2 px), so the
+   ramp spans six rows of strokes. At four, the heaviest prints (the office
+   map held still, a dark photograph) only shrink visibly over the last row or
+   two, because a saturated stroke carries more ink than a full-length one at
+   rest width, and the room reads as a cut hole; six keeps three or more rows
+   of visible thinning there. The raster lab's own default, two gutters, is
+   about eight of its pitches; six keeps a small label from hollowing out the
+   picture around it. */
+const SCREEN_ROOM_PITCHES = 6;
+function screenRoomSoft() {
+  return SCREEN_ROOM_PITCHES * SCREEN_CANON.pitch;
+}
+
+/* f(x, y) for a set of rooms, in the same coordinates as the rooms. null when
+   there are none, so a painter with no text pays nothing. */
+function screenRoomFade(rooms) {
+  if (!rooms || !rooms.length) return null;
+  let bx0 = Infinity,
+    by0 = Infinity,
+    bx1 = -Infinity,
+    by1 = -Infinity;
+  for (const q of rooms) {
+    bx0 = Math.min(bx0, q.x0 - q.soft);
+    by0 = Math.min(by0, q.y0 - q.soft);
+    bx1 = Math.max(bx1, q.x1 + q.soft);
+    by1 = Math.max(by1, q.y1 + q.soft);
+  }
+  return (x, y) => {
+    if (x <= bx0 || x >= bx1 || y <= by0 || y >= by1) return 1;
+    let f = 1;
+    for (let i = 0; i < rooms.length; i++) {
+      const q = rooms[i];
+      const dx = Math.max(q.x0 - x, 0, x - q.x1),
+        dy = Math.max(q.y0 - y, 0, y - q.y1);
+      if (dx >= q.soft || dy >= q.soft) continue;
+      const t = Math.sqrt(dx * dx + dy * dy) / q.soft;
+      if (t >= 1) continue;
+      const s = t * t * (3 - 2 * t);
+      if (s < f) {
+        f = s;
+        if (f <= 0) return 0;
+      }
+    }
+    return f;
+  };
+}
+
+/* Text that is set but never seen: a visually hidden label (clipped to a
+   pixel), or one opted out with data-screen-room="off". Text that is only
+   hidden for now (a page held invisible while it loads, a line fading in)
+   keeps its room: it is about to be seen. */
+function roomSkipped(el, stop) {
+  for (let e = el; e && e !== stop; e = e.parentElement) {
+    if (e.getAttribute && e.getAttribute('data-screen-room') === 'off') return true;
+    const cs = getComputedStyle(e);
+    if (cs.display === 'none') return true;
+    if (cs.clip && cs.clip !== 'auto' && cs.position === 'absolute') return true;
+    if (cs.overflow === 'hidden' && (e.offsetWidth <= 1 || e.offsetHeight <= 1)) return true;
+  }
+  return false;
+}
+
+/* The rooms over a raster, measured from the DOM. `host` is the box the
+   canvas fills (its top-left is the painter's origin); `scope` holds the text
+   set on it. Text is every visible text node in scope, its line rects
+   (Range.getClientRects) united per element; an element marked
+   data-screen-room (a pin, a mark) is a room as its own box. Only rooms
+   within `soft` of the raster are kept. One layout read per call: callers
+   cache the result and measure again only when something has moved. */
+function measureScreenRoom(host, scope, soft) {
+  if (!host || !scope) return [];
+  const s = soft > 0 ? soft : screenRoomSoft();
+  const hr = host.getBoundingClientRect();
+  if (!hr.width || !hr.height) return [];
+  const per = new Map();
+  const add = (el, r) => {
+    if (r.width <= 1 || r.height <= 1) return;
+    const x0 = r.left - hr.left,
+      y0 = r.top - hr.top,
+      x1 = r.right - hr.left,
+      y1 = r.bottom - hr.top;
+    if (x1 < -s || y1 < -s || x0 > hr.width + s || y0 > hr.height + s) return;
+    const b = per.get(el);
+    if (!b) per.set(el, {
+      x0,
+      y0,
+      x1,
+      y1,
+      soft: s
+    });else {
+      b.x0 = Math.min(b.x0, x0);
+      b.y0 = Math.min(b.y0, y0);
+      b.x1 = Math.max(b.x1, x1);
+      b.y1 = Math.max(b.y1, y1);
+    }
+  };
+  const range = document.createRange();
+  const walker = document.createTreeWalker(scope, NodeFilter.SHOW_TEXT);
+  const checked = new Map();
+  for (let n = walker.nextNode(); n; n = walker.nextNode()) {
+    if (!n.data.trim()) continue;
+    const el = n.parentElement;
+    if (!el || host.contains(el) || el.closest('script,style,canvas,svg')) continue;
+    let skip = checked.get(el);
+    if (skip == null) {
+      skip = roomSkipped(el, scope);
+      checked.set(el, skip);
+    }
+    if (skip) continue;
+    range.selectNodeContents(n);
+    for (const r of range.getClientRects()) add(el, r);
+  }
+  scope.querySelectorAll('[data-screen-room]').forEach(el => {
+    if (el.getAttribute('data-screen-room') === 'off' || host.contains(el)) return;
+    add(el, el.getBoundingClientRect());
+  });
+  return [...per.values()];
+}
+
+/* The hook every raster painter uses. `hostRef` is the box the canvas fills;
+   the text is looked for in its nearest positioned ancestor (`scope` to name
+   another). Returns a stable ref whose `.fade` is f(x, y) in the painter's
+   CSS px, or null where nothing is set on the raster; `onChange` runs after
+   every new measure, for a painter that does not repaint on its own.
+
+   Measured once and cached. A resize of the box or the scope, a change to
+   the text in scope, or the fonts arriving marks it stale; the new measure
+   runs on a short timer (never on a frame alone), after the page has laid
+   the change out, and never inside a painter's loop. */
+function useScreenRoom(hostRef, {
+  on = true,
+  soft,
+  scope,
+  onChange
+} = {}) {
+  const room = React.useRef({
+    fade: null,
+    rooms: [],
+    version: 0
+  });
+  const changeRef = React.useRef(onChange);
+  changeRef.current = onChange;
+  React.useEffect(() => {
+    const host = hostRef.current;
+    const clear = () => {
+      room.current = {
+        fade: null,
+        rooms: [],
+        version: room.current.version + 1
+      };
+    };
+    if (!on || !host) {
+      if (room.current.fade) {
+        clear();
+        if (changeRef.current) changeRef.current();
+      }
+      return undefined;
+    }
+    let timer = 0,
+      dead = false,
+      lastKey = '',
+      sc = null;
+    const ro = typeof ResizeObserver !== 'undefined' ? new ResizeObserver(() => stale()) : null;
+    /* Text in scope arriving, changing or moving. Mutations inside the
+       painter's own box (a canvas resized, a plate swapped) are its own, not
+       the text's, and are ignored. */
+    const mo = typeof MutationObserver !== 'undefined' ? new MutationObserver(list => {
+      for (const m of list) {
+        if (!host.contains(m.target)) {
+          stale();
+          return;
+        }
+      }
+    }) : null;
+    /* Text set on a raster is positioned against the raster's own positioned
+       ancestor, so that is where it is looked for. It is found when the box is
+       first laid out: a raster mounted hidden has no positioned ancestor yet,
+       and its first resize tries again. A raster whose nearest positioned
+       ancestor is the page has nothing set on it. */
+    const attach = () => {
+      if (sc) return true;
+      const s = scope || host.offsetParent;
+      if (!s || s === document.body || s === document.documentElement) return false;
+      sc = s;
+      if (ro && sc !== host) ro.observe(sc);
+      if (mo) mo.observe(sc, {
+        childList: true,
+        subtree: true,
+        characterData: true,
+        attributes: true,
+        attributeFilter: ['style', 'class', 'hidden']
+      });
+      return true;
+    };
+    const measure = () => {
+      timer = 0;
+      if (dead || !attach()) return;
+      const rooms = measureScreenRoom(host, sc, soft);
+      const key = rooms.map(q => [q.x0, q.y0, q.x1, q.y1, q.soft].map(v => Math.round(v * 2)).join(',')).join(';');
+      if (key === lastKey) return;
+      lastKey = key;
+      room.current = {
+        fade: screenRoomFade(rooms),
+        rooms,
+        version: room.current.version + 1
+      };
+      if (changeRef.current) changeRef.current();
+    };
+    function stale(wait) {
+      if (dead) return;
+      clearTimeout(timer);
+      timer = setTimeout(measure, wait == null ? 120 : wait);
+    }
+    if (ro) ro.observe(host);
+    stale(0);
+    const fonts = document.fonts;
+    const onFonts = () => stale();
+    if (fonts) {
+      if (fonts.ready) fonts.ready.then(onFonts, () => {});
+      if (fonts.addEventListener) fonts.addEventListener('loadingdone', onFonts);
+    }
+    return () => {
+      dead = true;
+      clearTimeout(timer);
+      if (ro) ro.disconnect();
+      if (mo) mo.disconnect();
+      if (fonts && fonts.removeEventListener) fonts.removeEventListener('loadingdone', onFonts);
+    };
+  }, [on, soft, scope]);
+  return room;
+}
+Object.assign(__ds_scope, { SCREEN_R, SCREEN_CANON, screenTone, getHouseImage, setHouseImage, revealWave, revealScale, V_ANGLE, getScreenShape, getScreenOptions, setScreenShape, useScreenShape, lineMinPitch, screenPitch, screenAngleFor, screenSteps, screenPaths, screenMark, screenFill, SCREEN_ROOM_PITCHES, screenRoomSoft, screenRoomFade, measureScreenRoom, useScreenRoom });
 })(); } catch (e) { __ds_ns.__errors.push({ path: "components/core/screenShape.jsx", error: String((e && e.message) || e) }); }
 
 // components/blocks/ImageScreen.jsx
@@ -4086,12 +4652,14 @@ function ImageScreen({
   ratio = '3:2',
   bleed = false,
   minHeight,
-  gridSize = 4,
-  dynamics = 0.6,
-  exposure = 1,
+  gridSize = __ds_scope.SCREEN_CANON.pitch,
+  dynamics = __ds_scope.SCREEN_CANON.dynamics,
+  exposure = __ds_scope.SCREEN_CANON.exposure,
   screenAngle = 18,
   screenShape,
   drift = 1,
+  textRoom = true,
+  textRoomSoft,
   className = '',
   style
 }) {
@@ -4102,6 +4670,17 @@ function ImageScreen({
   const shiftRef = React.useRef(null);
   const [ready, setReady] = React.useState(false);
   const shape = __ds_scope.useScreenShape(screenShape);
+  /* Room for text (screenShape.jsx, useScreenRoom): a title set on the screen
+     gets clear paper, the strokes thinning toward it. On by default, since a
+     banner with the title over it is what this screen is for. */
+  const drawRef = React.useRef(null);
+  const room = __ds_scope.useScreenRoom(wrapRef, {
+    on: textRoom,
+    soft: textRoomSoft,
+    onChange: () => {
+      if (drawRef.current) drawRef.current(shiftRef.current == null ? 0 : shiftRef.current);
+    }
+  });
   React.useEffect(() => {
     if (!src) return;
     let cancelled = false;
@@ -4160,6 +4739,7 @@ function ImageScreen({
     }
     const diag = w + h;
     const path = __ds_scope.screenPaths();
+    const roomFade = room.current.fade;
     for (let v = Math.floor(vMin / pitch) * pitch; v <= vMax; v += pitch) {
       for (let u = Math.floor(uMin / pitch) * pitch; u <= uMax; u += pitch) {
         const x = u * cosA - v * sinA,
@@ -4191,13 +4771,17 @@ function ImageScreen({
         const swing = 1 + amp * wave * 0.6;
         const radius = maxR * t * swing;
         if (radius < 0.22) continue;
-        __ds_scope.screenMark(path, shape, x, y, radius, pitch, cosA, sinA, swing);
+        /* Room for text: screenMark thins the stroke as drawn by f (area f squared). */
+        const f = roomFade ? roomFade(x, y) : 1;
+        if (f <= 0) continue;
+        __ds_scope.screenMark(path, shape, x, y, radius, pitch, cosA, sinA, swing, f < 1 ? f : undefined);
       }
     }
     ctx.fillStyle = INK();
     __ds_scope.screenFill(ctx, path, shape);
     ctx.restore();
   }, [dynamics, drift]);
+  drawRef.current = draw;
   const buildGrid = React.useCallback(() => {
     const wrap = wrapRef.current,
       canvas = canvasRef.current,
@@ -4238,24 +4822,14 @@ function ImageScreen({
     const lum = new Float32Array(n),
       tone = new Float32Array(n),
       dyn = new Float32Array(n);
-    const hist = new Float32Array(256);
     for (let i = 0; i < n; i++) {
       const j = i * 4;
-      const l = (0.2126 * data[j] + 0.7152 * data[j + 1] + 0.0722 * data[j + 2]) / 255;
-      lum[i] = l;
-      hist[l * 255 | 0]++;
+      lum[i] = (0.2126 * data[j] + 0.7152 * data[j + 1] + 0.0722 * data[j + 2]) / 255;
     }
-    const cdf = new Float32Array(256);
-    let acc = 0;
-    for (let b = 0; b < 256; b++) {
-      acc += hist[b];
-      cdf[b] = acc / n;
-    }
-    const cut = Math.min(0.85, Math.max(0, 0.3 * exposure));
-    for (let i = 0; i < n; i++) {
-      const rank = 1 - cdf[lum[i] * 255 | 0];
-      tone[i] = Math.pow(Math.max(0, (rank - cut) / (1 - cut)), 0.9);
-    }
+    /* Tone through the one shared pipeline (screenShape.jsx, screenTone). */
+    tone.set(__ds_scope.screenTone(lum, cols, rows, {
+      exposure
+    }));
     for (let r = 0; r < rows; r++) {
       for (let c = 0; c < cols; c++) {
         const i = r * cols + c,
@@ -4456,6 +5030,30 @@ const TONES = {
   }
 };
 const BUCKETS = 7;
+
+/* The next frame, or a timer where frames do not fire (a hidden or
+   embedded pane): whichever comes first runs, once. */
+function frame(fn) {
+  const h = {
+    done: false
+  };
+  const run = now => {
+    if (h.done) return;
+    h.done = true;
+    cancelAnimationFrame(h.raf);
+    clearTimeout(h.to);
+    fn(typeof now === 'number' ? now : performance.now());
+  };
+  h.raf = requestAnimationFrame(run);
+  h.to = setTimeout(() => run(performance.now()), 40);
+  return h;
+}
+function cancelFrame(h) {
+  if (!h) return;
+  h.done = true;
+  cancelAnimationFrame(h.raf);
+  clearTimeout(h.to);
+}
 function smooth01(x, a, b) {
   const t = Math.min(1, Math.max(0, (x - a) / (b - a)));
   return t * t * (3 - 2 * t);
@@ -4474,10 +5072,11 @@ function DotField({
   mode = 'burst',
   origin,
   playKey = 0,
+  focused = true,
   running = true,
   level = 0.6,
   progress = 0,
-  pitch: pitchProp = 4,
+  pitch: pitchProp = __ds_scope.SCREEN_CANON.pitch,
   duration = 1100,
   intensity = 1,
   sizeSwing = 0.28,
@@ -4490,10 +5089,12 @@ function DotField({
   pointerTone,
   tone = 'ink',
   src: srcProp,
-  exposure = 1,
+  exposure = __ds_scope.SCREEN_CANON.exposure,
   screenAngle = 18,
   screenShape,
   maxDots = 0,
+  textRoom = false,
+  textRoomSoft,
   className = '',
   style
 }) {
@@ -4516,6 +5117,19 @@ function DotField({
      frame for as long as the page is open, so it is the only thing that has to
      be bounded by the size of the viewport it landed in. */
   const continuous = mode === 'tide' || mode === 'loader';
+  /* Room for text set on the field (screenShape.jsx, useScreenRoom): off by
+     default, since most fields sit behind nothing; a host that sets text or
+     pins on it (the office map) turns it on. A standing loop picks a new
+     measure up on its next frame; a held print (still, progress) is repainted. */
+  const lastPaintRef = React.useRef(null);
+  const repaintRef = React.useRef(null);
+  const room = __ds_scope.useScreenRoom(wrapRef, {
+    on: textRoom,
+    soft: textRoomSoft,
+    onChange: () => {
+      if (repaintRef.current) repaintRef.current();
+    }
+  });
 
   /* A block that is scrolled away, or parked off-screen the way a closed
      takeover menu's highlights are, must not keep rasterising. Rasterising a
@@ -4690,26 +5304,15 @@ function DotField({
       octx.drawImage(img, sx, sy, sw, sh, 0, 0, cols, rows);
       const data = octx.getImageData(0, 0, cols, rows).data;
       const n = cols * rows;
-      const lum = new Float32Array(n),
-        hist = new Float32Array(256);
+      const lum = new Float32Array(n);
       for (let i = 0; i < n; i++) {
         const j = i * 4;
-        const l = (0.2126 * data[j] + 0.7152 * data[j + 1] + 0.0722 * data[j + 2]) / 255;
-        lum[i] = l;
-        hist[l * 255 | 0]++;
+        lum[i] = (0.2126 * data[j] + 0.7152 * data[j + 1] + 0.0722 * data[j + 2]) / 255;
       }
-      const cdf = new Float32Array(256);
-      let acc = 0;
-      for (let b = 0; b < 256; b++) {
-        acc += hist[b];
-        cdf[b] = acc / n;
-      }
-      const cut = Math.min(0.85, Math.max(0, 0.3 * exposure));
-      toneMap = new Float32Array(n);
-      for (let i = 0; i < n; i++) {
-        const rank = 1 - cdf[lum[i] * 255 | 0];
-        toneMap[i] = Math.pow(Math.max(0, (rank - cut) / (1 - cut)), 0.9);
-      }
+      /* Tone through the one shared pipeline (screenShape.jsx, screenTone). */
+      toneMap = __ds_scope.screenTone(lum, cols, rows, {
+        exposure
+      });
     }
     geomRef.current = {
       w,
@@ -4762,6 +5365,8 @@ function DotField({
     const ptr = pointerRadius ? ptrRef.current : null;
     const haloRgb = pointerTone ? TONES[pointerTone] || pointerTone : null;
     const haloPaths = ptr && haloRgb ? __ds_scope.screenPaths() : null;
+    const roomFade = room.current.fade;
+    lastPaintRef.current = [alphaAt, house];
     for (let i = 0; i < g.xs.length; i++) {
       const n = g.ns[i];
       __ds_scope.revealWave.rhythm = 1;
@@ -4829,6 +5434,9 @@ function DotField({
       if (!house) r *= Math.sqrt(Math.min(1, ab * intensity));
       const b = BUCKETS - 1;
       if (r <= 0.22) continue;
+      /* Room for text: screenMark thins the stroke as drawn by f (area f squared). */
+      const f = roomFade ? roomFade(g.xs[i], g.ys[i]) : 1;
+      if (f <= 0) continue;
       /* Falls off as a smooth cosine bell rather than a hard circle: a linear
          falloff leaves a visible rim where the boost stops. */
       let boost = 0;
@@ -4837,10 +5445,10 @@ function DotField({
         if (d < 1) boost = (0.5 + 0.5 * Math.cos(Math.PI * d)) * pointerGain;
       }
       if (boost > 0.01) r *= 1 + 0.85 * boost;
-      __ds_scope.screenMark(paths, g.shape, g.xs[i], g.ys[i], r, pitch, g.cosA, g.sinA, stretch);
+      __ds_scope.screenMark(paths, g.shape, g.xs[i], g.ys[i], r, pitch, g.cosA, g.sinA, stretch, f < 1 ? f : undefined);
       if (haloPaths && boost > 0.02) {
         const hb = BUCKETS - 1;
-        __ds_scope.screenMark(haloPaths, g.shape, g.xs[i], g.ys[i], r * Math.sqrt(Math.min(1, boost)), pitch, g.cosA, g.sinA);
+        __ds_scope.screenMark(haloPaths, g.shape, g.xs[i], g.ys[i], r * Math.sqrt(Math.min(1, boost)), pitch, g.cosA, g.sinA, undefined, f < 1 ? f : undefined);
       }
     }
     ctx.fillStyle = 'rgb(' + rgb + ')';
@@ -4851,6 +5459,15 @@ function DotField({
     }
     ctx.restore();
   }, [tone, pitchProp, intensity, sizeSwing, dotScale, jitter, weightFloor, pointerRadius, pointerGain, pointerTone]);
+
+  /* A held print: one paint, no loop to paint it again. Resizing the canvas
+     wipes it, and so does a new room for text, so both repaint it. Under
+     reduced motion the tide and the loader are held prints too. */
+  const reducedNow = typeof window !== 'undefined' && window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+  const held = mode === 'still' || mode === 'progress' || reducedNow && continuous;
+  repaintRef.current = held ? () => {
+    if (lastPaintRef.current) paint(lastPaintRef.current[0], lastPaintRef.current[1]);
+  } : null;
   const clear = React.useCallback(() => {
     const g = geomRef.current,
       canvas = canvasRef.current;
@@ -4863,6 +5480,7 @@ function DotField({
     if (typeof ResizeObserver === 'undefined') return;
     const ro = new ResizeObserver(() => {
       build();
+      if (repaintRef.current) repaintRef.current();
     });
     if (wrapRef.current) ro.observe(wrapRef.current);
     return () => ro.disconnect();
@@ -4887,33 +5505,54 @@ function DotField({
         if (d > far) far = d;
       }
     }
+    /* One wave (his direction 2026-12-02: the bloom read as two or three
+       waves, because revealScale carries the scroll reveal's crossing
+       ripples; one wave, a little slower, fluid, with an elegant ease out).
+       So the click no longer calls revealScale: a single soft band leaves the
+       pointer and decelerates on one ease-out-cubic curve for the whole of
+       `duration`, so its speed only ever falls, never pulses. The band prints
+       the picture where it passes and lets it go softly behind it; strength is
+       full at the pointer and falls to 30 % at the far side; the whole wave
+       fades out over the second half of the run, so it floats out and thins
+       rather than being cut off at an edge. The field's own per-stroke noise (fixed,
+       not moving in time) roughs the front so it is not a drawn circle. */
+    const REACH = far * 0.6;
+    const ease = x => 1 - Math.pow(1 - Math.min(1, Math.max(0, x)), 3);
     const step = now => {
       const t = (now - startRef.current) / duration;
-      if (t >= 1.15) {
+      if (t >= 1) {
         clear();
         rafRef.current = 0;
         return;
       }
-      const tail = 1 - smooth01(t, 0.82, 1.1);
-      /* The reveal printed in from the click to 0.72, then a second front
-         follows the first out the same way, so the print clears forwards
-         rather than playing back. */
-      const p = 0.72 * smooth01(t, 0, 0.55);
-      const ef = -0.15 + 1.6 * smooth01(t, 0.4, 1.1);
-      paint((x, y) => {
-        const nd = Math.hypot(x - ox, y - oy) / far;
-        const s = __ds_scope.revealScale(p, nd, x, y);
-        return s ? s * (1 - smooth01(ef - nd, -0.35, 0.22)) : 0;
+      /* A soft onset (2026-12-02, "a bit aggressive when it appears"): the
+         front starts from rest (t^1.35 under the ease-out, so its speed rises
+         from zero, peaks early and then only falls), the ink comes in over a
+         quarter of the run, and the pointer is printed at 85 %, not full. */
+      const R = far * (-0.05 + 1.15 * ease(Math.pow(t, 1.35)));
+      const env = 0.85 * smooth01(t, 0, 0.25) * (1 - smooth01(t, 0.45, 1));
+      if (env <= 0) {
+        clear();
+        rafRef.current = frame(step);
+        return;
+      }
+      paint((x, y, n) => {
+        const dpx = Math.hypot(x - ox, y - oy);
+        const behind = R - (dpx + far * 0.05 * (n - 0.5));
+        const band = smooth01(behind, -far * 0.1, far * 0.14) * (1 - smooth01(behind, far * 0.18, far * 0.6));
+        if (band <= 0) return 0;
+        const k = focused ? 0.3 + 0.7 * (1 - smooth01(dpx, 0, REACH)) : 1;
+        return band * k * env;
       }, true);
-      rafRef.current = requestAnimationFrame(step);
+      rafRef.current = frame(step);
     };
-    rafRef.current = requestAnimationFrame(step);
+    rafRef.current = frame(step);
     return () => {
-      if (rafRef.current) cancelAnimationFrame(rafRef.current);
+      if (rafRef.current) cancelFrame(rafRef.current);
       rafRef.current = 0;
       clear();
     };
-  }, [mode, playKey, duration, build, paint, clear]);
+  }, [mode, playKey, duration, focused, build, paint, clear]);
 
   /* Loader: the burst on a loop, quieter. A front travels across the block,
      each dot rising and falling on its own delay, then the pass begins again —
@@ -5124,7 +5763,7 @@ function loadLand() {
 function OfficeMap({
   offices = VINGE_OFFICES,
   bounds = DEFAULT_BOUNDS,
-  pitch = 4,
+  pitch = __ds_scope.SCREEN_CANON.pitch,
   intensity = 0.72,
   level = 1,
   sizeSwing = 0.78,
@@ -5144,6 +5783,11 @@ function OfficeMap({
   ground = 'var(--paper)',
   minHeight = '100svh',
   running = true,
+  /* Room for text (screenShape.jsx, useScreenRoom): the labels and pins get
+     clear paper, the strokes thinning toward them, so no stroke crosses a
+     city's name. `textRoomSoft` is the ramp in px. */
+  textRoom = true,
+  textRoomSoft,
   className = '',
   style,
   children
@@ -5338,7 +5982,9 @@ function OfficeMap({
     weightFloor: weightFloor,
     exposure: exposure,
     pointerRadius: pointerRadius,
-    running: running
+    running: running,
+    textRoom: textRoom,
+    textRoomSoft: textRoomSoft
   }) : null, /*#__PURE__*/React.createElement("div", {
     "aria-hidden": "true",
     style: {
@@ -5356,6 +6002,7 @@ function OfficeMap({
       height: 0
     }
   }, /*#__PURE__*/React.createElement("span", {
+    "data-screen-room": "",
     style: {
       position: 'absolute',
       left: -13,
@@ -5408,8 +6055,8 @@ try { (() => {
 /* The photograph as the house screen, held at a light stage so text can sit
    on top of it. Fills its nearest positioned ancestor.
 
-   Dot size comes from the picture's own tone (stretched per image,
-   cover-cropped to the box), with a little random jitter on each dot. The
+   Dot size comes from the picture's own tone (equalised per image through
+   screenTone, cover-cropped to the box), with a little random jitter on each dot. The
    reveal's two crossing waves ride it, advanced by scroll, their swing
    widened and the radius trimmed back by the same ink area, so it shimmers
    visibly without printing darker. The print is held at a fixed progress:
@@ -5456,9 +6103,9 @@ function makeNoise(rand, cell) {
   return (x, y) => 0.68 * oct(x / cell, y / cell) + 0.32 * oct(x / (cell * 0.42) + 17, y / (cell * 0.42) + 31);
 }
 
-/* The picture's darkness on a small grid, cover-cropped to w x h and
-   stretched between its 4th and 96th percentile, so a pale still and a dark
-   one print at the same weight. */
+/* The picture's darkness on a small grid, cover-cropped to w x h, through the
+   one shared tone pipeline (screenTone: equalised, so a pale still and a dark
+   one print at the same weight). */
 function toneMap(img, w, h) {
   const sw = 200,
     shh = Math.max(1, Math.round(sw * h / w));
@@ -5478,19 +6125,23 @@ function toneMap(img, w, h) {
   } catch (e) {
     return null;
   }
-  const t = new Float32Array(sw * shh);
-  for (let i = 0; i < t.length; i++) t[i] = 1 - (0.2126 * d[i * 4] + 0.7152 * d[i * 4 + 1] + 0.0722 * d[i * 4 + 2]) / 255;
-  const sorted = Array.from(t).sort((a, b) => a - b);
-  const lo = sorted[Math.floor(sorted.length * 0.04)],
-    hi = sorted[Math.floor(sorted.length * 0.96)],
-    k = 1 / Math.max(0.05, hi - lo);
-  for (let i = 0; i < t.length; i++) t[i] = Math.max(0, Math.min(1, (t[i] - lo) * k));
+  const lum = new Float32Array(sw * shh);
+  for (let i = 0; i < lum.length; i++) lum[i] = (0.2126 * d[i * 4] + 0.7152 * d[i * 4 + 1] + 0.0722 * d[i * 4 + 2]) / 255;
+  /* Tone through the one shared pipeline (screenShape.jsx, screenTone). */
+  const t = __ds_scope.screenTone(lum, sw, shh);
   return (px, py) => t[Math.min(shh - 1, Math.max(0, Math.floor(py / h * shh))) * sw + Math.min(sw - 1, Math.max(0, Math.floor(px / w * sw)))];
 }
+
+/* Room for text (screenShape.jsx, useScreenRoom): text set on the field, in
+   the box it fills, gets clear paper with the strokes thinning toward it. On
+   by default, since text on top is what the field is for; `textRoom={false}`
+   prints it whole, `textRoomSoft` sets the ramp in px. */
 function RasterField({
   src,
   alt,
   level = 0.5,
+  textRoom = true,
+  textRoomSoft,
   className,
   style
 }) {
@@ -5511,6 +6162,14 @@ function RasterField({
   }, [src]);
   const ref = React.useRef(null);
   const shape = __ds_scope.useScreenShape();
+  const kickRef = React.useRef(null);
+  const room = __ds_scope.useScreenRoom(ref, {
+    on: textRoom,
+    soft: textRoomSoft,
+    onChange: () => {
+      if (kickRef.current) kickRef.current();
+    }
+  });
   React.useEffect(() => {
     const cv = ref.current;
     if (!cv || src && !img) return undefined;
@@ -5536,7 +6195,7 @@ function RasterField({
       cv.width = Math.round(w * dpr);
       cv.height = Math.round(h * dpr);
       const tm = img ? toneMap(img, w, h) : null;
-      let p = __ds_scope.screenPitch(shape, FIELD_PITCH);
+      let p = __ds_scope.screenPitch(shape, __ds_scope.SCREEN_CANON.pitch);
       if (w * h / (p * p) > FIELD_MAX_DOTS) p = Math.sqrt(w * h / FIELD_MAX_DOTS);
       const ang = __ds_scope.screenAngleFor(shape, 18) * Math.PI / 180,
         cosA = Math.cos(ang),
@@ -5596,13 +6255,17 @@ function RasterField({
         cosA,
         sinA
       } = g;
+      const roomFade = room.current.fade;
       for (let i = 0; i < xs.length; i++) {
         __ds_scope.revealWave.rhythm = 1;
         const sc0 = __ds_scope.revealScale(FIELD_P, nds[i], xs[i], ys[i], s);
         const sc = Math.max(0, SHIMMER_MEAN + (sc0 - SHIMMER_MEAN) * SHIMMER_GAIN) * SHIMMER_TRIM;
         const r = maxR * ts[i] * sc;
         if (r < 0.12) continue;
-        __ds_scope.screenMark(paths, shape, xs[i], ys[i], r, p, cosA, sinA, __ds_scope.revealWave.rhythm);
+        /* Room for text: screenMark thins the stroke as drawn by f (area f squared). */
+        const f = roomFade ? roomFade(xs[i], ys[i]) : 1;
+        if (f <= 0) continue;
+        __ds_scope.screenMark(paths, shape, xs[i], ys[i], r, p, cosA, sinA, __ds_scope.revealWave.rhythm, f < 1 ? f : undefined);
       }
       ctx.setTransform(g.dpr, 0, 0, g.dpr, 0, 0);
       ctx.clearRect(0, 0, g.w, g.h);
@@ -5611,8 +6274,24 @@ function RasterField({
       __ds_scope.screenFill(ctx, paths, shape);
       ctx.globalAlpha = 1;
     };
+    /* The next frame, or a timer where frames do not fire (a hidden or
+       embedded pane): whichever comes first paints, once. */
+    let timer = 0;
+    const run = () => {
+      if (frame) cancelAnimationFrame(frame);
+      clearTimeout(timer);
+      timer = 0;
+      paint();
+    };
     const request = () => {
-      if (onScreen && !frame) frame = requestAnimationFrame(paint);
+      if (onScreen && !frame) {
+        frame = requestAnimationFrame(run);
+        timer = setTimeout(run, 40);
+      }
+    };
+    kickRef.current = () => {
+      lastS = null;
+      request();
     };
     const onResize = () => {
       build();
@@ -5636,6 +6315,8 @@ function RasterField({
       ro.disconnect();
       window.removeEventListener('scroll', request);
       if (frame) cancelAnimationFrame(frame);
+      clearTimeout(timer);
+      kickRef.current = null;
     };
   }, [shape, level, img, src]);
   return /*#__PURE__*/React.createElement("canvas", {
@@ -5728,7 +6409,10 @@ const RevealEffects = {
   /* 'dots' | 'lines' — the shape every screen in the system prints with. */
   setShape: __ds_scope.setScreenShape,
   getShape: __ds_scope.getScreenShape,
-  getShapeOptions: __ds_scope.getScreenOptions
+  getShapeOptions: __ds_scope.getScreenOptions,
+  /* The raster canon, live: change a value, then refresh() reprints every reveal. */
+  canon: __ds_scope.SCREEN_CANON,
+  refresh: () => window.dispatchEvent(new Event('resize'))
 };
 function RevealEffect({
   effect,
@@ -5803,6 +6487,24 @@ function fitDpr(w, h) {
   const px = w * h * dpr * dpr;
   return px <= MAX_CANVAS_PX ? dpr : Math.max(1, dpr * Math.sqrt(MAX_CANVAS_PX / px));
 }
+
+/* How a card arrives on a carousel track (axis 'x'), set house-wide with the
+   token --carousel-arrival on the root, or per image with `arrival`:
+   'print'  the raster prints as the card slides in, then the photograph (the canon until 2026-12-02);
+   'fade'   the house default since 2026-12-02 (approved by Vinge): the waiting card holds the canon
+            still; as it arrives the waves run over it, then the photograph fades in over it;
+   'tone'   no raster: waiting cards are the photograph in the house duotone, the card in front comes to colour;
+   'photo'  no raster: every card is the photograph in colour.
+   Read once per mount: it is a decision for the page, not a per-frame value. */
+const ARRIVALS = ['print', 'fade', 'tone', 'photo'];
+function readArrival() {
+  try {
+    const v = getComputedStyle(document.documentElement).getPropertyValue('--carousel-arrival').trim();
+    return ARRIVALS.includes(v) ? v : 'fade';
+  } catch (e) {
+    return 'fade';
+  }
+}
 function ImageReveal({
   shimmer,
   effect,
@@ -5811,9 +6513,9 @@ function ImageReveal({
   ratio = '3:2',
   bleed = false,
   minHeight,
-  gridSize = 4,
-  dynamics = 0.6,
-  exposure = 1,
+  gridSize,
+  dynamics,
+  exposure,
   screenAngle = 18,
   screenShape,
   playAt,
@@ -5829,9 +6531,14 @@ function ImageReveal({
   inverted = false,
   progress: progressProp,
   still,
+  direct = false,
+  arrive = 'start',
   inkColor,
   focus,
   frameRef,
+  textRoom = false,
+  textRoomSoft,
+  arrival,
   className = '',
   style
 }) {
@@ -5839,8 +6546,11 @@ function ImageReveal({
      the plate and the screen all crop around the same point. */
   const fx = focus ? focus[0] : 0.5,
     fy = focus ? focus[1] : 0.5;
-  /* A still is a scrub that never moves: the reveal pinned to one frame. */
-  const progress = progressProp != null ? progressProp : still === true ? STILL_AT : typeof still === 'number' ? still : undefined;
+  /* A still is a scrub that never moves: the reveal pinned to one frame.
+     `direct` is the other end of the clock: the reveal already finished, so the
+     photograph (or, with `resolved` false, its plate) shows at once with no
+     raster. An image that is content is shown this way. */
+  const progress = direct ? 1 : progressProp != null ? progressProp : still === true ? __ds_scope.SCREEN_CANON.still * __ds_scope.SCREEN_CANON.screenEnd / __ds_scope.SCREEN_CANON.stillEnd : typeof still === 'number' ? still * __ds_scope.SCREEN_CANON.screenEnd / __ds_scope.SCREEN_CANON.stillEnd : undefined;
   /* Once triggered the reveal plays on its own clock, so it always runs at the
      same speed and always finishes — a slow reader and a fast one see the same
      print. Rewinding is the horizontal-track case: on a carousel the screen is
@@ -5873,6 +6583,20 @@ function ImageReveal({
     last: 0,
     running: false
   });
+  const photoClockRef = React.useRef({
+    v: 0,
+    last: 0
+  });
+  /* A still holds its frame: the clock-driven windows (density) never touch it. */
+  const stillRef = React.useRef(false);
+  stillRef.current = !direct && progressProp == null && (still === true || typeof still === 'number');
+  const arrivalRef = React.useRef(null);
+  if (arrivalRef.current == null && typeof window !== 'undefined') arrivalRef.current = readArrival();
+  const calmRef = React.useRef('print');
+  /* A track reads the house token; anything else (a hover reveal driven by
+     `play`, say) is calm only when it asks with `arrival`. */
+  calmRef.current = !direct && progressProp == null && !stillRef.current ? ARRIVALS.includes(arrival) ? arrival : axis === 'x' ? arrivalRef.current || 'fade' : 'print' : 'print';
+  const rasterAlphaRef = React.useRef(1);
   const [ready, setReady] = React.useState(false);
   /* The dot screen is this component's own painter, and it is also the 'dots'
      entry in the reveal registry. When the house effect is something else, the
@@ -5882,6 +6606,18 @@ function ImageReveal({
   const shape = __ds_scope.useScreenShape(screenShape);
   const delegated = houseEffect !== 'dots';
   const [scrollP, setScrollP] = React.useState(0);
+  /* Room for text (screenShape.jsx, useScreenRoom): off by default, since a
+     reveal is a picture beside text, not under it; a host that sets text on
+     the print turns it on. A new measure repaints the print where it stands. */
+  const drawRef = React.useRef(null);
+  const room = __ds_scope.useScreenRoom(wrapRef, {
+    on: textRoom,
+    soft: textRoomSoft,
+    onChange: () => {
+      const pr = progressRef.current;
+      if (drawRef.current) drawRef.current(pr ? pr.p : 0, pr ? pr.q : 0, pr ? pr.v : 0, colorRef.current, pr ? pr.t : 0);
+    }
+  });
   React.useEffect(() => {
     if (!src) return;
     let cancelled = false;
@@ -5901,13 +6637,17 @@ function ImageReveal({
   const draw = React.useCallback((p, q, v, colorOverride, tc) => {
     const canvas = canvasRef.current,
       grid = gridRef.current;
-    if (!canvas || !grid) return;
+    if (!direct && (!canvas || !grid)) return;
     /* The handover is paced on the whole clock (tc, 0–1), not on p: p reaches
        1 at tc 0.62, so windows on p squeezed closure and crossfade into a
        quarter-second and left the rest of the clock idle. On tc the closure
        takes ~0.4 s and the photograph ~0.5 s of a default play. */
-    const clk = tc == null ? p * 0.62 : tc;
-    const photoT = smooth01(clk, 0.55, 0.8);
+    const clk = tc == null ? p * __ds_scope.SCREEN_CANON.screenEnd : tc;
+    const C = __ds_scope.SCREEN_CANON;
+    /* Canon: one rule for every way in. The photograph starts at photoFrom on
+       the clock and then runs on its own time (photoDur), so a scroll-in and a
+       carousel slide hand over identically, however fast the reader moves. */
+    const photoT = smooth01(photoClockRef.current.v, 0, 1);
     /* Colour runs at the end of the same clock, after the screen has closed
        up into the plate. A carousel can hand colour over explicitly instead,
        since which card is active there is a decision, not a position. */
@@ -5923,7 +6663,8 @@ function ImageReveal({
        duotone — the green monochrome a field of portraits rests in — and only
        the resolved card comes all the way to colour. `restTone` below 1 rests
        part-way instead. */
-    const colorT = colorOverride != null ? 1 - restTone * (1 - colorOverride) : Math.max(q, closed);
+    const calm = calmRef.current;
+    const colorT = calm === 'photo' ? 1 : colorOverride != null ? 1 - (calm === 'tone' ? 1 : restTone) * (1 - colorOverride) : Math.max(q, closed);
     /* Inverted, the plate under the screen is a negative, and a negative over
        a photograph that is already showing reads as a flicker however brief.
        So on ink the handover to colour is complete before the photograph
@@ -5932,7 +6673,12 @@ function ImageReveal({
     const colorFinal = inverted ? Math.max(colorT, smooth01(clk, 0.5, 0.55)) : colorT;
     if (photoRef.current) photoRef.current.style.opacity = String(photoT);
     if (duoRef.current) duoRef.current.style.opacity = String(photoT * (1 - colorFinal));
-    canvas.style.opacity = String(1 - photoT);
+    if (direct || !canvas || !grid) return;
+    /* Fade: the strokes are measured not to grow while the photograph comes up,
+       but over it they merge with its dark areas and read as swelling (his note
+       2026-12-02). So they leave twice as fast and are gone by mid-fade. */
+    const rasterOut = calmRef.current === 'fade' ? Math.min(1, photoT * 2) : photoT;
+    canvas.style.opacity = String((1 - rasterOut) * rasterAlphaRef.current);
     if (photoT >= 1) return;
     const {
       w,
@@ -5943,7 +6689,6 @@ function ImageReveal({
       tone,
       tonePlate,
       dyn,
-      pitch,
       cosA,
       sinA,
       shape
@@ -5961,7 +6706,14 @@ function ImageReveal({
        underneath is then between two images of the same weight. */
     /* Partial closure only, overlapping the photograph: a full close merges
        the strokes into a solid green mass, which reads as a stalled load. */
-    const closeT = 0.45 * smooth01(clk, 0.5, 0.68);
+    /* The lattice eases finer as the photograph comes in (canon pitchEnd). */
+    /* Canon: density runs in two hands without a stop between them. On the clock
+       from pitchFrom to photoFrom (easing in, so it is still moving there), then
+       the last pitchShare rides the photograph's own timed fade (easing out). */
+    const pitchU = Math.min(1, Math.max(0, (clk - C.pitchFrom) / Math.max(0.001, C.photoFrom - C.pitchFrom)));
+    const pitchK = stillRef.current || calmRef.current === 'fade' ? 0 : (1 - C.pitchShare) * (1 - Math.cos(pitchU * Math.PI / 2)) + C.pitchShare * Math.sin(photoClockRef.current.v * Math.PI / 2);
+    const pitch = grid.pitch + (C.pitchEnd - grid.pitch) * pitchK;
+    const closeT = C.closeAmount * smooth01(clk, C.closeFrom, C.closeTo);
     const maxR = pitch * __ds_scope.SCREEN_R; /* screen phase: dots never merge */
     const closeR = pitch * 0.6; /* closed phase: full coverage at tone 1 */
     const sizeT = 0.72 + 0.28 * smooth01(p, 0, 0.92);
@@ -5970,9 +6722,9 @@ function ImageReveal({
        photograph rather than a diagonal band of specks; the remaining travel
        is spent on dot growth and closure. */
     const front = -0.15 + p * 2.3;
-    const sh = shimmerRef.current;
+    const sh = shimmerRef.current + waveRef.current;
     const settle = smooth01(p, 0.6, 1); /* rhythm fades out as it resolves */
-    const bias = dynamics * 0.22;
+    const bias = (dynamics ?? C.dynamics) * 0.22;
 
     /* Bounding box of the element in the rotated screen basis, so the loop
        covers the image tightly rather than a square that contains it. */
@@ -5992,6 +6744,7 @@ function ImageReveal({
     /* One path for every dot: at this density the per-dot fill call, not the
        geometry, is what costs frames. Single ink colour, so one path suffices. */
     const path = __ds_scope.screenPaths();
+    const roomFade = room.current.fade;
     for (let v = Math.floor(vMin / pitch) * pitch; v <= vMax; v += pitch) {
       for (let u = Math.floor(uMin / pitch) * pitch; u <= uMax; u += pitch) {
         const x = u * cosA - v * sinA,
@@ -6033,13 +6786,17 @@ function ImageReveal({
         if (rhythm <= 0) continue;
         const radius = rBase * sizeT * bandT * rhythm;
         if (radius < 0.22) continue;
-        __ds_scope.screenMark(path, shape, x, y, radius, pitch, cosA, sinA, rhythm);
+        /* Room for text: screenMark thins the stroke as drawn by f (area f squared). */
+        const f = roomFade ? roomFade(x, y) : 1;
+        if (f <= 0) continue;
+        __ds_scope.screenMark(path, shape, x, y, radius, pitch, cosA, sinA, rhythm, f < 1 ? f : undefined);
       }
     }
     ctx.fillStyle = inkColor || (inverted ? MINT() : INK());
     __ds_scope.screenFill(ctx, path, shape);
     ctx.restore();
-  }, [dynamics, exposure, inverted, restTone, inkColor]);
+  }, [dynamics, exposure, inverted, restTone, inkColor, direct]);
+  drawRef.current = draw;
 
   /* The plate is cheap to repaint and must never stretch with its box, so it
      is its own pass, called immediately on any size change. The screen behind
@@ -6084,6 +6841,13 @@ function ImageReveal({
     const wrap = wrapRef.current,
       canvas = canvasRef.current,
       img = imgRef.current;
+    /* Direct: no screen to build, only the plate a `resolved` image rests on. */
+    if (direct && wrap && img) {
+      paintPlate();
+      const pr = progressRef.current;
+      draw(1, 1, 1, colorRef.current, pr ? pr.t : 1);
+      return;
+    }
     if (!wrap || !canvas || !img) return;
     const rect = (layerRef.current || wrap).getBoundingClientRect();
     const w = Math.max(1, Math.round(rect.width)),
@@ -6096,9 +6860,12 @@ function ImageReveal({
 
     /* Tone map at twice the screen frequency, so bilinear sampling of the
        rotated screen has something smooth to read. */
-    const step = __ds_scope.screenPitch(shape, gridSize);
-    const cols = Math.max(2, Math.round(w / (step / 2)));
-    const rows = Math.max(2, Math.round(h / (step / 2)));
+    const C = __ds_scope.SCREEN_CANON;
+    const step = __ds_scope.screenPitch(shape, gridSize ?? C.pitch);
+    /* Built at the finest pitch the reveal reaches, so the eased lattice has detail to read. */
+    const fine = Math.min(step, C.pitchEnd || step);
+    const cols = Math.max(2, Math.round(w / (fine / 2)));
+    const rows = Math.max(2, Math.round(h / (fine / 2)));
     const off = document.createElement('canvas');
     off.width = cols;
     off.height = rows;
@@ -6132,22 +6899,12 @@ function ImageReveal({
       lum[i] = l;
       hist[l * 255 | 0]++;
     }
-    /* Histogram equalisation on darkness. A photograph weighted to the shadows
-       (this one is) otherwise puts nearly every cell at full dot radius, which
-       is what turns a halftone into a solid mass. Equalising spreads the cells
-       across the whole range of dot sizes, so paper stays visible. */
-    const cdf = new Float32Array(256);
-    let acc = 0;
-    for (let b = 0; b < 256; b++) {
-      acc += hist[b];
-      cdf[b] = acc / n;
-    }
-    const cut = Math.min(0.85, Math.max(0, 0.3 * exposure));
+    /* Tone through the one shared pipeline (screenShape.jsx, screenTone). */
+    tone.set(__ds_scope.screenTone(lum, cols, rows, {
+      inverted,
+      exposure
+    }));
     for (let i = 0; i < n; i++) {
-      /* rank of this cell's darkness within the image — or of its lightness,
-         when the print is inverted and the dots are paper on ink. */
-      const rank = inverted ? cdf[lum[i] * 255 | 0] : 1 - cdf[lum[i] * 255 | 0];
-      tone[i] = Math.pow(Math.max(0, (rank - cut) / (1 - cut)), 0.9);
       /* The plate's own tone, through the same greyscale/contrast/brightness
          the plate is painted with. This is what the screen closes up
          to, so the two carry the same weight. */
@@ -6183,7 +6940,7 @@ function ImageReveal({
       shape
     };
     draw(progressRef.current ? progressRef.current.p : 0, progressRef.current ? progressRef.current.q : 0, progressRef.current ? progressRef.current.v : 0, colorRef.current, progressRef.current ? progressRef.current.t : 0);
-  }, [gridSize, screenAngle, shape, exposure, noir, inverted, draw, paintPlate, fx, fy]);
+  }, [gridSize, screenAngle, shape, exposure, noir, inverted, draw, paintPlate, fx, fy, direct]);
   const playRef = React.useRef(play);
   playRef.current = play;
   /* Scrubbed: somebody else owns the clock (a hero dispersing its mark as the
@@ -6195,6 +6952,7 @@ function ImageReveal({
      travelling (driven by scroll, say) without advancing the front or closing
      the screen. */
   const shimmerRef = React.useRef(shimmer || 0);
+  const waveRef = React.useRef(0);
   shimmerRef.current = shimmer || 0;
   const kickRef = React.useRef(null);
   React.useEffect(() => {
@@ -6227,7 +6985,9 @@ function ImageReveal({
     let raf = null,
       timer = null,
       inView = true,
-      rebuild = null;
+      rebuild = null,
+      pump = null,
+      lastLoop = 0;
     /* On the x axis, find the track that actually scrolls. */
     if (axis === 'x' && !scrollerRef.current) {
       let el = wrapRef.current ? wrapRef.current.parentElement : null;
@@ -6295,8 +7055,8 @@ function ImageReveal({
         const t = Math.min(1, Math.max(0, scrubRef.current));
         clockRef.current.t = t;
         return {
-          p: Math.min(1, t / 0.62),
-          q: smooth01(t, 0.62, 1),
+          p: Math.min(1, t / __ds_scope.SCREEN_CANON.screenEnd),
+          q: smooth01(t, __ds_scope.SCREEN_CANON.screenEnd, 1),
           v: t,
           centred: t,
           t
@@ -6322,8 +7082,8 @@ function ImageReveal({
         clockRef.current.t = Math.min(1, Math.max(restAt, clock.t + (playRef.current ? dt : -dt * REWIND) / secsAll));
         const t = clock.t;
         return {
-          p: Math.min(1, t / 0.62),
-          q: smooth01(t, 0.62, 1),
+          p: Math.min(1, t / __ds_scope.SCREEN_CANON.screenEnd),
+          q: smooth01(t, __ds_scope.SCREEN_CANON.screenEnd, 1),
           v: t,
           centred: t,
           t
@@ -6335,6 +7095,33 @@ function ImageReveal({
       const large = size >= viewSize * 0.8;
       const at = playAt != null ? playAt : large ? 0.65 : 0.98;
       const LEAD = 0.5;
+      /* On a track the print is the card's position, not a clock: it densifies as the card
+         slides toward the start line and has resolved by the time it lands, the same in both
+         directions. A card coming in from the peek is wholly in view halfway through its slide
+         and one from the left only at the end, so a visibility trigger fired at different
+         moments in the two directions. */
+      if (axis === 'x') {
+        /* `arrive="view"`: a row that shows several cards at once (PeopleCarousel) has
+           no single card in front. There a card's way in is its visible fraction, the
+           same measure a scroll-in uses, so every card wholly in view is a photograph
+           and only the one peeking at the edge holds the screen. */
+        const startLine = scrollerRef.current ? viewNear + (parseFloat(getComputedStyle(scrollerRef.current).scrollPaddingLeft) || 0) : viewNear;
+        const arriveP = arrive === 'view' ? v : Math.min(1, Math.max(0, 1 - Math.abs(near - startLine) / Math.max(1, size)));
+        /* Canon: a card waiting on the track (the peek, or one slid past) rests on the canon
+           still, the same frame as any still, however little of it shows. */
+        const posX = __ds_scope.SCREEN_CANON.still * __ds_scope.SCREEN_CANON.screenEnd / __ds_scope.SCREEN_CANON.stillEnd;
+        clock.t = v <= 0 ? 0 : Math.max(posX, arriveP);
+        clock.running = false;
+        const tx = clock.t;
+        return {
+          p: Math.min(1, tx / __ds_scope.SCREEN_CANON.screenEnd),
+          q: smooth01(tx, __ds_scope.SCREEN_CANON.screenEnd, 1),
+          v,
+          centred,
+          t: tx,
+          ar: v <= 0 ? 0 : arriveP
+        };
+      }
       const secs = Math.max(0.1, duration / 1000 * (1 - LEAD));
       const posT = LEAD * Math.min(1, v / Math.max(0.05, at));
       /* Leaving: once a printed image drops below LEAVE_AT visible, at
@@ -6351,8 +7138,8 @@ function ImageReveal({
       const t = clock.t;
       /* Screen resolves over the first stretch of the clock, colour follows. */
       return {
-        p: Math.min(1, t / 0.62),
-        q: smooth01(t, 0.62, 1),
+        p: Math.min(1, t / __ds_scope.SCREEN_CANON.screenEnd),
+        q: smooth01(t, __ds_scope.SCREEN_CANON.screenEnd, 1),
         v,
         centred,
         t
@@ -6379,11 +7166,15 @@ function ImageReveal({
       }
       const now = progressNow();
       if (!now) return;
+      const calm = calmRef.current;
+      const arrived = now.t >= __ds_scope.SCREEN_CANON.photoFrom;
+      /* A calm track with no `resolved` flag hands colour over on arrival. */
+      const res = calm !== 'print' && resolved == null ? arrived : resolved;
       /* An explicit `resolved` flag eases toward its target so the handover to
          colour still reads as a transition rather than a switch. */
       let over = null;
-      if (resolved != null) {
-        const target = resolved ? 1 : 0;
+      if (res != null) {
+        const target = res ? 1 : 0;
         const cur = colorRef.current == null ? target : colorRef.current;
         over = cur + (target - cur) * 0.12;
         if (Math.abs(target - over) < 0.004) over = target;
@@ -6391,15 +7182,82 @@ function ImageReveal({
       }
       const prev = progressRef.current;
       now.sh = shimmerRef.current;
-      const moved = !prev || Math.abs(now.sh - (prev.sh || 0)) > 0.01 || Math.abs(now.p - prev.p) > 0.002 || Math.abs(now.q - prev.q) > 0.002 || Math.abs(now.v - prev.v) > 0.002;
+      const ph = photoClockRef.current,
+        phNow = performance.now();
+      const phDt = ph.last ? Math.min(0.1, (phNow - ph.last) / 1000) : 0;
+      ph.last = phNow;
+      let alphaMoving = false,
+        alphaChanged = false;
+      const phWas = ph.v,
+        phStep = phDt / Math.max(0.01, __ds_scope.SCREEN_CANON.photoDur);
+      if (calm === 'tone' || calm === 'photo') ph.v = 1;
+      /* A hover running back: the photograph leaves no slower than the clock,
+         so both reach nothing together; no sliver left, no last-frame cut. */else if (calm === 'fade' && playRef.current != null && !arrived) ph.v = Math.min(Math.max(0, ph.v - phStep), now.t / __ds_scope.SCREEN_CANON.photoFrom);else if (calm === 'fade') ph.v = !prev ? arrived ? 1 : 0 : arrived ? Math.min(1, ph.v + phStep / 1.6) : Math.max(0, ph.v - phStep);else if (now.t <= 0) ph.v = 0;
+      /* Already on its way out of the raster when it first measures (a card in front,
+         a `direct` image, a scrub parked at the end): there is no way in to show, so
+         the photograph is there at once rather than fading up on page load. */else if (now.t >= __ds_scope.SCREEN_CANON.photoFrom) ph.v = prev ? Math.min(1, ph.v + phStep) : 1;else ph.v = Math.max(0, ph.v - phStep * 1.4);
+      /* Canon: läge is untouched up to screenKnee; above it the clock carries it only to
+         1 - screenShare and the photograph's fade carries the rest. */
+      const lgS = __ds_scope.SCREEN_CANON.screenShare,
+        lgK = Math.min(__ds_scope.SCREEN_CANON.screenKnee, 1 - lgS),
+        lgP = Math.min(1, now.p);
+      now.p = (lgP <= lgK ? lgP : lgK + (lgP - lgK) * (1 - lgS - lgK) / Math.max(1e-6, 1 - lgK)) + lgS * ph.v;
+      /* Fade: the raster never moves. Whatever the card's position, it is drawn
+         as the canon still; only the photograph's opacity changes. */
+      if (calm === 'fade') {
+        const tS = now.t > 0 ? __ds_scope.SCREEN_CANON.still * __ds_scope.SCREEN_CANON.screenEnd / __ds_scope.SCREEN_CANON.stillEnd : 0;
+        /* The shimmer stays (his direction 2026-12-02): the two crossing waves
+           run over the strokes as the card moves, while size, density and
+           closure hold the still. */
+        const pS = tS / __ds_scope.SCREEN_CANON.screenEnd;
+        /* From the card's raw position, so the waves move from the first pixel
+           of the slide: the clock holds at the still until the card is a third
+           of the way in, and above the knee läge runs at a quarter speed. */
+        /* Driven by `play` (a hover), there is no position: the waves run on the
+           clock from the first frame, and the still comes up and goes by opacity
+           over the first fifth of it, so nothing prints from nothing. */
+        const driven = playRef.current != null && now.ar == null;
+        const tRaw = driven ? clockRef.current.t : now.ar;
+        waveRef.current = tS > 0 && tRaw != null ? (tRaw / __ds_scope.SCREEN_CANON.screenEnd - pS) * 9 : 0;
+        /* The still's opacity eases on time, not on the clock, so a hover that
+           turns round mid-way never pops: up in 0.2 s while the pointer is on
+           the row, down in 0.12 s once it has left (the raster does not come
+           back on the way out; the photograph simply goes). */
+        const aTarget = driven ? playRef.current && tS > 0 ? 1 : 0 : 1;
+        const aNow = rasterAlphaRef.current;
+        rasterAlphaRef.current = aTarget > aNow ? Math.min(aTarget, aNow + phDt / 0.2) : Math.max(aTarget, aNow - phDt / 0.12);
+        alphaMoving = rasterAlphaRef.current !== aTarget;
+        alphaChanged = rasterAlphaRef.current !== aNow;
+        now.p = pS;
+        now.q = 0;
+        now.t = tS;
+        now.sh = shimmerRef.current + waveRef.current;
+      } else {
+        waveRef.current = 0;
+        rasterAlphaRef.current = 1;
+      }
+      const moved = alphaChanged || ph.v !== phWas || !prev || Math.abs(now.sh - (prev.sh || 0)) > 0.01 || Math.abs(now.p - prev.p) > 0.002 || Math.abs(now.q - prev.q) > 0.002 || Math.abs(now.v - prev.v) > 0.002;
       const toning = over != null && Math.abs(over - (prev ? prev.over ?? -1 : -1)) > 0.001;
       if (moved || toning) {
         progressRef.current = {
           ...now,
           over
         };
-        if (delegated) setScrollP(now.p);else draw(now.p, now.q, now.v, over, now.t);
+        if (delegated && !direct) setScrollP(now.p);else draw(now.p, now.q, now.v, over, now.t);
       }
+      /* The photograph's fade and a driven clock are time, not position. The frame
+         loop carries them, but it never runs in a pane that does not fire
+         requestAnimationFrame, so a timer carries them there instead. */
+      const phTarget = calm === 'tone' || calm === 'photo' ? 1 : calm === 'fade' ? arrived ? 1 : 0 : now.t <= 0 ? 0 : now.t >= __ds_scope.SCREEN_CANON.photoFrom ? 1 : 0;
+      const clk = clockRef.current;
+      const drivenOpen = playRef.current != null && (playRef.current ? clk.t < 1 : clk.t > restAt + 0.001);
+      if (ph.v !== phTarget || drivenOpen || alphaMoving || over != null && over !== (res ? 1 : 0)) pumpLater();
+    };
+    const pumpLater = () => {
+      if (!pump) pump = setTimeout(() => {
+        pump = null;
+        if (performance.now() - lastLoop > 80) reconcile();
+      }, 40);
     };
     /* State is derived from position every frame while the image is in view,
        and once more on any scroll or resize event. Neither source is trusted
@@ -6416,6 +7274,7 @@ function ImageReveal({
         raf = null;
         return;
       }
+      lastLoop = performance.now();
       reconcile();
       if (driven) {
         const t = clockRef.current.t;
@@ -6427,6 +7286,7 @@ function ImageReveal({
       raf = requestAnimationFrame(loop);
     };
     const start = () => {
+      pumpLater();
       if (raf != null) return;
       if (playRef.current != null) {
         clockRef.current.last = 0;
@@ -6519,9 +7379,10 @@ function ImageReveal({
       if (raf != null) cancelAnimationFrame(raf);
       if (timer) clearTimeout(timer);
       if (rebuild) clearTimeout(rebuild);
+      if (pump) clearTimeout(pump);
       window.clearTimeout(settle);
     };
-  }, [ready, buildGrid, draw, playAt, duration, axis, align, paintPlate, resolved, rewinds, restAt]);
+  }, [ready, buildGrid, draw, playAt, duration, axis, align, arrive, paintPlate, resolved, rewinds, restAt]);
   const aspectRatio = RATIOS[ratio] || RATIOS['3:2'];
   if (!src) {
     return /*#__PURE__*/React.createElement("div", {
@@ -6574,7 +7435,7 @@ function ImageReveal({
       height: '100%',
       objectFit: 'cover',
       objectPosition: fx * 100 + '% ' + fy * 100 + '%',
-      opacity: delegated ? 1 : 0
+      opacity: delegated && !direct ? 1 : 0
     }
   }), /*#__PURE__*/React.createElement("canvas", {
     ref: duoRef,
@@ -6585,7 +7446,7 @@ function ImageReveal({
       display: 'block',
       opacity: 0
     }
-  }), delegated ? null : /*#__PURE__*/React.createElement("canvas", {
+  }), delegated || direct ? null : /*#__PURE__*/React.createElement("canvas", {
     ref: canvasRef,
     "aria-hidden": "true",
     style: {
@@ -6593,7 +7454,7 @@ function ImageReveal({
       inset: 0,
       display: 'block'
     }
-  }), delegated ? /*#__PURE__*/React.createElement(__ds_scope.RevealEffect, {
+  }), delegated && !direct ? /*#__PURE__*/React.createElement(__ds_scope.RevealEffect, {
     effect: houseEffect,
     mode: "progress",
     progress: scrollP,
@@ -6790,8 +7651,6 @@ function Awards({
     alt: "",
     progress: scrub.prog[i] || 0,
     shimmer: scrub.shimmer || 0,
-    gridSize: 3,
-    dynamics: 0,
     style: {
       position: 'absolute',
       inset: 0,
@@ -6830,8 +7689,10 @@ function _extends() { return _extends = Object.assign ? Object.assign.bind() : f
 
    A row is type, date and reading time on column 1, the headline at display-3
    on 2–5, and under a hairline. The photograph is not there until it is asked
-   for: the row's ImageReveal runs on `play`, printing from nothing on 6–8
-   under the pointer and unprinting frame for frame when it leaves. The media
+   for: the row's ImageReveal runs on `play` with `arrival="fade"` (his
+   direction 2026-12-02, "en mer simpel reveal likt karusellen"): under the
+   pointer the canon still comes up on 6–8 with the waves running over it, then
+   the photograph fades in; when the pointer leaves, the same in reverse. The media
    column is hidden below LG, where there is no pointer to answer.
 
    Hover is read off the pointer's last position after every scroll, not only
@@ -7043,6 +7904,7 @@ function ExpandedList({
       gridSize: gridSize,
       duration: revealDuration,
       play: wide ? on : true,
+      arrival: "fade",
       style: {
         background: 'transparent'
       }
@@ -7160,7 +8022,7 @@ function StreamOrExpanded(props) {
     } = props;
     return /*#__PURE__*/React.createElement(ExpandedList, _extends({}, props, {
       items: limit != null ? items.slice(0, limit) : items,
-      gridSize: props.gridSize ?? 4
+      gridSize: props.gridSize
     }));
   }
   return /*#__PURE__*/React.createElement(StreamList, props);
@@ -7172,7 +8034,7 @@ function StreamList({
   limit,
   showImages = true,
   revealDuration = 900,
-  gridSize = 5,
+  gridSize,
   headingLevel,
   bodyLines = 0,
   style
@@ -7330,6 +8192,7 @@ function StreamList({
       gridSize: gridSize,
       duration: revealDuration,
       play: on,
+      arrival: "fade",
       style: {
         background: 'transparent'
       }
@@ -7345,6 +8208,7 @@ function StreamList({
       gridSize: gridSize,
       duration: revealDuration,
       play: on,
+      arrival: "fade",
       style: {
         background: 'transparent'
       }
@@ -7353,238 +8217,6 @@ function StreamList({
 }
 Object.assign(__ds_scope, { NewsList });
 })(); } catch (e) { __ds_ns.__errors.push({ path: "components/blocks/NewsList.jsx", error: String((e && e.message) || e) }); }
-
-// components/conversation/Composer.jsx
-try { (() => {
-/* The visitor's line: a rule, and Skicka on the right. The field wraps and
-   grows to its text — an answer can run to a few sentences, and a field that
-   asks the visitor to shorten text they cannot see is unusable. Newlines are
-   refused, so Enter always means send and nothing else.
-
-   The type indicator belongs to the focused field only: a caret blinking in a
-   field nobody is in reads as the machine waiting for itself.
-
-   The field is set at the same size as the visitor's own turns, so what is
-   being typed and what was said look like the same voice. Skicka is the one
-   filled affordance in the system: a chat without a send button reads as
-   unfinished, and an underlined word beside a field does not. */
-
-function Composer({
-  value = '',
-  onChange,
-  onSubmit,
-  placeholder = 'Skriv ditt svar',
-  sendLabel = 'Skicka',
-  disabled = false,
-  disabledNote = 'Läser uppdragsregistret.',
-  maxLength = 280,
-  removed = false,
-  readOnly = false,
-  dotSrc = null,
-  effect,
-  autoFocus = false,
-  style
-}) {
-  __ds_scope.useFocusSource();
-  const [composing, setComposing] = React.useState(false);
-  const [focused, setFocused] = React.useState(false);
-  const [plays, setPlays] = React.useState(0);
-  const [origin, setOrigin] = React.useState(null);
-  const [caret, setCaret] = React.useState(0);
-  const fieldRef = React.useRef(null);
-  const inputRef = React.useRef(null);
-  const measureRef = React.useRef(null);
-  React.useEffect(() => {
-    if (measureRef.current) setCaret(measureRef.current.offsetWidth);
-  }, [placeholder]);
-
-  /* autoFocus is ignored on a disabled field, and the composer mounts disabled
-     while the first answer is being read — so the field has to claim focus
-     again the moment it becomes usable, or the visitor is left with a live
-     surface and no caret anywhere. Once only: after that, focus is theirs. */
-  const claimed = React.useRef(false);
-  React.useEffect(() => {
-    if (!autoFocus || disabled || readOnly || removed || claimed.current) return;
-    const el = inputRef.current;
-    if (!el) return;
-    claimed.current = true;
-    el.focus({
-      preventScroll: true
-    });
-  }, [autoFocus, disabled, readOnly, removed]);
-  React.useEffect(() => {
-    const el = inputRef.current;
-    if (!el) return;
-    el.style.height = 'auto';
-    el.style.height = el.scrollHeight + 'px';
-  }, [value]);
-  if (removed) return null;
-  const over = value.length > maxLength;
-  const near = value.length > maxLength - 40;
-  const canSend = !disabled && !over && !!value.trim();
-  const play = e => {
-    const box = fieldRef.current;
-    if (box && e && e.clientX != null) {
-      const r = box.getBoundingClientRect();
-      setOrigin({
-        x: e.clientX - r.left,
-        y: Math.min(r.height, Math.max(0, e.clientY - r.top))
-      });
-    } else if (box) {
-      setOrigin({
-        x: box.clientWidth * 0.06,
-        y: box.clientHeight * 0.6
-      });
-    }
-    setPlays(n => n + 1);
-  };
-  const send = () => {
-    if (canSend && onSubmit) onSubmit(value.trim());
-  };
-  return /*#__PURE__*/React.createElement("div", {
-    style: {
-      display: 'grid',
-      gap: 'var(--space-1)',
-      ...style
-    }
-  }, /*#__PURE__*/React.createElement("div", {
-    style: {
-      display: 'grid',
-      gridTemplateColumns: 'minmax(0, 1fr) auto',
-      alignItems: 'end',
-      columnGap: 'var(--space-3)',
-      paddingBottom: '0.3em',
-      borderBottom: '1px solid ' + (disabled ? 'var(--rule-hairline)' : focused ? 'var(--underline-active)' : 'var(--underline-rest)'),
-      transition: 'border-color var(--dur-micro) var(--ease-quart)'
-    }
-  }, /*#__PURE__*/React.createElement("span", {
-    ref: fieldRef,
-    onPointerDown: disabled ? undefined : play,
-    style: {
-      position: 'relative',
-      display: 'block',
-      overflow: 'clip',
-      cursor: disabled ? 'default' : 'text'
-    }
-  }, /*#__PURE__*/React.createElement(__ds_scope.RevealEffect, {
-    effect: effect,
-    mode: "burst",
-    src: dotSrc || undefined,
-    origin: origin,
-    playKey: plays,
-    pitch: 4,
-    duration: 900,
-    intensity: 1,
-    style: {
-      inset: 0
-    }
-  }), /*#__PURE__*/React.createElement("textarea", {
-    ref: inputRef,
-    value: value,
-    rows: "1",
-    autoFocus: autoFocus,
-    disabled: disabled,
-    readOnly: readOnly,
-    onFocus: () => setFocused(true),
-    onBlur: () => setFocused(false),
-    onChange: e => onChange && onChange(e.target.value.replace(/\n/g, ' ')),
-    onCompositionStart: () => setComposing(true),
-    onCompositionEnd: () => setComposing(false),
-    onKeyDown: e => {
-      if (e.key !== 'Enter' || composing || e.nativeEvent.isComposing) return;
-      e.preventDefault();
-      send();
-    },
-    "aria-label": "Ditt svar",
-    style: {
-      display: 'block',
-      width: '100%',
-      minWidth: 0,
-      height: 'auto',
-      fontFamily: 'var(--font-text)',
-      fontSize: 'var(--text-small)',
-      lineHeight: 'var(--lh-small)',
-      color: disabled ? 'var(--text-secondary)' : 'var(--text-primary)',
-      background: 'none',
-      border: 0,
-      outline: 'none',
-      padding: 0,
-      margin: 0,
-      /* The indicator stands in for the caret on an empty field, so the
-         native one has to go — two bars in one field is two cursors. */
-      caretColor: value ? 'var(--text-primary)' : 'transparent',
-      resize: 'none',
-      overflow: 'hidden',
-      textDecoration: composing ? 'underline' : 'none',
-      textDecorationColor: 'var(--underline-rest)',
-      textDecorationStyle: 'dotted',
-      textUnderlineOffset: '0.24em'
-    }
-  }), value ? null : /*#__PURE__*/React.createElement("span", {
-    "aria-hidden": "true",
-    style: {
-      position: 'absolute',
-      left: 0,
-      top: 0,
-      fontFamily: 'var(--font-text)',
-      fontSize: 'var(--text-small)',
-      lineHeight: 'var(--lh-small)',
-      color: 'var(--text-secondary)',
-      pointerEvents: 'none'
-    }
-  }, placeholder), focused && !value && !disabled ? /*#__PURE__*/React.createElement("span", {
-    "aria-hidden": "true",
-    style: {
-      position: 'absolute',
-      left: caret + 'px',
-      top: '0.2em',
-      width: 1,
-      height: '1.1em',
-      background: 'var(--text-primary)',
-      animation: 'vinge-caret 1.1s steps(1, end) infinite',
-      pointerEvents: 'none'
-    }
-  }) : null, /*#__PURE__*/React.createElement("span", {
-    ref: measureRef,
-    "aria-hidden": "true",
-    style: {
-      position: 'absolute',
-      left: 0,
-      top: 0,
-      visibility: 'hidden',
-      whiteSpace: 'pre',
-      fontFamily: 'var(--font-text)',
-      fontSize: 'var(--text-small)',
-      lineHeight: 'var(--lh-small)'
-    }
-  }, placeholder)), /*#__PURE__*/React.createElement("button", {
-    type: "button",
-    onClick: send,
-    disabled: !canSend,
-    className: "target",
-    style: {
-      /* Unavailable is stated by the paper ground and the resting
-         underline colour, not by grey type on a grey fill. */
-      background: canSend ? 'var(--surface-inverted)' : 'none',
-      color: canSend ? 'var(--text-primary-inverted)' : 'var(--text-secondary)',
-      border: 0,
-      cursor: canSend ? 'pointer' : 'default',
-      padding: 'var(--space-1) var(--space-3)',
-      fontFamily: 'var(--font-text)',
-      fontSize: 'var(--text-small)',
-      lineHeight: 'var(--lh-small)',
-      textDecoration: 'none',
-      transition: 'background var(--dur-micro) var(--ease-quart), color var(--dur-micro) var(--ease-quart)'
-    }
-  }, sendLabel)), disabled || over || near ? /*#__PURE__*/React.createElement("p", {
-    className: "small",
-    style: {
-      color: 'var(--text-secondary)'
-    }
-  }, disabled ? disabledNote : over ? 'Korta ner ' + (value.length - maxLength) + ' tecken. Vi behöver inga detaljer i ärendet.' : maxLength - value.length + ' tecken kvar.') : null);
-}
-Object.assign(__ds_scope, { Composer });
-})(); } catch (e) { __ds_ns.__errors.push({ path: "components/conversation/Composer.jsx", error: String((e && e.message) || e) }); }
 
 // components/conversation/WorkingIndicator.jsx
 try { (() => {
@@ -7748,7 +8380,6 @@ function GhostLoader({
     effect: effect,
     mode: "loader",
     src: src || undefined,
-    pitch: 4,
     intensity: 0.55
   }));
 }
@@ -7849,7 +8480,6 @@ function WorkingIndicator({
     effect: effect,
     mode: "loader",
     src: src || undefined,
-    pitch: 4,
     intensity: 0.55
   })) : null), note ? /*#__PURE__*/React.createElement("p", {
     className: "small",
@@ -7948,7 +8578,6 @@ function ImageLoad({
     }
   }, /*#__PURE__*/React.createElement(__ds_scope.RevealEffect, {
     mode: "loader",
-    pitch: 4,
     intensity: 0.55
   })));
 }
@@ -8505,9 +9134,6 @@ function ArtworkPin({
   ratio,
   minHeight = '100svh',
   bleed = true,
-  gridSize = 8,
-  dynamics = 0.6,
-  exposure = 1,
   className = '',
   style
 }) {
@@ -8808,17 +9434,15 @@ function ArtworkPin({
   const meta = [work, year].filter(Boolean).join(', ');
   const dotOut = near || open;
 
-  /* The photograph is expensive and never depends on pin state — kept out of
-     the re-render path entirely. */
+  /* The photograph never depends on pin state — kept out of the re-render path
+     entirely. It is content, so it is shown directly, never printed by the scroll. */
   const reveal = React.useMemo(() => /*#__PURE__*/React.createElement(__ds_scope.ImageReveal, {
+    direct: true,
     src: src,
     alt: alt,
     ratio: ratio || '3:2',
-    gridSize: gridSize,
-    dynamics: dynamics,
-    exposure: exposure,
     style: ratio ? RATIO_REVEAL_STYLE : REVEAL_STYLE
-  }), [src, alt, ratio, gridSize, dynamics, exposure]);
+  }), [src, alt, ratio]);
   const stemLen = 18;
   const tipStyle = {
     position: 'absolute',
@@ -9658,7 +10282,7 @@ function PeopleCarousel({
   viewAllTitle: viewAllTitleProp,
   viewAllMark = 'circles-stack',
   inverted = false,
-  gridSize = 4,
+  gridSize,
   shuffle = false,
   pinned = 0,
   grouped = false,
@@ -10129,6 +10753,7 @@ function PeopleCarousel({
       alt: "",
       ratio: "4:5",
       axis: "x",
+      arrive: "view",
       gridSize: gridSize,
       resolved: on
     })) : /*#__PURE__*/React.createElement(__ds_scope.ImageReveal, {
@@ -10136,6 +10761,7 @@ function PeopleCarousel({
       alt: p.name + (p.role ? ', ' + p.role : ''),
       ratio: "4:5",
       axis: "x",
+      arrive: "view",
       gridSize: gridSize,
       resolved: on
     }), /*#__PURE__*/React.createElement("div", {
@@ -11188,6 +11814,8 @@ function ChoiceComposer({
   disabled = false,
   disabledNote = 'Läser uppdragsregistret.',
   maxLength = 280,
+  /* No click burst on the own-answer field: see Composer. dotSrc and effect
+     are accepted and ignored. */
   dotSrc = null,
   effect,
   autoFocus = false,
@@ -11201,8 +11829,6 @@ function ChoiceComposer({
   const autoFolded = React.useRef(false);
   const [composing, setComposing] = React.useState(false);
   const [focused, setFocused] = React.useState(false);
-  const [plays, setPlays] = React.useState(0);
-  const [origin, setOrigin] = React.useState(null);
   const [caret, setCaret] = React.useState(0);
   const fieldRef = React.useRef(null);
   const inputRef = React.useRef(null);
@@ -11318,22 +11944,6 @@ function ChoiceComposer({
   const over = value.length > maxLength;
   const near = value.length > maxLength - 40;
   const typed = !!value.trim();
-  const play = e => {
-    const box = fieldRef.current;
-    if (box && e && e.clientX != null) {
-      const r = box.getBoundingClientRect();
-      setOrigin({
-        x: e.clientX - r.left,
-        y: Math.min(r.height, Math.max(0, e.clientY - r.top))
-      });
-    } else if (box) {
-      setOrigin({
-        x: box.clientWidth * 0.06,
-        y: box.clientHeight * 0.6
-      });
-    }
-    setPlays(n => n + 1);
-  };
 
   /* Typed words win over ticks, always. Otherwise Enter sends the ticks, and
      on a radio set it is the selection itself that has already sent. */
@@ -11568,7 +12178,6 @@ function ChoiceComposer({
     }
   }, /*#__PURE__*/React.createElement("span", {
     ref: fieldRef,
-    onPointerDown: disabled ? undefined : play,
     style: {
       position: 'relative',
       display: 'block',
@@ -11578,19 +12187,7 @@ function ChoiceComposer({
       cursor: disabled ? 'default' : 'text',
       transition: 'border-color var(--dur-micro) var(--ease-quart)'
     }
-  }, /*#__PURE__*/React.createElement(__ds_scope.RevealEffect, {
-    effect: effect,
-    mode: "burst",
-    src: dotSrc || undefined,
-    origin: origin,
-    playKey: plays,
-    pitch: 4,
-    duration: 900,
-    intensity: 1,
-    style: {
-      inset: 0
-    }
-  }), /*#__PURE__*/React.createElement("textarea", {
+  }, /*#__PURE__*/React.createElement("textarea", {
     ref: inputRef,
     value: value,
     rows: "1",
@@ -11806,8 +12403,8 @@ function Body({
       x: 0,
       y: 0
     },
+    focused: false,
     playKey: plays,
-    pitch: 4,
     duration: 1300,
     intensity: 1
   })), /*#__PURE__*/React.createElement("div", {
@@ -16226,7 +16823,6 @@ function GuidedConversation({
       disabled: working,
       disabledNote: turnList[fired] && turnList[fired].working || 'Läser uppdragsregistret.',
       autoFocus: !narrowView,
-      dotSrc: dotSrc,
       style: recede
     })))
   }, narrowView && !talking ?
@@ -17548,9 +18144,9 @@ function Matters({
     src: m.world.src,
     alt: m.world.alt || '',
     ratio: "3:2",
-    bleed: false,
-    gridSize: 4
+    bleed: false
   }, m.world.artwork)) : /*#__PURE__*/React.createElement(__ds_scope.ImageReveal, {
+    direct: true,
     src: m.world && m.world.src,
     alt: m.world && m.world.alt || '',
     ratio: "3:2"
@@ -17563,9 +18159,9 @@ function Matters({
     src: m.person.src,
     alt: m.person.alt || '',
     ratio: "4:5",
-    bleed: false,
-    gridSize: 4
+    bleed: false
   }, m.person.artwork)) : /*#__PURE__*/React.createElement(__ds_scope.ImageReveal, {
+    direct: true,
     src: m.person && m.person.src,
     alt: m.person && m.person.alt || '',
     ratio: "4:5"
@@ -17708,13 +18304,14 @@ try { (() => {
 /* The landing hero's carousel as a body block, for content pages.
 
    It arrives the way the hero's does. At rest the first card stands across the
-   full eight-column measure on the dot screen, and the page scroll prints it
-   as it comes into view. Once it has printed, the carousel manifests over the
-   Medium duration: the card narrows to six columns by cropping and pushes the
-   next card into the last two as a peek, and the counter, caption and arrows
-   come up around the track. From there it is the house carousel: constant
-   card geometry, the card at the start line resolves, its neighbours hold the
-   screen, arrows run the expo tween at the Slow duration.
+   full eight-column measure as the photograph itself: an image that is content
+   is never printed by the scroll. Once the card is in view, the carousel
+   manifests over the Medium duration: the card narrows to six columns by
+   cropping and pushes the next card into the last two as a peek, and the
+   counter, caption and arrows come up around the track. From there it is the
+   house carousel: constant card geometry, the card at the start line is a
+   photograph, the cards waiting beside it rest on the canon still of the raster
+   and resolve as they slide in, arrows run the expo tween at the Medium duration.
 
    What the hero does and this does not: no lockup, no statement fading out,
    no page ground, and no exit. Scrolled past, it stays where it is. It folds
@@ -17724,10 +18321,6 @@ try { (() => {
    SM opens on the carousel, as the hero does. */
 
 const clamp01 = v => Math.min(1, Math.max(0, v));
-const smooth = (x, a, b) => {
-  const t = clamp01((x - a) / Math.max(1e-6, b - a));
-  return t * t * (3 - 2 * t);
-};
 const cssMs = (name, fb) => parseFloat(getComputedStyle(document.documentElement).getPropertyValue(name)) || fb;
 const linkIn = e => {
   e.currentTarget.style.textDecorationColor = 'currentColor';
@@ -17738,13 +18331,12 @@ const linkOut = e => {
 function ContentCarousel({
   slides = [],
   imageHeight = 'min(50svh, 640px)',
-  gridSize = 4,
+  gridSize,
   label = 'Bilder',
   style
 }) {
   const trackRef = React.useRef(null);
   const [m, setM] = React.useState(null);
-  const [scrub, setScrub] = React.useState(0);
   const [openState, setOpen] = React.useState(false);
   const openRef = React.useRef(false);
   const [active, setActive] = React.useState(0);
@@ -17797,59 +18389,40 @@ function ContentCarousel({
     fullW
   };
 
-  /* Scroll: the print as the track comes into view, then the trigger. */
+  /* Scroll: the trigger. The card in front is a photograph from the start (no
+     scroll print), so the carousel opens the moment the card is in view. Run on
+     the scroll event itself, not on a frame callback: it only reads one box and
+     sets state on a change. */
   React.useEffect(() => {
-    const reduced = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
-    let raf = 0,
-      eased = null,
-      last = -1;
-    const frame = () => {
-      raf = 0;
+    const check = () => {
       const el = trackRef.current;
       if (!el) return;
       const r = el.getBoundingClientRect();
       const vh = window.innerHeight;
       if (r.top >= vh) {
         /* Wholly below the window: fold back, ready to arrive again. */
-        eased = 0;
         if (openRef.current) {
           openRef.current = false;
           setOpen(false);
         }
-        if (last !== 0) {
-          last = 0;
-          setScrub(0);
-        }
         return;
       }
       const f = clamp01((vh - r.top) / Math.max(1, r.height));
-      if (eased == null || reduced) eased = f;else eased += (f - eased) * 0.16;
-      if (Math.abs(f - eased) < 0.002) eased = f;
-      const s = smooth(eased, 0.1, 0.95);
-      const next = s >= 0.999 ? 1 : s;
-      if (Math.abs(next - last) > 0.002 || next === 1 && last !== 1) {
-        last = next;
-        setScrub(next);
-      }
-      /* On the raw fraction, so it opens the moment the card is in view. */
-      if (!openRef.current && f >= 0.95) {
+      /* At the foot of the page there is nothing left to scroll, so it opens there. */
+      const atEnd = window.scrollY + vh >= document.documentElement.scrollHeight - 1;
+      if (!openRef.current && (f >= 0.95 || atEnd)) {
         openRef.current = true;
         setOpen(true);
       }
-      if (eased !== f) raf = requestAnimationFrame(frame);
     };
-    const kick = () => {
-      if (!raf) raf = requestAnimationFrame(frame);
-    };
-    frame();
-    window.addEventListener('scroll', kick, {
+    check();
+    window.addEventListener('scroll', check, {
       passive: true
     });
-    window.addEventListener('resize', kick);
+    window.addEventListener('resize', check);
     return () => {
-      window.removeEventListener('scroll', kick);
-      window.removeEventListener('resize', kick);
-      if (raf) cancelAnimationFrame(raf);
+      window.removeEventListener('scroll', check);
+      window.removeEventListener('resize', check);
     };
   }, []);
   React.useEffect(() => {
@@ -17898,7 +18471,7 @@ function ContentCarousel({
       el.scrollLeft = target;
       return;
     }
-    const dur = cssMs('--dur-slow', 1200);
+    const dur = cssMs('--dur-medium', 800); /* Canon: Medium, so the print has resolved by the time the card is seen to land */
     moving.current = true;
     el.style.scrollSnapType = 'none';
     const t0 = performance.now();
@@ -17926,7 +18499,6 @@ function ContentCarousel({
     goTo(Math.round(el.scrollLeft / (cw + gm.gutter)) + dir);
   };
   const open = openState || sm;
-  const scrubbing = scrub < 1 && !sm;
   const trailing = m && cardW != null ? Math.max(m.pad, m.port - m.pad - cardW) : undefined;
   const push = 'var(--dur-medium) var(--ease-expo)';
   const rise = on => ({
@@ -18012,8 +18584,7 @@ function ContentCarousel({
       gridSize: gridSize,
       focus: s.focus,
       frameRef: frameRefs[i],
-      progress: lead && scrubbing ? scrub : undefined,
-      resolved: lead && scrubbing ? undefined : lead,
+      resolved: lead,
       restTone: 0,
       style: {
         aspectRatio: 'auto',
@@ -25195,6 +25766,8 @@ function FilmBox({
 }
 function Feature({
   level = 0.5,
+  textRoom = true,
+  textRoomSoft,
   kicker,
   heading,
   body,
@@ -25287,7 +25860,9 @@ function Feature({
   }, /*#__PURE__*/React.createElement(__ds_scope.RasterField, {
     src: imageSrc,
     alt: imageAlt,
-    level: level
+    level: level,
+    textRoom: textRoom,
+    textRoomSoft: textRoomSoft
   }), /*#__PURE__*/React.createElement("div", {
     className: "grid",
     style: {
@@ -26043,8 +26618,8 @@ const RATIO2_FOR = {
 
 /* Text above the image, on the column line the image starts on, never beside
    it — the Matters arrangement with one photograph. Placements per scale live
-   in tokens/grid.css under [data-pair]. Images print with ImageReveal, like
-   every photograph on a content page. On a page the scale is not chosen by the
+   in tokens/grid.css under [data-pair]. The photographs are content, so they
+   are shown directly (ImageReveal `direct`), never printed by the scroll. On a page the scale is not chosen by the
    editor: a run of pairs cycles large, medium, small. */
 function ImageTextPair({
   scale = 'large',
@@ -26090,6 +26665,7 @@ function ImageTextPair({
   }, cta.label)) : null), /*#__PURE__*/React.createElement("div", {
     "data-pair-img": ""
   }, /*#__PURE__*/React.createElement(__ds_scope.ImageReveal, {
+    direct: true,
     src: imageSrc,
     alt: imageAlt,
     ratio: ratio || RATIO_FOR[scale] || '1:1'
@@ -26102,6 +26678,7 @@ function ImageTextPair({
   }, caption) : null), secondImageSrc ? /*#__PURE__*/React.createElement("div", {
     "data-pair-img2": ""
   }, /*#__PURE__*/React.createElement(__ds_scope.ImageReveal, {
+    direct: true,
     src: secondImageSrc,
     alt: secondImageAlt,
     ratio: RATIO2_FOR[scale] || '4:5'
@@ -26308,8 +26885,12 @@ function PromptHero({
   /* The burst belongs to the field: it fans out from where the pointer landed
      inside the field's own box, which has no border or ground of its own and is
      legible only while the dots are up. */
+  /* A press focuses the input too; the focus must not start a second burst
+     from the fallback point, or the burst never comes from where he clicked. */
+  const pressedAt = React.useRef(0);
   const play = e => {
     const box = fieldRef.current;
+    if (e) pressedAt.current = Date.now();
     if (box && e && e.clientX != null) {
       const r = box.getBoundingClientRect();
       setOrigin({
@@ -26422,8 +27003,7 @@ function PromptHero({
     src: dotSrc || undefined,
     origin: origin,
     playKey: plays,
-    pitch: 4,
-    duration: 1000,
+    duration: 1400,
     intensity: 1,
     style: {
       inset: 0
@@ -26434,7 +27014,7 @@ function PromptHero({
     onChange: e => setValue(e.target.value),
     onFocus: () => {
       setHandedOff(false);
-      if (!open) play(null);
+      if (!open && Date.now() - pressedAt.current > 400) play(null);
     },
     onKeyDown: e => {
       if (e.key === 'Enter') {
@@ -28476,7 +29056,7 @@ function MenuHighlights({
   /* How much of the next card shows. 0.2 is the house value; past 0.3 the
      second card stops reading as a peek and starts reading as a column. */
   peek = 0.2,
-  gridSize = 4,
+  gridSize,
   onNavigate,
   /* The shelf bleeds off the right edge of the viewport, so the arrows would
      too. This is how far in from the track's right edge they sit — the page
@@ -28802,7 +29382,8 @@ function MenuHighlights({
          second and leaves the plate showing over a still
          fully visible photograph until the dots return. */
       resolved: on ? true : undefined,
-      restAt: 0.3,
+      /* Waiting, it rests on the canon still, like every peeking card. */
+      restAt: __ds_scope.SCREEN_CANON.still * __ds_scope.SCREEN_CANON.screenEnd / __ds_scope.SCREEN_CANON.stillEnd,
       duration: 1300
     }
     /* Colour is forced for the card in place only. Every
@@ -32807,17 +33388,19 @@ function CarouselHero({
   printDistance = 0.35,
   /* Where the image rests before it is scrolled: a point in the print. */
   restPrint = 0.3,
-  /* The hero's screen pitch: the same 6 as LogoHero, coarser than the
-     house default of 4 that body images use. */
-  gridSize = 6,
+  /* The screen pitch. Unset, the raster canon's (SCREEN_CANON.pitch), as every
+     raster in the system. */
+  gridSize,
   /* Put the page on --ground-takeover while the hero is at rest. Sets
      html[data-hero-top]; the page fades its own ground on it. */
   topGround = true,
   /* Show the lead image as the plain photograph instead of the dot screen.
      It renders finished at load, with no print; the first
      scroll opens the carousel and the raster cards arrive on the right as
-     the peek. The card in front stays a photograph throughout. */
-  plain = false,
+     the peek. The card in front stays a photograph throughout. The default
+     since the raster canon of December 2026: an image that is content is
+     never printed by the scroll. `false` keeps the scroll print. */
+  plain = true,
   onMenu,
   onChat,
   menuOpen = false,
@@ -33482,7 +34065,7 @@ function LogoHero({
   drift = 0.45,
   /* Scroll distance, in viewport heights, over which the V disperses. */
   disperse = 0.6,
-  gridSize = 6,
+  gridSize: gridSizeProp,
   screenAngle = 18,
   /* The easter egg. Maximum turn in degrees, and the depth of the dot planes
      in px. Both deliberately small. */
@@ -33497,6 +34080,8 @@ function LogoHero({
   conversationProps,
   style
 }) {
+  /* Unset, the raster canon's pitch, shared by the dispersion and the dot V. */
+  const gridSize = gridSizeProp ?? __ds_scope.SCREEN_CANON.pitch;
   const heroRef = React.useRef(null);
   const lockRef = React.useRef(null);
   const vRef = React.useRef(null);
@@ -54957,7 +55542,11 @@ __ds_ns.NoirPlate = __ds_scope.NoirPlate;
 
 __ds_ns.SCREEN_R = __ds_scope.SCREEN_R;
 
+__ds_ns.SCREEN_CANON = __ds_scope.SCREEN_CANON;
+
 __ds_ns.V_ANGLE = __ds_scope.V_ANGLE;
+
+__ds_ns.SCREEN_ROOM_PITCHES = __ds_scope.SCREEN_ROOM_PITCHES;
 
 __ds_ns.Checkbox = __ds_scope.Checkbox;
 

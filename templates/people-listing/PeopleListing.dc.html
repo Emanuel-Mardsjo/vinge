@@ -61,7 +61,7 @@
 <a href="{{ p.href }}" ref="{{ p.ref }}" onMouseEnter="{{ p.enter }}" onMouseLeave="{{ leave }}" onFocus="{{ p.enter }}" onBlur="{{ leave }}" data-person="" data-recede="{{ p.recede }}" style="display:block;min-width:0;color:inherit;text-decoration:none;opacity:1;transition:opacity var(--dur-reveal) var(--ease-expo)">
 <div style="position:relative;width:100%;aspect-ratio:var(--ratio-portrait);background:var(--surface-tint);overflow:hidden">
 <sc-if value="{{ p.live }}">
-<x-import component-from-global-scope="VingeDesignSystem_8582c7.ImageReveal" src="{{ p.imageSrc }}" alt="{{ p.alt }}" ratio="4:5" grid-size="{{ gridSize }}" dynamics="{{ dynamics }}" play-at="{{ playAt }}" duration="{{ duration }}" resolved="{{ p.resolved }}" hint-size="100%,100%"></x-import>
+<x-import component-from-global-scope="VingeDesignSystem_8582c7.ImageReveal" src="{{ p.imageSrc }}" alt="{{ p.alt }}" ratio="4:5" direct="{{ true }}" resolved="{{ p.resolved }}" hint-size="100%,100%"></x-import>
 </sc-if>
 </div>
 <p class="small" style="margin:var(--space-2) 0 0;max-width:none">{{ p.name }}</p>
@@ -74,19 +74,19 @@
 <x-import component-from-global-scope="VingeDesignSystem_8582c7.ClosingFooter" logo-src="../../assets/logo-mint.svg" phone="08-614 30 00" on-finder-submit="{{ submitFinder }}" hint-size="100%,720px"></x-import>
 </div>
 </x-dc>
-<script type="text/x-dc" data-dc-script data-props="{&quot;$preview&quot;:{&quot;width&quot;:1440,&quot;height&quot;:900},&quot;showFinder&quot;:{&quot;editor&quot;:&quot;boolean&quot;,&quot;default&quot;:true,&quot;tsType&quot;:&quot;boolean&quot;,&quot;section&quot;:&quot;Finder&quot;},&quot;sortBy&quot;:{&quot;editor&quot;:&quot;enum&quot;,&quot;options&quot;:[&quot;First name&quot;,&quot;Surname&quot;],&quot;default&quot;:&quot;First name&quot;,&quot;tsType&quot;:&quot;'First name' | 'Surname'&quot;,&quot;section&quot;:&quot;Listing&quot;},&quot;gridSize&quot;:{&quot;editor&quot;:&quot;int&quot;,&quot;default&quot;:5,&quot;min&quot;:3,&quot;max&quot;:8,&quot;tsType&quot;:&quot;number&quot;,&quot;section&quot;:&quot;Portraits&quot;},&quot;colourOnHover&quot;:{&quot;editor&quot;:&quot;boolean&quot;,&quot;default&quot;:true,&quot;tsType&quot;:&quot;boolean&quot;,&quot;section&quot;:&quot;Portraits&quot;}}">
+<script type="text/x-dc" data-dc-script data-props="{&quot;$preview&quot;:{&quot;width&quot;:1440,&quot;height&quot;:900},&quot;showFinder&quot;:{&quot;editor&quot;:&quot;boolean&quot;,&quot;default&quot;:true,&quot;tsType&quot;:&quot;boolean&quot;,&quot;section&quot;:&quot;Finder&quot;},&quot;sortBy&quot;:{&quot;editor&quot;:&quot;enum&quot;,&quot;options&quot;:[&quot;First name&quot;,&quot;Surname&quot;],&quot;default&quot;:&quot;First name&quot;,&quot;tsType&quot;:&quot;'First name' | 'Surname'&quot;,&quot;section&quot;:&quot;Listing&quot;},&quot;colourOnHover&quot;:{&quot;editor&quot;:&quot;boolean&quot;,&quot;default&quot;:true,&quot;tsType&quot;:&quot;boolean&quot;,&quot;section&quot;:&quot;Portraits&quot;}}">
 /* The listing of all 596. Two things carry the page: the finder at the top,
    and a field of portraits that never paginates.
 
-   Portraits. Every card is an `ImageReveal` with `resolved` handed over
-   explicitly, which is the seam the carousel uses: the screen still prints
-   from the scroll position, but colour is a decision rather than a place. Here
+   Portraits. Every card is an `ImageReveal` shown `direct` (a portrait is
+   content, so it is never printed by the scroll) with `resolved` handed over
+   explicitly: colour is a decision rather than a place. Here
    the decision is the pointer — the plate holds for as long as nobody is
    looking at that person, and their photograph takes its colour under the
    cursor. So the wall reads as one green ground with one face lit in it.
 
-   596 halftone painters cannot all be mounted: each one loads an image, builds
-   a histogram and holds a canvas. Cards mount their reveal when they come
+   596 portraits cannot all be mounted: each one loads an image and holds a
+   canvas for its plate. Cards mount their reveal when they come
    within 700px of the viewport and give it back when they leave, so the number
    of live painters is bounded by what a screen can show. The card box is the
    same 4:5 either way, so nothing moves when one swaps in. */
@@ -480,15 +480,6 @@ class Component extends DCLogic {
       dropBlocking: () => { if (block) this.setState({ [block.id]: '' }); },
       rows: (this._rowCount = filtered.length, this.render_rows(filtered)),
       leave: this.leave,
-      gridSize: this.props.gridSize || 5,
-      dynamics: 0.45,
-      /* A card is a tenth of the area a hero image has, so it does not need
-         the house 2.2s to read as a print. But it does need the house
-         trigger: at 0.2 a card printed while it was still a sliver at the
-         bottom edge and was finished before anyone could watch it. It waits
-         until it is mostly in view, like every other image in the system. */
-      playAt: 0.6,
-      duration: 1600,
       suggestions: [
         'Vi planerar ett förvärv i Sverige',
         'Nya hållbarhetskrav påverkar vår rapportering',
