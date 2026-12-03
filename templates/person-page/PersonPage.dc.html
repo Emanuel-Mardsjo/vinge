@@ -212,6 +212,8 @@ class Component extends DCLogic {
     { quote: 'Vi fick besked samma kväll, och beskedet höll hela vägen genom tillsynen.', source: 'CFO, Nordika' },
     { quote: 'De sa nej till det vi ville göra, och förklarade varför på fem minuter.', source: 'Styrelseordförande, Avenyr' },
     { quote: 'Ingen annan rådgivare har läst avtalet lika noga som motparten gjorde.', source: 'General Counsel, Tecken Group' },
+    /* Longer than 120 characters, as ranking-guide quotes often are: the whole set is then set at display-3 (DevOps 99768). */
+    { quote: 'Hon förstod vår verksamhet innan vi hunnit förklara den, och när motparten bytte strategi kvällen före förhandlingen hade hon redan ett svar som höll.', source: 'Chefsjurist, Brovik Logistik' },
   ];
 
   toggleMenu = () => this.setState((s) => ({ menuOpen: !s.menuOpen }));
